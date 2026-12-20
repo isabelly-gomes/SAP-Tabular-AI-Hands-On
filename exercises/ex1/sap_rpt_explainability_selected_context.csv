@@ -1,0 +1,2049 @@
+source_row_index,Car Brand,Model,Model Year,Location,Fuel,Driven (Kms),Gear,Ownership,Price
+435,Hyundai,Grand i10Sportz(O) 1.2 MT,2017,Delhi,Petrol,26243,Manual,1,450399
+1737,Maruti,Swift DzireVDI BS IV,2012,Delhi,Diesel,145373,Manual,1,386099
+3958,Toyota,Fortuner2.8 4x2 MT,2017,Mumbai,Diesel,45112,Manual,1,2717599
+3500,Maruti,SwiftZDI,2014,Mumbai,Diesel,143871,Manual,1,422399
+4511,Maruti,Alto K10VXI,2010,Bangalore,Petrol,17736,Manual,1,290099
+2440,Toyota,EtiosVX,2011,Delhi,Petrol,64620,Manual,1,433299
+2016,Hyundai,EonERA PLUS,2014,Delhi,Petrol,75416,Manual,1,171699
+2622,Ssangyong,RextonRX7,2014,Delhi,Diesel,108958,Manual,2,948899
+3449,Hyundai,Grand i10ASTA 1.1 (O) CRDI,2015,Mumbai,Diesel,113498,Manual,1,485000
+2353,Maruti,Alto K10LXI,2014,Delhi,Petrol,79502,Manual,1,232399
+2199,Chevrolet,BeatLT PETROL,2010,Delhi,Petrol,30930,Manual,1,175000
+3504,Toyota,Innova2.5 VX 8 STR BS IV,2015,Mumbai,Diesel,165870,Manual,1,879099
+4808,Hyundai,i20SPORTZ 1.2 O,2010,Bangalore,Petrol,77282,Manual,1,380199
+1249,Hyundai,Creta1.6 SX (O) CRDI,2015,Delhi,Diesel,72762,Manual,1,772799
+4505,Tata,NanoXT TWIST,2015,Bangalore,Petrol,21822,Manual,2,191499
+3749,Ford,Figo1.2 EXI DURATEC,2010,Mumbai,Petrol,40145,Manual,2,183699
+1761,Maruti,ErtigaVDI ABS,2013,Delhi,Diesel,112228,Manual,1,453899
+3358,Toyota,Innova Crysta2.4 VX 7 STR,2016,Mumbai,Diesel,60473,Manual,2,1485000
+2093,Volkswagen,PoloHIGHLINE1.2L DIESEL,2014,Delhi,Diesel,47571,Manual,1,373499
+956,Maruti,Zen EstiloLXI,2011,Delhi,Petrol,71705,Manual,1,173000
+3512,Chevrolet,Sail1.3 LS,2017,Mumbai,Diesel,174727,Manual,1,280000
+1878,Maruti,Alto K10VXI,2015,Delhi,Petrol,129709,Manual,1,256499
+4729,Maruti,Alto K10VXI,2014,Bangalore,Petrol,51984,Manual,1,319199
+1540,Maruti,Swift DzireVDI BS IV,2014,Delhi,Diesel,82140,Manual,2,428399
+786,Hyundai,Grand i10MAGNA 1.2 KAPPA VTVT,2014,Delhi,Petrol,76052,Manual,1,380399
+2334,Hyundai,Creta1.6 SX PLUS AUTO PETROL,2017,Delhi,Petrol,35433,Automatic,1,1086000
+4149,Toyota,Fortuner3.0 MT 4X2,2015,Mumbai,Diesel,276496,Manual,1,1448399
+3973,Hyundai,Creta1.6 CRDI SX PLUS AUTO,2017,Mumbai,Diesel,52753,Automatic,1,1190899
+112,Maruti,Wagon R 1.0VXI,2010,Hyderabad,Petrol,65373,Manual,1,291299
+543,Maruti,SwiftVDI ABS,2015,Delhi,Diesel,27735,Manual,1,430599
+1625,Toyota,EtiosGD,2012,Delhi,Diesel,113695,Manual,2,298699
+2046,Nissan,TerranoXL PLUS 85 PS DEISEL,2014,Delhi,Diesel,121443,Manual,1,378299
+623,Maruti,Alto K10VXI,2018,Delhi,Petrol,5198,Manual,1,336699
+4837,Maruti,,2015,Bangalore,Petrol,67455,,1,270099
+364,Maruti,Alto 800LXI OPT,2017,Hyderabad,Petrol,39752,Manual,1,341299
+4370,Hyundai,i10MAGNA 1.2,2009,Mumbai,Petrol,31906,Manual,2,186299
+517,Maruti,RitzVDI,2012,Delhi,Diesel,41213,Manual,1,243399
+2477,Hyundai,Elite i20ASTA 1.2,2017,Delhi,Petrol,11100,Manual,1,633999
+4443,Maruti,Wagon R 1.0VXI,2012,Mumbai,Petrol,75059,Manual,3,289099
+714,Maruti,Swift DzireVDI BS IV,2012,Delhi,Diesel,79776,Manual,1,342599
+3347,Maruti,Alto K10VXI AMT,2015,Mumbai,Petrol,87138,Manual,1,319899
+4821,Maruti,SwiftVXI,2014,Bangalore,Petrol,64976,Manual,1,525599
+1300,Hyundai,i20MAGNA O 1.4 CRDI,2012,Delhi,Diesel,83683,Manual,1,310000
+2660,Hyundai,VernaFLUIDIC 1.6 SX CRDI,2012,Delhi,Diesel,68355,Manual,1,396199
+3011,Honda,CitySV MT PETROL,2015,Mumbai,Petrol,32379,Manual,1,607000
+5888,Volkswagen,PoloCOMFORTLINE 1.0 PETROL,2018,Chennai,Petrol,21823,Manual,1,561099
+1165,Maruti,RitzVXI,2009,Delhi,Petrol,80590,Manual,1,257499
+5333,Hyundai,Elite i201.2 MAGNA PLUS VTVT,2019,Chennai,Petrol,4242,Manual,1,657799
+2524,Maruti,Alto K10VXI,2016,Delhi,Petrol,37209,Manual,1,417499
+5574,Hyundai,Elite i20SPORTZ 1.2,2017,Chennai,Petrol,32077,Manual,1,602899
+2346,Renault,Duster85 PS RXL,2015,Delhi,Diesel,88403,Manual,1,420699
+182,Hyundai,i10MAGNA 1.2,2008,Hyderabad,Petrol,94989,Manual,1,241299
+3189,Hyundai,i20SPORTZ 1.2 O,2011,Mumbai,Petrol,78267,Manual,1,288000
+4798,Hyundai,Grand i10ASTA 1.2 (O) VTVT,2015,Bangalore,Petrol,43106,Manual,1,529899
+4970,Mahindra,XUV500W11 (O) AT,2018,Bangalore,Diesel,38198,Manual,1,1657399
+4896,Honda,Amaze1.2 VXMT I VTEC,2013,Bangalore,Petrol,62825,Manual,1,514099
+5396,Maruti,Swift DzireVXI 1.2 BS IV,2013,Chennai,Petrol,53876,Manual,2,449699
+5487,Maruti,CiazVDI+ SHVS,2016,Chennai,Diesel,41753,Manual,2,527199
+4713,Maruti,Wagon R 1.0VXI,2012,Bangalore,Petrol,60412,Manual,1,320199
+1016,Renault,,2020,Delhi,Petrol,25232,,1,641000
+4906,Maruti,SwiftZXI+ BS IV,2018,Bangalore,Petrol,41912,Manual,1,654399
+4335,Maruti,SwiftVDI ABS,2016,Mumbai,Diesel,79244,Manual,1,512999
+1649,Honda,CitySV MT DIESEL,2016,Delhi,Diesel,103777,Manual,1,504899
+5853,Renault,KwidRXT,2017,Chennai,Petrol,42399,Manual,1,366599
+4353,Ford,Ecosport1.5 AMBIENTE TDCI,2014,Mumbai,Diesel,145347,Manual,2,441899
+103,Hyundai,i10SPORTZ 1.2 KAPPA2,2012,Hyderabad,Petrol,65288,Manual,1,365099
+2504,Maruti,Alto K10VXI,2018,Delhi,Petrol,32160,Manual,1,405499
+68,Maruti,Alto 800LXI,2018,Hyderabad,Petrol,25725,Manual,1,335499
+5401,Ford,Figo Aspire1.2 TITANIUM PETROL,2017,Chennai,Petrol,20566,Manual,1,521599
+4049,Tata,HexaVaricor 400 XTA,2018,Mumbai,Diesel,49921,Automatic,1,1353799
+388,Maruti,Vitara BrezzaZDI PLUS DUAL TONE,2019,Hyderabad,Diesel,47337,Manual,1,1078899
+1804,Mahindra,XUV500W6 4X2,2016,Delhi,Diesel,99147,Manual,1,795999
+1512,Maruti,ErtigaZDI PLUS,2019,Delhi,Diesel,30079,Manual,1,1025000
+3404,Toyota,Innova2.5 V 7STR,2009,Mumbai,Diesel,87316,Manual,1,502000
+4640,Honda,Brio1.2 VX MT I VTEC,2015,Bangalore,Petrol,42337,Manual,1,476799
+1202,Maruti,,2015,Delhi,Diesel,78413,,1,497799
+3423,Toyota,Innova2.5 G4 7 STR,2010,Mumbai,Diesel,142592,Manual,2,527899
+2630,Maruti,Vitara BrezzaVDI OPT,2016,Delhi,Diesel,131010,Manual,1,693599
+900,Honda,CityS MT DIESEL,2014,Delhi,Diesel,68242,Manual,1,510000
+2914,Maruti,RitzZXI,2010,Mumbai,Petrol,60810,Manual,2,254199
+5384,Hyundai,i10MAGNA 1.1 IRDE2,2016,Chennai,Petrol,26280,Manual,1,409899
+3154,Hyundai,Creta1.6 E + VTVT,2017,Mumbai,Petrol,24663,Manual,1,850699
+5436,Honda,Brio1.2 S MT I VTEC,2012,Chennai,Petrol,53023,Manual,1,382899
+2982,Maruti,Swift DzireVDI BS IV,2013,Mumbai,Diesel,92022,Manual,1,467699
+1516,Ford,Figo1.4 LXI DURATORQ,2012,Delhi,Diesel,109230,Manual,1,232599
+2855,Mercedes,Benz CLS Class350 BLUE EFFICIENCY,2010,Mumbai,Petrol,42372,Manual,3,1371099
+2300,Hyundai,i10MAGNA 1.1 IRDE2,2010,Delhi,Petrol,56219,Manual,1,181000
+3220,Maruti,CiazZDI,2016,Mumbai,Diesel,65148,Manual,1,655000
+3777,Hyundai,i10SPORTZ 1.2 KAPPA2,2011,Mumbai,Petrol,43458,Manual,1,302199
+2459,Maruti,Alto K10VXI,2014,Delhi,Petrol,43804,Manual,1,310199
+859,Hyundai,i10SPORTZ 1.2 KAPPA2,2011,Delhi,Petrol,79303,Manual,1,213799
+852,Renault,KwidRXE,2016,Delhi,Petrol,26271,Manual,1,235000
+4174,Maruti,BalenoZETA 1.2 K12,2018,Mumbai,Petrol,4583,Manual,1,663799
+4851,Maruti,A StarVXI,2010,Bangalore,Petrol,77711,Manual,2,238599
+1259,Volkswagen,VentoCOMFORTLINE MT PETROL,2014,Delhi,Petrol,61445,Manual,2,395000
+5443,Maruti,AltoLXI,2012,Chennai,Petrol,58963,Manual,1,211699
+3180,Honda,WR-V1.2 i-VTEC VX MT,2018,Mumbai,Petrol,14723,Manual,2,776799
+1030,Maruti,BalenoDELTA 1.2 K12,2016,Delhi,Petrol,50140,Manual,2,493599
+4064,Jeep,CompassLIMITED 1.4 AT,2017,Mumbai,Petrol,73309,Automatic,1,1460899
+2811,Volkswagen,PoloHIGHLINE1.2L PETROL,2013,Mumbai,Petrol,30101,Manual,2,417199
+850,Maruti,,2020,Delhi,Petrol,7041,,1,1000000
+3066,Volkswagen,,2015,Mumbai,Petrol,73924,,2,449499
+3766,Hyundai,i20MAGNA O 1.2,2011,Mumbai,Petrol,58202,Manual,2,324999
+188,Maruti,Alto K10LXI,2012,Hyderabad,Petrol,81759,Manual,2,214199
+4491,Hyundai,Grand i10SPORTZ 1.2 KAPPA VTVT,2014,Bangalore,Petrol,26578,Manual,1,491399
+5011,Honda,Amaze1.5 EMT I DTEC,2014,Bangalore,Diesel,86153,Manual,1,456299
+4927,Maruti,SwiftVDI,2010,Bangalore,Diesel,147768,Manual,1,306799
+3204,Hyundai,EonERA PLUS,2015,Mumbai,Petrol,67277,Manual,3,249199
+3709,Maruti,CelerioVXI CNG,2015,Mumbai,Petrol + CNG,88957,Manual,1,385000
+4400,Maruti,DzireVXI AMT,2020,Mumbai,Petrol,14879,Automatic,1,752399
+1260,Mahindra,,2015,Delhi,Diesel,73529,,2,835000
+54,Hyundai,Grand i10SPORTS 1.2 VTVT,2015,Hyderabad,Petrol,45191,Manual,1,461599
+4716,Hyundai,NEW SANTRO1.1 SPORTS AMT,2020,Bangalore,Petrol,6248,Manual,1,625399
+2583,Mahindra,BoleroPower+ SLX,2018,Delhi,Diesel,51739,Manual,1,768899
+4079,Maruti,SwiftVDI ABS,2015,Mumbai,Diesel,98926,Manual,1,469699
+152,Maruti,BalenoALPHA 1.2 K12,2018,Hyderabad,Petrol,16212,Manual,1,706499
+4255,Fiat,Grand PuntoSPORT 1.3,2014,Mumbai,Diesel,81737,Manual,1,312199
+3079,Nissan,SunnyXV PETROL,2011,Mumbai,Petrol,77019,Manual,2,331199
+2000,Maruti,Alto K10VXI,2014,Delhi,Petrol,36628,Manual,1,332399
+2030,Hyundai,Elite i20MAGNA 1.2,2016,Delhi,Petrol,99372,Manual,1,419999
+1859,Renault,Duster110 PS RXZ DIESEL PLUS,2013,Delhi,Diesel,117200,Manual,1,362499
+3496,Toyota,Innova2.5 GX 8 STR BS IV,2013,Mumbai,Diesel,138343,Manual,1,700000
+5248,Maruti,ErtigaVXI SMART HYBRID,2020,Bangalore,Petrol,6296,Manual,1,937999
+680,Maruti,BalenoZETA 1.2 K12,2020,Delhi,Petrol,10170,Manual,1,695999
+1673,Hyundai,i10MAGNA 1.2 KAPPA2,2010,Delhi,Petrol,116941,Manual,1,226399
+4785,Maruti,Alto K10VXI OPT,2018,Bangalore,Petrol,29928,Manual,1,379199
+4937,Mahindra,,2018,Bangalore,Diesel,45553,,1,1346999
+3221,Maruti,CiazALPHA 1.3 DDIS SHVS,2018,Mumbai,Diesel,28557,Manual,1,924699
+4791,Renault,,2017,Bangalore,Petrol,35141,,1,465599
+4439,Maruti,Wagon R 1.0LXI,2014,Mumbai,Petrol,59943,Manual,1,349399
+2847,Maruti,SwiftVXI,2014,Mumbai,Petrol,22107,Manual,1,414826
+1686,Renault,Duster85 PS RXE,2014,Delhi,Diesel,105137,Manual,2,416799
+205,Hyundai,i10MAGNA 1.2,2009,Hyderabad,Petrol,87163,Manual,2,262099
+5902,Ford,Ecosport1.5 TDCI TITANIUM PLUS,2018,Chennai,Diesel,58365,Manual,1,807899
+4294,Maruti,Swift DzireLDI BS IV,2013,Mumbai,Diesel,53065,Manual,1,392399
+2295,Toyota,Corolla AltisGL,2018,Delhi,Petrol,20378,Manual,1,1331000
+3510,Toyota,Innova2.5 GX 8 STR BS IV,2016,Mumbai,Diesel,187732,Manual,1,985000
+1748,Maruti,Swift DzireLXI 1.2 BS IV,2014,Delhi,Petrol,104453,Manual,1,375799
+5759,Maruti,SwiftVDI,2013,Chennai,Diesel,99401,Manual,1,407299
+2779,Hyundai,i20SPORTZ 1.2 O,2010,Mumbai,Petrol,13276,Manual,1,361099
+2362,Volkswagen,PoloHIGHLINE1.2L PETROL,2011,Delhi,Petrol + CNG,98183,Manual,2,270399
+2983,Hyundai,i10SPORTZ 1.1 IRDE2,2014,Mumbai,Petrol,21661,Manual,1,411399
+348,Maruti,Wagon R 1.0VXI,2012,Hyderabad,Petrol,14631,Manual,1,333299
+1051,Maruti,Vitara BrezzaVDI,2019,Delhi,Diesel,19254,Manual,1,877099
+1555,Mahindra,ScorpioS4PLUS,2016,Delhi,Diesel,55875,Manual,2,830000
+4799,Hyundai,Grand i10SPORTS 1.2 VTVT,2016,Bangalore,Petrol,42021,Manual,1,439099
+3033,Maruti,,2016,Mumbai,Petrol,41876,,1,651099
+32,Hyundai,i10MAGNA 1.2 KAPPA2,2012,Hyderabad,Petrol,46986,Manual,1,333899
+1391,Maruti,Swift DzireVDI BS IV,2012,Delhi,Diesel,105522,Manual,1,319699
+1926,Hyundai,i20MAGNA 1.2 VTVT,2009,Delhi,Petrol,178363,Manual,1,250799
+5345,Hyundai,i10MAGNA 1.2 AT,2010,Chennai,Petrol,37006,Automatic,3,283999
+1723,Maruti,Vitara BrezzaVDI,2016,Delhi,Diesel,117524,Manual,1,624000
+3167,Maruti,Vitara BrezzaZDI,2019,Mumbai,Diesel,3269,Manual,1,1061499
+684,Maruti,ErtigaVDI ABS,2013,Delhi,Diesel,39203,Manual,1,481699
+4498,Maruti,Alto 800LXI,2012,Bangalore,Petrol,40911,Manual,2,251299
+5170,Honda,Brio1.2 S MT I VTEC,2015,Bangalore,Petrol,42320,Manual,2,495599
+3931,Maruti,BalenoDELTA 1.2 K12,2019,Mumbai,Petrol,19285,Manual,2,609499
+4291,Hyundai,i10MAGNA 1.2 KAPPA2,2011,Mumbai,Petrol,41577,Manual,1,251299
+5595,Maruti,Swift DzireVXI 1.2 BS IV,2013,Chennai,Petrol,61514,Manual,3,468299
+5659,Maruti,Wagon R DuoLXI LPG,2009,Chennai,Petrol + LPG,77083,Manual,2,210399
+3542,Hyundai,VernaFLUIDIC 1.6 SX CRDI,2012,Mumbai,Diesel,64449,Manual,1,435699
+350,Hyundai,Grand i10SPORTZ 1.2 KAPPA VTVT,2017,Hyderabad,Petrol,26290,Manual,1,524299
+2766,Maruti,Alto 800LXI,2013,Mumbai,Petrol,18744,Manual,1,271899
+2564,Maruti,,2016,Delhi,Petrol,85161,,3,391299
+3262,Honda,BR-V1.5 i-VTEC V CVT,2016,Mumbai,Petrol,34810,Automatic,1,883000
+2424,Maruti,Vitara BrezzaZDI PLUS,2017,Delhi,Diesel,102689,Manual,1,671099
+3113,Volkswagen,VentoHIGHLINE DIESEL,2012,Mumbai,Diesel,86960,Manual,1,349899
+4784,Maruti,SwiftZXI PLUS AMT,2018,Bangalore,Petrol,11322,Manual,2,682399
+2448,Maruti,Alto K10VXI AMT,2016,Delhi,Petrol,6958,Manual,1,425199
+2352,Maruti,BalenoDELTA 1.2 K12,2017,Delhi,Petrol,52967,Manual,2,540699
+141,Maruti,AltoLXI,2009,Hyderabad,Petrol,74115,Manual,2,180499
+2950,Maruti,SwiftVXI,2015,Mumbai,Petrol,30761,Manual,2,473399
+2975,Hyundai,i10MAGNA 1.2 AT,2010,Mumbai,Petrol,29948,Automatic,1,280000
+4830,Hyundai,i20MAGNA 1.2 VTVT,2009,Bangalore,Petrol,42118,Manual,2,399399
+3714,Honda,CityV MT PETROL,2010,Mumbai,Petrol,112997,Manual,1,297000
+2096,Maruti,SwiftVXI,2013,Delhi,Petrol,45589,Manual,1,319999
+2568,Maruti,AltoLXI,2009,Delhi,Petrol,119227,Manual,1,127099
+5059,Honda,Jazz1.2 V MT,2015,Bangalore,Petrol,92373,Manual,2,548999
+4306,Hyundai,Elite i20SPORTZ 1.2,2017,Mumbai,Petrol,21304,Manual,1,604299
+4877,Maruti,AltoLXI,2010,Bangalore,Petrol,76606,Manual,1,246099
+2620,Maruti,Swift DzireVDI BS IV,2014,Delhi,Diesel,122399,Manual,1,517999
+4448,Volkswagen,PoloHIGHLINE1.2L PETROL,2013,Mumbai,Petrol,68619,Manual,1,429599
+2366,Audi,Q32.0 TDI MT S EDITION,2013,Delhi,Diesel,59062,Manual,2,1050000
+5559,Maruti,SwiftVXI,2019,Chennai,Petrol,14448,Manual,1,639699
+5036,Hyundai,i20SPORTZ 1.2 VTVT,2012,Bangalore,Petrol,81133,Manual,1,507099
+2073,Maruti,SwiftLXI,2012,Delhi,Petrol,31999,Manual,1,321499
+2929,Hyundai,Grand i10ASTA 1.2 AT VTVT,2014,Mumbai,Petrol,36122,Automatic,2,450000
+4997,Hyundai,Grand i10ASTA 1.2 AT VTVT,2014,Bangalore,Petrol,80080,Automatic,1,449899
+3531,Hyundai,Elite i20ASTA 1.2 (O),2015,Mumbai,Petrol,46607,Manual,2,480000
+1071,Maruti,SwiftVXI,2018,Delhi,Petrol,46003,Manual,1,490000
+4577,Chevrolet,BeatLT PETROL,2010,Bangalore,Petrol,33225,Manual,2,224899
+4337,Maruti,Swift DzireVDI,2011,Mumbai,Diesel,105683,Manual,1,334099
+26,Hyundai,Grand i10ASTA 1.2 VTVT,2017,Hyderabad,Petrol,19187,Manual,1,535699
+4125,Maruti,Alto 800LXI,2014,Mumbai,Petrol,114574,Manual,2,263799
+4508,Maruti,RitzLXI,2011,Bangalore,Petrol,27561,Manual,2,342299
+3272,Hyundai,Verna1.6 SX VTVT AT (O),2017,Mumbai,Petrol,40733,Automatic,2,935199
+2946,Honda,Brio1.2 V MT I VTEC,2012,Mumbai,Petrol,62846,Manual,2,270000
+1079,Maruti,SwiftVDI,2013,Delhi,Diesel,76608,Manual,1,410299
+4163,Hyundai,,2015,Mumbai,Diesel,8552,,1,929999
+4922,Maruti,Alto K10VXI,2014,Bangalore,Petrol,115934,Manual,1,352899
+774,Maruti,Alto K10LXI,2015,Delhi,Petrol,26142,Manual,1,353099
+3927,Maruti,Swift DzireVXI OPT,2016,Mumbai,Petrol,44504,Manual,1,520999
+5534,Hyundai,Elite i20SPORTZ 1.2,2017,Chennai,Petrol,31886,Manual,1,602499
+1958,Toyota,Innova2.5 VX 7 STR BS IV,2014,Delhi,Diesel,399905,Manual,1,734199
+849,Maruti,RitzVXI,2009,Delhi,Petrol,62936,Manual,1,244199
+1494,Hyundai,Santro XingGL PLUS,2014,Delhi,Petrol,64065,Manual,2,242625
+98,Maruti,Alto K10VXI,2012,Hyderabad,Petrol,62592,Manual,2,234999
+4093,Maruti,Swift DzireVXI 1.2 BS IV,2015,Mumbai,Petrol,91414,Manual,1,505299
+981,Toyota,Etios LivaGD,2013,Delhi,Diesel,67401,Manual,1,314199
+4046,Hyundai,VENUE1.0 TURBO GDI SX+ AT,2019,Mumbai,Petrol,18651,Automatic,1,1076499
+2413,Toyota,EtiosG,2011,Delhi,Petrol + CNG,134098,Manual,1,205999
+4380,Maruti,Swift DzireZDI AMT,2017,Mumbai,Diesel,62638,Automatic,2,626299
+3364,Volkswagen,VentoHIGHLINE PETROL AT,2013,Mumbai,Petrol,84907,Automatic,1,421000
+4223,Honda,CityVX MT PETROL,2015,Mumbai,Petrol,53678,Manual,1,672399
+1130,Ford,Ecosport1.5 TITANIUM TI VCT,2018,Delhi,Petrol,25645,Manual,1,835000
+1014,Maruti,Alto 800LXI,2019,Delhi,Petrol,32617,Manual,1,360000
+796,Hyundai,Grand i10SPORTS 1.2 VTVT,2014,Delhi,Petrol,58341,Manual,1,368899
+5051,Renault,Duster85 PS RXL,2014,Bangalore,Diesel,73678,Manual,1,671899
+4408,Maruti,Swift DzireZDI,2012,Mumbai,Diesel,102656,Manual,2,415499
+1801,Maruti,SwiftLXI,2014,Delhi,Petrol + CNG,104448,Manual,1,318599
+1847,Honda,,2009,Delhi,Petrol,120423,,4,264199
+3313,Hyundai,Creta1.6 SX (O) CRDI,2017,Mumbai,Diesel,37664,Manual,1,1170000
+5581,Maruti,Alto 800LXI,2016,Chennai,Petrol,55293,Manual,1,305499
+3304,Honda,Brio1.2 S MT I VTEC,2012,Mumbai,Petrol,98781,Manual,1,306599
+2328,Hyundai,Creta1.6 SX PLUS AUTO PETROL,2016,Delhi,Petrol,84300,Automatic,1,799699
+3833,Ford,Ecosport1.5 TREND TDCI,2013,Mumbai,Diesel,72432,Manual,4,408499
+2071,Volkswagen,VentoHIGHLINE PETROL AT,2011,Delhi,Petrol,46475,Automatic,3,282999
+1087,Honda,Amaze1.2 S (O) MT I VTEC,2018,Delhi,Petrol,23617,Manual,1,521000
+1602,Maruti,RitzVDI Elate Limited Edition,2014,Delhi,Diesel,97888,Manual,1,346199
+1631,Hyundai,XcentSX AT 1.2 OPT,2015,Delhi,Petrol,92506,Automatic,2,389099
+3923,Toyota,EtiosV,2011,Mumbai,Petrol,90883,Manual,1,268099
+2682,Maruti,,2016,Delhi,Petrol,226232,,1,352099
+2479,Hyundai,Grand i10SPORTZ 1.2 KAPPA VTVT,2019,Delhi,Petrol,21602,Manual,2,514099
+5140,Maruti,RitzVXI BS IV,2013,Bangalore,Petrol,41507,Manual,1,471899
+2727,Maruti,Wagon R 1.0VXI,2015,Mumbai,Petrol,9654,Manual,1,363999
+815,Renault,DusterRXZ DIESEL 110,2013,Delhi,Diesel,65552,Manual,2,365000
+2196,Hyundai,Elite i20ASTA 1.2,2015,Delhi,Petrol,27487,Manual,1,524299
+4655,Maruti,Alto K10VXI,2015,Bangalore,Petrol,49168,Manual,1,344499
+5868,Maruti,Alto 800LXI,2013,Chennai,Petrol,31372,Manual,2,257899
+3100,Skoda,SuperbELEGANCE 1.8 TSI MT,2015,Mumbai,Petrol,54465,Manual,1,928699
+4826,Maruti,Swift DzireVXI 1.2 BS IV,2014,Bangalore,Petrol,50960,Manual,2,484199
+2117,Renault,KwidRXL,2019,Delhi,Petrol,13953,Manual,1,331599
+1825,Hyundai,i20SPORTZ 1.4 CRDI,2013,Delhi,Diesel,121090,Manual,1,460299
+895,Maruti,ErtigaVDI ABS,2014,Delhi,Diesel,63420,Manual,1,508799
+5336,Fiat,AvvventuraACTIVE 1.4,2015,Chennai,Petrol,29727,Manual,2,428599
+612,Maruti,Zen EstiloVXI,2009,Delhi,Petrol,44191,Manual,1,210699
+5149,Tata,TiagoXZ+ 1.2 Revotron,2019,Bangalore,Petrol,23040,Manual,1,605999
+5280,Renault,DusterRXZ AMT 110 PS,2016,Bangalore,Diesel,83418,Automatic,1,730399
+5219,Tata,NanoXT TWIST,2014,Bangalore,Petrol,11292,Manual,1,219499
+2587,Hyundai,Verna1.6 CRDI SX + AT,2018,Delhi,Diesel,72871,Automatic,1,1029399
+2966,MG,HECTORSHARP DCT PETROL,2020,Mumbai,Petrol,9466,Automatic,1,1928000
+2603,Hyundai,EonMAGNA PLUS,2015,Delhi,Petrol,127836,Manual,1,323699
+1417,Maruti,S CrossALPHA SHVS,2017,Delhi,Diesel,86066,Manual,1,850699
+1733,Ssangyong,RextonRX7,2013,Delhi,Diesel,115610,Manual,1,650000
+4671,Hyundai,Grand i10MAGNA 1.2 VTVT,2016,Bangalore,Petrol,34448,Manual,2,430199
+2437,Maruti,Wagon R 1.0VXI,2018,Delhi,Petrol,15129,Manual,1,459999
+4875,Maruti,Wagon R 1.0VXI,2014,Bangalore,Petrol,57275,Manual,1,364999
+4571,Mahindra,Kuv100K6 D 6 STR,2016,Bangalore,Diesel,38594,Manual,1,404299
+3238,Volkswagen,PoloGT TSI 1.2 PETROL AT,2015,Mumbai,Petrol,78669,Automatic,1,506399
+311,Toyota,Innova2.5 VX 8 STR BS IV,2015,Hyderabad,Diesel,143896,Manual,2,1054499
+2005,Hyundai,,2019,Delhi,Petrol,21556,,1,576899
+3085,MG,HECTORSHARP DCT PETROL,2019,Mumbai,Petrol,13281,Automatic,2,1693699
+2242,Toyota,Innova Crysta2.8 ZX AT 7 STR,2019,Delhi,Diesel,10599,Automatic,1,2087499
+2008,Honda,CitySV CVT PETROL,2015,Delhi,Petrol,53862,Automatic,2,685599
+361,Hyundai,Elite i20SPORTZ 1.4,2016,Hyderabad,Diesel,35670,Manual,1,623199
+5846,Hyundai,i10SPORTZ 1.2 KAPPA2,2010,Chennai,Petrol,59295,Manual,2,268199
+5124,Hyundai,i10SPORTZ 1.2 KAPPA2,2013,Bangalore,Petrol,45208,Manual,1,427799
+5824,Ford,Ecosport1.5TITANIUM TDCI,2013,Chennai,Diesel,214804,Manual,1,498599
+3824,Maruti,Wagon R 1.0VXI,2015,Mumbai,Petrol,32660,Manual,1,411599
+5398,Maruti,Wagon R 1.0VXI,2013,Chennai,Petrol,50429,Manual,1,341999
+5767,Maruti,,2019,Chennai,Petrol,43569,,1,844999
+608,Hyundai,Grand i10SPORTZ 1.2 KAPPA VTVT,2017,Delhi,Petrol,9353,Manual,1,545899
+5150,Honda,CityV MT PETROL,2017,Bangalore,Petrol,46971,Manual,1,839639
+3659,Volkswagen,PoloGT TSI 1.2 PETROL AT,2014,Mumbai,Petrol,49698,Automatic,1,501899
+2623,Honda,Amaze1.2 SX MT I VTEC,2014,Delhi,Petrol,95256,Manual,1,496899
+2497,Renault,KwidRXT,2016,Delhi,Petrol,44556,Manual,2,306799
+4249,Ford,Ecosport1.5TITANIUM TDCI,2020,Mumbai,Diesel,16710,Manual,1,1012599
+874,Hyundai,Grand i10MAGNA 1.1 CRDI,2015,Delhi,Diesel,63672,Manual,1,310000
+3592,Skoda,Rapid1.5 TDI MT Ambition Plus,2014,Mumbai,Diesel,153143,Manual,1,367199
+2744,Renault,KwidRXL,2017,Mumbai,Petrol,17544,Manual,1,329399
+13,Honda,Brio1.2 V MT I VTEC,2012,Hyderabad,Petrol,32173,Manual,1,405199
+2532,Honda,Brio1.2 S MT I VTEC,2013,Delhi,Petrol,72958,Manual,2,344199
+5564,Maruti,Wagon R 1.0VXI,2013,Chennai,Petrol,55517,Manual,1,334099
+2438,Renault,KwidRXL,2015,Delhi,Petrol,48720,Manual,3,244999
+5676,Hyundai,Elite i20ASTA 1.2 (O),2017,Chennai,Petrol,61695,Manual,1,652999
+4447,Maruti,SwiftVDI,2010,Mumbai,Diesel,100506,Manual,3,324199
+2751,Maruti,Wagon R 1.0VXI,2017,Mumbai,Petrol,19428,Manual,1,415099
+1484,Hyundai,VernaFLUIDIC 1.6 SX CRDI,2012,Delhi,Diesel,115457,Manual,1,353999
+3107,Honda,CityV MT PETROL,2011,Mumbai,Petrol,131933,Manual,3,320399
+595,Hyundai,Elite i20SPORTZ 1.2,2015,Delhi,Petrol,46217,Manual,1,493599
+4759,Maruti,Swift DzireVXI AT,2013,Bangalore,Petrol,71759,Automatic,2,432099
+1145,Maruti,BalenoDELTA 1.2 K12,2018,Delhi,Petrol,32165,Manual,1,625000
+5247,Maruti,ErtigaVDI ABS,2013,Bangalore,Diesel,60289,Manual,1,678499
+5035,Honda,CityV MT PETROL,2011,Bangalore,Petrol,88779,Manual,1,494399
+3183,Toyota,,2019,Mumbai,Petrol,5135,,1,709199
+3583,Hyundai,Santro XingGL PLUS LPG,2012,Mumbai,Petrol + LPG,118882,Manual,3,184099
+3706,Hyundai,VernaFLUIDIC 1.6 SX CRDI,2012,Mumbai,Diesel,108034,Manual,2,406499
+635,Honda,Amaze1.2 SMT I VTEC,2019,Delhi,Petrol,25334,Manual,1,654199
+4308,Tata,TiagoXZ 1.2 REVOTRON,2016,Mumbai,Petrol,67388,Manual,1,378799
+5265,Tata,NEXONXZA+ 1.5 Dual Tone,2018,Bangalore,Diesel,30475,Automatic,1,1100299
+2949,Honda,WR-V1.2 i-VTEC S MT,2017,Mumbai,Petrol,25325,Manual,3,617299
+5253,Volkswagen,PoloGT TSI 1.2 PETROL AT,2016,Bangalore,Petrol,25964,Automatic,2,771999
+5277,Maruti,SwiftZXI,2018,Bangalore,Petrol,51728,Manual,1,602599
+165,Maruti,BalenoALPHA 1.2 K12,2017,Hyderabad,Petrol,51082,Manual,1,642699
+2475,Hyundai,Elite i201.2 MAGNA PLUS VTVT,2019,Delhi,Petrol,16554,Manual,1,635799
+4555,Renault,KwidRXT Opt,2016,Bangalore,Petrol,3350,Manual,1,390699
+16,Maruti,AltoLXI,2011,Hyderabad,Petrol,26790,Manual,1,241599
+606,Honda,CityS MT PETROL,2010,Delhi,Petrol,47405,Manual,1,360799
+988,Honda,CityZX CVT,2020,Delhi,Petrol,21158,Automatic,1,1422000
+5191,Hyundai,i10SPORTZ 1.2 KAPPA2,2013,Bangalore,Petrol,14350,Manual,1,410599
+5263,Maruti,SwiftZXI 1.3,2009,Bangalore,Petrol,77463,Manual,1,377099
+4992,Toyota,YARISV CVT,2018,Bangalore,Petrol,35733,Manual,2,970099
+3594,Toyota,Innova Crysta2.8 ZX AT 7 STR,2016,Mumbai,Diesel,162650,Automatic,1,1737699
+2376,BMW,5 Series525D,2012,Delhi,Diesel,88407,Automatic,2,992599
+4068,Toyota,Corolla AltisVL AT,2015,Mumbai,Petrol,50867,Automatic,2,1012899
+4392,Hyundai,i10MAGNA 1.2 KAPPA2,2012,Mumbai,Petrol,39357,Manual,1,280499
+4888,Hyundai,i20 Active1.4 SX,2016,Bangalore,Diesel,40598,Manual,1,741499
+3900,Volkswagen,PoloHIGHLINE1.2L PETROL,2014,Mumbai,Petrol,57175,Manual,1,457199
+5212,Maruti,Wagon R 1.0VXI,2011,Bangalore,Petrol,65270,Manual,1,338199
+1218,Hyundai,Tucson New2WD AT GL DIESEL,2018,Delhi,Diesel,58368,Automatic,1,1754099
+1681,Maruti,Swift DzireVDI BS IV,2012,Delhi,Diesel,127042,Manual,1,291799
+2486,Maruti,AltoLXI,2009,Delhi,Petrol,55752,Manual,1,148099
+2954,Hyundai,Elite i20MAGNA 1.2,2015,Mumbai,Petrol,21713,Manual,2,425000
+5916,Hyundai,i10SPORTZ 1.2 KAPPA2 O,2011,Chennai,Petrol,30159,Manual,1,310899
+2658,Hyundai,EonERA PLUS (O),2016,Delhi,Petrol,67676,Manual,1,275099
+729,Maruti,AltoLXI,2008,Delhi,Petrol,81636,Manual,1,122799
+1560,Hyundai,Verna1.6 CRDI SX,2018,Delhi,Diesel,54858,Manual,1,850000
+2275,Maruti,Alto 800LXI,2017,Delhi,Petrol,65151,Manual,1,289999
+5355,Maruti,Alto K10VXI AMT,2015,Chennai,Petrol,32513,Manual,2,355999
+1502,Maruti,S CrossZETA 1.3,2015,Delhi,Diesel,90019,Manual,1,501199
+1233,Maruti,BalenoDELTA 1.2 K12,2019,Delhi,Petrol,43674,Manual,1,620399
+1927,Toyota,Innova2.5 GX 7 STR BS IV,2013,Delhi,Diesel,191068,Manual,1,735699
+2675,Maruti,Vitara BrezzaVDI,2018,Delhi,Diesel,50930,Manual,1,676099
+2687,Honda,Jazz1.5 V I DTEC,2016,Delhi,Diesel,33061,Manual,1,505399
+2932,Maruti,Alto 800VXI,2016,Mumbai,Petrol,34543,Manual,1,247699
+3365,Hyundai,New Elantra1.6 SX AT O,2015,Mumbai,Diesel,99008,Automatic,1,891899
+5225,Toyota,Etios LivaG,2012,Bangalore,Petrol,20310,Manual,1,431599
+4278,Toyota,Innova2.5 VX 7 STR BS IV,2014,Mumbai,Diesel,241039,Manual,1,753699
+4650,Hyundai,i10SPORTZ 1.2 AT KAPPA2,2013,Bangalore,Petrol,22201,Automatic,1,455599
+5120,Tata,,2017,Bangalore,Petrol,4305,,2,584599
+3245,Hyundai,VernaFLUIDIC 1.6 CRDI SX OPT AT,2014,Mumbai,Diesel,58588,Automatic,1,560000
+5517,Maruti,BalenoALPHA 1.2 K12,2016,Chennai,Petrol,29711,Manual,1,624699
+4917,Mahindra,XUV500W6 4X2,2017,Bangalore,Diesel,51159,Manual,2,1204299
+1662,Maruti,SwiftVDI ABS,2015,Delhi,Diesel,101616,Manual,1,465699
+5533,Maruti,SwiftLXI OPT,2016,Chennai,Petrol,58581,Manual,1,475799
+391,Hyundai,Verna1.6 CRDI SX + AT,2018,Hyderabad,Diesel,32419,Automatic,1,1110899
+508,Maruti,Alto 800LXI,2012,Delhi,Petrol,28132,Manual,1,200000
+3125,Datsun,Redi GoA,2018,Mumbai,Petrol,32005,Manual,1,227588
+4723,Maruti,Swift DzireVXI 1.2 BS IV,2014,Bangalore,Petrol,42551,Manual,1,559099
+3192,Maruti,SwiftVXI,2014,Mumbai,Petrol,68765,Manual,2,438299
+5136,Ford,Ecosport1.5 TITANIUM TI VCT,2013,Bangalore,Petrol,68572,Manual,2,612699
+5503,Maruti,SwiftVXI AMT,2019,Chennai,Petrol,24494,Automatic,1,664099
+2054,Maruti,SwiftVDI,2013,Delhi,Diesel,167435,Manual,1,367999
+162,Honda,WR-V1.5 i-DTEC VX MT,2019,Hyderabad,Diesel,52284,Manual,1,924799
+5881,Volkswagen,VentoHIGHLINE DIESEL,2012,Chennai,Diesel,52977,Manual,2,362399
+4031,Maruti,S CrossALPHA SHVS,2018,Mumbai,Diesel,28363,Manual,1,970799
+991,Maruti,SwiftVDI,2013,Delhi,Diesel,70684,Manual,1,341399
+1982,Maruti,AltoLXI,2008,Delhi,Petrol,21728,Manual,2,136499
+5484,Maruti,,2018,Chennai,Petrol,11041,,1,295899
+703,KIA,,2020,Delhi,Diesel,7375,,1,1174099
+3185,Hyundai,i20SPORTZ O 1.4 CRDI,2011,Mumbai,Diesel,88728,Manual,1,325000
+2917,Maruti,BalenoDELTA 1.2 K12,2018,Mumbai,Petrol,9439,Manual,1,636899
+990,Maruti,CiazDELTA 1.5 SHVS VVT MT,2019,Delhi,Petrol,7620,Manual,2,795699
+5915,Maruti,Wagon R 1.0VXI,2014,Chennai,Petrol,24663,Manual,1,381399
+3741,Maruti,Alto 800LXI,2013,Mumbai,Petrol,25478,Manual,1,203099
+1327,Hyundai,EonERA PLUS,2012,Delhi,Petrol,72007,Manual,2,242399
+5637,Hyundai,i10MAGNA 1.2 KAPPA2,2012,Chennai,Petrol,71853,Manual,2,307399
+81,Maruti,Wagon R 1.0LXI CNG,2011,Hyderabad,Petrol + CNG,69000,Manual,2,297199
+3638,Maruti,Wagon R 1.0VXI,2012,Mumbai,Petrol,41270,Manual,2,250699
+2491,Toyota,Etios LivaD 4D GD SP,2012,Delhi,Diesel,75946,Manual,1,272099
+159,Maruti,Alto 800LXI,2019,Hyderabad,Petrol,30782,Manual,1,348399
+137,Maruti,Swift DzireVDI OPT,2017,Hyderabad,Diesel,19208,Manual,1,699999
+804,Toyota,Etios LivaGD SP,2014,Delhi,Diesel,58335,Manual,1,386399
+155,Hyundai,i20SPORTZ 1.2 VTVT,2014,Hyderabad,Petrol,46849,Manual,1,523799
+5682,Hyundai,Grand i10ASTA AT 1.2 KAPPA VTVT,2015,Chennai,Petrol,83617,Manual,1,461699
+1906,Mahindra,XUV500W10,2015,Delhi,Diesel,147798,Manual,1,873699
+4936,Hyundai,i10MAGNA,2008,Bangalore,Petrol,87637,Manual,3,240699
+3797,Maruti,New  Wagon-RZXI 1.2,2020,Mumbai,Petrol,4086,Manual,1,578799
+2843,Maruti,IGNISDELTA 1.2 K12,2017,Mumbai,Petrol,3634,Manual,1,483399
+496,Maruti,Alto K10VXI,2018,Delhi,Petrol,18224,Manual,1,311099
+22,Maruti,Alto K10LXI,2011,Hyderabad,Petrol,47359,Manual,2,226699
+4536,Renault,KwidRXT Opt,2016,Bangalore,Petrol,6190,Manual,1,361899
+91,Maruti,Alto 800VXI,2015,Hyderabad,Petrol,47247,Manual,1,288899
+5743,Toyota,EtiosV,2011,Chennai,Petrol,105407,Manual,3,363099
+2429,Maruti,DzireVXI,2018,Delhi,Petrol,43499,Manual,1,527999
+1021,Hyundai,Grand i10SPORTZ 1.2 KAPPA VTVT,2016,Delhi,Petrol,56653,Manual,1,421699
+1658,Volkswagen,PoloHIGHLINE1.2L DIESEL,2013,Delhi,Diesel,101076,Manual,2,349099
+1412,Honda,Amaze1.5 SMT I DTEC,2018,Delhi,Diesel,56926,Manual,1,563499
+2909,Maruti,BalenoZETA 1.2 K12 CVT,2016,Mumbai,Petrol,12939,Automatic,1,641500
+2235,Ford,Ecosport1.5 TITANIUM TI VCT AT,2017,Delhi,Petrol,14976,Automatic,2,742199
+3453,Toyota,Innova Crysta2.4 VX 7 STR,2016,Mumbai,Diesel,93758,Manual,1,1524000
+1576,Maruti,BalenoALPHA 1.2 K12,2018,Delhi,Petrol,37904,Manual,1,768299
+4932,Tata,,2019,Bangalore,Petrol,34843,,1,594499
+1536,Hyundai,XcentS 1.2,2014,Delhi,Petrol,117791,Manual,1,333899
+4487,Hyundai,i10MAGNA 1.1 IRDE2,2008,Bangalore,Petrol,70527,Manual,2,276099
+3196,Maruti,ErtigaZDI PLUS SHVS,2017,Mumbai,Diesel,57461,Manual,1,893099
+5343,Maruti,Alto 800LXI,2013,Chennai,Petrol,42438,Manual,1,274899
+1854,Renault,Duster85 PS RXL,2012,Delhi,Diesel,127983,Manual,2,285000
+5175,Hyundai,New Elantra2.0 SX (O) AT,2017,Bangalore,Petrol,41093,Automatic,2,1251899
+3587,Maruti,Vitara BrezzaZDI PLUS DUAL TONE,2016,Mumbai,Diesel,65905,Manual,1,857275
+3055,Maruti,,2019,Mumbai,Petrol,26538,,1,556099
+3027,Maruti,Wagon R 1.0VXI,2015,Mumbai,Petrol,49424,Manual,1,370000
+5441,Maruti,CelerioZXI AMT,2015,Chennai,Petrol,43893,Automatic,1,413899
+3661,Honda,Accord2.4 AT I VTEC,2010,Mumbai,Petrol + CNG,66757,Automatic,2,378000
+2338,Hyundai,i10SPORTZ 1.1 IRDE2,2014,Delhi,Petrol + CNG,69433,Manual,1,346499
+3463,Honda,CitySV CVT PETROL,2014,Mumbai,Petrol,107517,Automatic,1,573599
+2814,Hyundai,VernaFLUIDIC 1.6 SX VTVT,2014,Mumbai,Petrol,31833,Manual,1,489000
+3527,Maruti,Wagon R 1.0VXI,2014,Mumbai,Petrol,32984,Manual,2,331199
+5829,Hyundai,XcentS 1.2,2015,Chennai,Petrol,234911,Manual,1,360999
+5724,Hyundai,EonD LITE PLUS,2013,Chennai,Petrol,62306,Manual,1,262899
+4983,Mahindra,XUV500W6 4X2,2017,Bangalore,Diesel,43506,Manual,1,1231599
+3532,Hyundai,i20 Active1.2 S,2017,Mumbai,Petrol,22017,Manual,2,590199
+853,Ford,Ecosport1.5 TITANIUM TI VCT,2016,Delhi,Petrol + CNG,33936,Manual,2,595299
+5414,Maruti,Alto 800LXI OPT,2018,Chennai,Petrol,21679,Manual,1,343399
+5111,Honda,Jazz1.2 V AT,2018,Bangalore,Petrol,26259,Automatic,1,785499
+4083,Mahindra,XUV500W8 FWD,2013,Mumbai,Diesel,81518,Manual,3,772999
+2707,Maruti,Swift DzireVDI BS IV,2014,Delhi,Diesel,103554,Manual,2,509499
+3024,Maruti,SwiftLXI,2012,Mumbai,Petrol,51385,Manual,1,331000
+200,Ford,Figo1.2 TITANIUM DURATEC,2010,Hyderabad,Petrol,92734,Manual,1,242799
+5470,Hyundai,Elite i20MAGNA 1.2,2016,Chennai,Petrol,49975,Manual,1,533599
+3817,KIA,SELTOSHTX 1.5 DIESEL,2020,Mumbai,Diesel,2765,Manual,1,1635999
+3853,Maruti,RitzZXI,2010,Mumbai,Petrol,54654,Manual,2,262699
+1619,Skoda,,2012,Delhi,Diesel,119652,,2,438899
+643,Maruti,Alto K10VXI,2019,Delhi,Petrol,8339,Manual,1,381499
+264,Volkswagen,PoloTRENDLINE 1.2L PETROL,2015,Hyderabad,Petrol,65120,Manual,1,462799
+3989,Maruti,SwiftVXI 1.3,2008,Mumbai,Petrol,88674,Manual,1,175699
+2026,Maruti,SwiftVXI,2009,Delhi,Petrol,96354,Manual,2,229399
+2804,Maruti,Wagon R 1.0VXI,2015,Mumbai,Petrol,13522,Manual,1,357299
+5785,Honda,CityV MT PETROL,2012,Chennai,Petrol,113477,Manual,1,433099
+5820,Hyundai,Creta1.6 BASE,2016,Chennai,Petrol,182203,Manual,1,595599
+52,Maruti,Wagon R 1.0LXI CNG,2011,Hyderabad,Petrol + CNG,59661,Manual,2,298099
+2776,Maruti,CelerioZXI AMT,2017,Mumbai,Petrol,28928,Automatic,1,449699
+4633,Maruti,Alto K10VXI,2014,Bangalore,Petrol,43290,Manual,3,329399
+1318,Maruti,Vitara BrezzaVDI,2019,Delhi,Diesel,33431,Manual,1,807499
+2962,Renault,KwidRXT,2016,Mumbai,Petrol,43635,Manual,1,311099
+4058,Maruti,Vitara BrezzaZDI PLUS,2017,Mumbai,Diesel,77049,Manual,1,831699
+2734,Tata,TiagoXE 1.2 REVOTRON,2018,Mumbai,Petrol,12651,Manual,1,437899
+385,Maruti,SwiftLDI,2009,Hyderabad,Diesel,100009,Manual,1,303299
+2098,Maruti,Eeco5 STR WITH AC PLUSHTR,2019,Delhi,Petrol + CNG,9578,Manual,1,412899
+3232,Toyota,Innova Crysta2.8 ZX AT 7 STR,2016,Mumbai,Diesel,35309,Automatic,2,1782099
+1917,Nissan,MicraXE PETROL,2011,Delhi,Petrol,134071,Manual,1,224099
+2898,Hyundai,,2019,Mumbai,Petrol,11750,,1,628399
+1001,Maruti,Vitara BrezzaVDI,2019,Delhi,Diesel,17831,Manual,1,887599
+917,Maruti,Vitara BrezzaZDI,2016,Delhi,Diesel,42210,Manual,2,629399
+1996,Hyundai,i20ASTA 1.2,2011,Delhi,Petrol,61798,Manual,2,251099
+5063,Hyundai,Santro XingXO ERLX EURO III,2007,Bangalore,Petrol,82791,Manual,1,198299
+4533,Renault,,2018,Bangalore,Petrol,19093,,2,414499
+5283,Maruti,Vitara BrezzaZDI AMT,2019,Bangalore,Diesel,22714,Automatic,1,1074499
+1735,Maruti,RitzVXI BS IV,2011,Delhi,Petrol,115774,Manual,1,295799
+4313,Maruti,Wagon R 1.0VXI,2016,Mumbai,Petrol,44776,Manual,1,415799
+5110,Tata,NanoTWIST XTA,2016,Bangalore,Petrol,16815,Automatic,2,290999
+5358,Hyundai,i10SPORTZ 1.2 AT KAPPA2,2012,Chennai,Petrol,48327,Automatic,1,370399
+402,Ford,Ecosport1.5 TREND+ TDCI,2018,Hyderabad,Diesel,106245,Manual,2,653199
+1899,Ford,Ecosport1.5 TITANIUMTDCI OPT,2014,Delhi,Diesel,156205,Manual,1,428799
+1503,Hyundai,Santro XingGL,2009,Delhi,Petrol,100706,Manual,1,147000
+5584,Honda,CityS MT PETROL,2010,Chennai,Petrol,79065,Manual,1,388099
+4360,Skoda,RapidStyle 1.5 TDI AT,2016,Mumbai,Diesel,55629,Automatic,1,632499
+3412,Maruti,Vitara BrezzaZDI PLUS,2016,Mumbai,Diesel,74337,Manual,1,867899
+1573,Maruti,CiazVDI+ SHVS,2015,Delhi,Diesel,95637,Manual,1,531999
+2698,Renault,Duster85 PS RXE,2013,Delhi,Diesel,78090,Manual,1,343599
+5226,Maruti,Alto 800LXI,2015,Bangalore,Petrol,21980,Manual,1,306399
+5096,Maruti,Zen EstiloVXI,2009,Bangalore,Petrol,26122,Manual,2,266099
+919,Toyota,Innova Crysta2.4 VX 7 STR,2019,Delhi,Diesel,31235,Manual,1,1800000
+5618,Hyundai,Elite i20SPORTZ 1.2,2018,Chennai,Petrol,36767,Manual,1,605199
+1072,Volkswagen,AmeoTRENDLINE 1.2,2017,Delhi,Petrol,39930,Manual,2,450099
+5318,Maruti,Alto K10VXI AMT,2016,Chennai,Petrol,19487,Manual,1,368999
+767,Ford,Ecosport1.5 TREND TDCI,2015,Delhi,Diesel,58354,Manual,1,496000
+3491,Toyota,Innova2.5 G4 8 STR,2008,Mumbai,Diesel,155469,Manual,2,475000
+3823,Hyundai,i20 Active1.2 S,2016,Mumbai,Petrol,22069,Manual,2,528999
+4741,Volkswagen,PoloGT TSI 1.2 PETROL AT,2013,Bangalore,Petrol,45204,Automatic,1,623999
+928,Tata,TIGORRevotorq XZ (O),2017,Delhi,Diesel,59222,Manual,1,441999
+1278,Maruti,Swift DzireVDI BS IV,2012,Delhi,Diesel,97973,Manual,1,347699
+2326,Audi,,2015,Delhi,Diesel,74523,,1,1257099
+692,Maruti,DzireVXI,2018,Delhi,Petrol,23367,Manual,1,597000
+4003,Maruti,BalenoDELTA 1.2 K12,2017,Mumbai,Petrol,56095,Manual,1,519499
+5369,Maruti,,2018,Chennai,Petrol,15762,,1,318199
+3342,Maruti,BalenoDELTA DDIS 190,2016,Mumbai,Diesel,53911,Manual,1,549000
+3101,Hyundai,i10MAGNA 1.2,2009,Mumbai,Petrol,85240,Manual,1,144699
+3368,Toyota,Corolla AltisVL AT,2016,Mumbai,Petrol,90509,Automatic,1,1100199
+5218,Renault,Fluence2.0 E4 AT,2011,Bangalore,Petrol,69953,Automatic,3,349699
+5040,Fiat,Grand PuntoDYNAMIC 1.3,2013,Bangalore,Diesel,95155,Manual,1,373599
+4654,Toyota,Etios LivaG,2011,Bangalore,Petrol,54931,Manual,1,356699
+2322,Hyundai,VernaFLUIDIC 1.6 CRDI S,2015,Delhi,Diesel,87643,Manual,1,543699
+169,Maruti,AltoLXI,2009,Hyderabad,Petrol,89568,Manual,1,169899
+2120,Maruti,Alto 800LXI,2016,Delhi,Petrol,56491,Manual,1,233099
+2609,Maruti,S CrossZETA SHVS,2017,Delhi,Diesel,75446,Manual,1,850999
+769,Maruti,Alto K10LXI,2012,Delhi,Petrol,56140,Manual,1,217499
+3255,Honda,BR-V1.5 i-VTEC V CVT,2016,Mumbai,Petrol,34067,Automatic,1,850000
+77,Maruti,Wagon R 1.0LXI,2011,Hyderabad,Petrol,63165,Manual,1,308599
+3199,Hyundai,VernaFLUIDIC 1.6 EX CRDI,2012,Mumbai,Diesel,60447,Manual,1,449000
+3029,MG,HECTORSHARP DCT PETROL,2019,Mumbai,Petrol,2826,Automatic,1,1933999
+1477,Honda,Amaze1.2 SMT I VTEC,2016,Delhi,Petrol,41001,Manual,1,475000
+2708,Hyundai,Grand i10MAGNA 1.2 KAPPA VTVT,2019,Delhi,Petrol,5949,Manual,1,484799
+1216,Maruti,Alto 800LXI,2017,Delhi,Petrol + CNG,53631,Manual,1,310000
+4299,Maruti,DzireVXI,2018,Mumbai,Petrol,21655,Manual,1,630899
+5388,Volkswagen,AmeoCOMFORTLINE 1.2,2017,Chennai,Petrol,5420,Manual,1,527099
+2091,Hyundai,EonERA PLUS,2012,Delhi,Petrol,38407,Manual,1,197199
+1712,Hyundai,Grand i10SPORTZ 1.1 CRDI,2014,Delhi,Diesel,77211,Manual,1,356599
+4910,Maruti,ErtigaVDI ABS,2015,Bangalore,Diesel,51013,Manual,1,690499
+2883,Maruti,CelerioZXI AMT,2016,Mumbai,Petrol,38177,Automatic,1,412899
+2700,Maruti,Swift DzireVXI 1.2 BS IV,2015,Delhi,Petrol,78074,Manual,2,507399
+3233,Volkswagen,AmeoHIGHLINE 1.5,2017,Mumbai,Diesel,59571,Manual,1,567499
+4277,Maruti,Wagon R 1.0LXI CNG,2014,Mumbai,Petrol + CNG,174675,Manual,1,300999
+3847,Toyota,EtiosG,2011,Mumbai,Petrol,69474,Manual,1,295899
+4642,Maruti,SwiftZXI,2012,Bangalore,Petrol,56935,Manual,1,499299
+2291,Maruti,BalenoALPHA DDIS 190,2016,Delhi,Diesel,69278,Manual,1,552599
+674,Maruti,SwiftVDI ABS,2015,Delhi,Diesel,37481,Manual,1,420699
+4648,Maruti,Alto K10VXI,2014,Bangalore,Petrol,39855,Manual,1,349799
+3296,Maruti,BalenoALPHA 1.2 K12,2018,Mumbai,Petrol,31876,Manual,1,705000
+837,Hyundai,Elite i201.4 CRDI ASTA (O),2016,Delhi,Diesel,44364,Manual,2,593099
+1578,Honda,Amaze1.5 SMT I DTEC,2013,Delhi,Diesel,93447,Manual,1,323599
+1603,BMW,5 Series520D LUXURY LINE,2015,Delhi,Diesel,80187,Automatic,2,2094099
+1496,Mahindra,TharCRDE 4X4 BS IV,2018,Delhi,Diesel,51456,Manual,1,863999
+4428,Hyundai,Grand i10SPORTZ 1.2 KAPPA VTVT,2019,Mumbai,Petrol,20432,Manual,1,586099
+597,Maruti,Alto K10VXI,2019,Delhi,Petrol,9998,Manual,1,375799
+1067,Honda,CitySV MT PETROL,2014,Delhi,Petrol,61067,Manual,2,571299
+3845,Hyundai,i20ASTA 1.2,2014,Mumbai,Petrol,23576,Manual,1,424499
+415,Maruti,Alto 800VXI,2014,Delhi,Petrol,12535,Manual,1,346499
+19,Maruti,Alto 800VXI,2015,Hyderabad,Petrol,29145,Manual,1,300599
+2879,Maruti,BalenoZETA 1.2 K12,2016,Mumbai,Petrol,21200,Manual,2,594499
+1632,Maruti,RitzVDI,2012,Delhi,Diesel,100995,Manual,1,237399
+4311,Hyundai,i20 Active1.2 S,2016,Mumbai,Petrol,41282,Manual,1,517899
+2556,Hyundai,i10ERA,2010,Delhi,Petrol,80385,Manual,3,254699
+2608,Maruti,Swift DzireVXI,2010,Delhi,Petrol,117419,Manual,1,320499
+187,Maruti,BalenoZETA 1.2 K12,2016,Hyderabad,Petrol,66569,Manual,2,619099
+967,Maruti,Swift DzireVDI BS IV,2012,Delhi,Diesel,49120,Manual,1,398799
+688,Maruti,Wagon R 1.0LXI,2018,Delhi,Petrol,69958,Manual,1,366099
+632,Maruti,RitzLXI,2010,Delhi,Petrol,59370,Manual,2,188799
+3042,Maruti,SwiftVDI,2016,Mumbai,Diesel,43126,Manual,1,549000
+1529,Maruti,S CrossZETA 1.3,2015,Delhi,Diesel,74982,Manual,1,541199
+1785,Toyota,Corolla AltisD 4D J,2015,Delhi,Diesel,132201,Manual,1,766199
+1544,Maruti,SwiftVDI,2013,Delhi,Diesel,76822,Manual,2,422699
+938,Toyota,EtiosGD,2012,Delhi,Diesel,81239,Manual,1,260699
+965,Maruti,SwiftVDI,2013,Delhi,Diesel,67011,Manual,1,353499
+4860,Fiat,Punto EVOEMOTION 1.3 MULTIJET,2014,Bangalore,Diesel,49141,Manual,1,528299
+569,Maruti,SwiftVXI,2019,Delhi,Petrol,3719,Manual,1,616299
+5060,Maruti,Swift DzireVXI 1.3,2009,Bangalore,Petrol,147270,Manual,1,318999
+1688,Maruti,CelerioVXI AT,2014,Delhi,Petrol,68874,Automatic,1,373000
+5880,Hyundai,Elite i20SPORTZ 1.2,2018,Chennai,Petrol,10893,Manual,1,634799
+5001,Maruti,Alto K10VXI OPT,2017,Bangalore,Petrol,53668,Manual,1,373799
+5159,Honda,Amaze1.2 V CVT I VTEC,2019,Bangalore,Petrol,20516,Manual,1,727699
+695,Maruti,SwiftVDI,2013,Delhi,Diesel,45478,Manual,1,336299
+3331,Honda,Jazz1.5 VX I DTEC,2015,Mumbai,Diesel,72632,Manual,1,480000
+3484,Hyundai,Santa Fe2WD AT,2014,Mumbai,Diesel,74571,Automatic,1,1141000
+3941,Hyundai,i20SPORTZ 1.2 O,2011,Mumbai,Petrol,93869,Manual,2,318399
+51,Maruti,Eeco5 STR WITH AC PLUSHTR,2018,Hyderabad,Petrol,18791,Manual,1,403399
+2713,Hyundai,XcentS 1.2,2019,Delhi,Petrol,15293,Manual,1,504999
+4134,Maruti,Swift DzireVDI BS IV,2014,Mumbai,Diesel,126083,Manual,1,491699
+2805,Hyundai,i10MAGNA 1.2 KAPPA2,2011,Mumbai,Petrol,30197,Manual,1,313199
+3237,Honda,CivicVX CVT i-VTEC,2019,Mumbai,Petrol,15611,Automatic,1,1681199
+4661,Hyundai,i10SPORTZ 1.2 AT KAPPA2,2012,Bangalore,Petrol,57380,Automatic,1,376699
+4809,Hyundai,XcentSX 1.2 OPT,2014,Bangalore,Petrol,55503,Manual,2,499599
+201,Maruti,Alto K10VXI,2012,Hyderabad,Petrol,94205,Manual,2,272099
+578,Maruti,A StarLXI,2011,Delhi,Petrol,53953,Manual,1,191699
+5188,Renault,DusterRXL 110 PS ADVENTURE,2014,Bangalore,Diesel,89091,Manual,1,759799
+3643,Hyundai,Grand i10ASTA 1.2 AT VTVT,2015,Mumbai,Petrol,40737,Automatic,1,436399
+1476,Hyundai,,2018,Delhi,Petrol,21838,,1,712000
+4330,Skoda,RapidELEGANCE 1.6 TDI MT,2012,Mumbai,Diesel,123831,Manual,1,328499
+1523,Maruti,BalenoDELTA DDIS 190,2015,Delhi,Diesel,95711,Manual,1,446599
+4688,Maruti,Alto K10VXI,2016,Bangalore,Petrol,36800,Manual,1,339899
+1224,Maruti,SwiftVDI,2014,Delhi,Diesel,72597,Manual,1,349799
+2656,KIA,SONETGTX PLUS DCT 1.0,2020,Delhi,Petrol,3421,Automatic,1,1244899
+1419,Maruti,CelerioVXI AMT,2014,Delhi,Petrol,69537,Automatic,1,322000
+237,Maruti,BalenoALPHA DDIS 190,2018,Hyderabad,Diesel,74535,Manual,1,723699
+5079,Maruti,Swift DzireVDI BS IV,2012,Bangalore,Diesel,130343,Manual,1,517499
+4718,Maruti,SwiftVXI,2013,Bangalore,Petrol,45342,Manual,3,423299
+2692,Maruti,SwiftVDI ABS,2017,Delhi,Diesel,73900,Manual,1,457099
+3030,Maruti,SwiftVXI,2017,Mumbai,Petrol,30265,Manual,2,505699
+2315,Maruti,ErtigaVXI CNG,2016,Delhi,Petrol + CNG,75381,Manual,1,596799
+1240,Maruti,Vitara BrezzaVDI OPT,2018,Delhi,Diesel,60109,Manual,1,738099
+5911,Hyundai,i20 Active1.2 S,2016,Chennai,Petrol,136089,Manual,1,516899
+1692,Ford,Ecosport1.5TITANIUM TDCI,2013,Delhi,Diesel,155432,Manual,1,440199
+5577,Maruti,SwiftZXI,2014,Chennai,Petrol,47529,Manual,2,538599
+4387,Hyundai,i10MAGNA 1.2 KAPPA2,2010,Mumbai,Petrol,68741,Manual,1,183780
+3697,Toyota,Innova Crysta2.4 VX 8 STR,2017,Mumbai,Diesel,68460,Manual,1,1624899
+4327,Honda,CityV MT PETROL,2009,Mumbai,Petrol,148906,Manual,2,210299
+4495,Maruti,Alto K10VXI,2014,Bangalore,Petrol,32647,Manual,1,360199
+4247,Maruti,ErtigaVDI ABS,2013,Mumbai,Diesel,74233,Manual,1,576899
+4075,Hyundai,VernaFLUIDIC 1.6 SX VTVT,2014,Mumbai,Petrol,88958,Manual,1,507799
+3239,Toyota,EtiosG,2011,Mumbai,Petrol,107845,Manual,1,279299
+40,Hyundai,i10SPORTZ 1.1 IRDE2,2014,Hyderabad,Petrol,27828,Manual,1,401699
+4705,Hyundai,i20MAGNA O 1.2,2011,Bangalore,Petrol,76229,Manual,1,387499
+2768,Maruti,Wagon R 1.0VXI,2011,Mumbai,Petrol,36084,Manual,2,247899
+5310,Maruti,,2017,Chennai,Petrol,1193,,1,358399
+4869,Maruti,Eeco5 STR WITH AC PLUSHTR,2018,Bangalore,Petrol,62503,Manual,1,432599
+3374,Honda,Amaze1.5 SMT I DTEC,2015,Mumbai,Diesel,92265,Manual,3,362099
+1999,Maruti,BalenoDELTA 1.2 K12,2017,Delhi,Petrol,12117,Manual,2,588699
+5338,Maruti,Alto 800LXI,2015,Chennai,Petrol,21698,Manual,1,299299
+3379,Skoda,FabiaCLASSIC 1.4 PD TDI,2010,Mumbai,Diesel,121685,Manual,2,150000
+3687,Renault,Duster85 PS RXL,2013,Mumbai,Diesel,73503,Manual,2,370999
+4494,Hyundai,i10SPORTZ 1.2,2010,Bangalore,Petrol,40198,Manual,2,315599
+190,Maruti,Alto 800LXI,2019,Hyderabad,Petrol,34886,Manual,1,299699
+4469,Maruti,SwiftVXI,2013,Mumbai,Petrol,50633,Manual,1,351399
+2485,Maruti,Alto K10VXI,2016,Delhi,Petrol,46835,Manual,1,339099
+2339,Maruti,Wagon R 1.0VXI,2014,Delhi,Petrol + CNG,64127,Manual,1,330000
+66,Hyundai,Grand i10SPORTZ O 1.2,2017,Hyderabad,Petrol,17700,Manual,1,534799
+641,Honda,Jazz1.2 V MT,2018,Delhi,Petrol,21207,Manual,1,610399
+1034,Honda,Accord2.4 MT,2009,Delhi,Petrol,67962,Manual,3,265000
+2573,Maruti,Alto 800LXI,2013,Delhi,Petrol,70201,Manual,2,312499
+427,Maruti,Swift DzireVDI BS IV,2012,Delhi,Diesel,48390,Manual,1,311499
+5796,Maruti,Wagon R 1.0VXI,2012,Chennai,Petrol,123289,Manual,1,309399
+3151,Skoda,SuperbELEGANCE TDI 2.0 AT,2010,Mumbai,Diesel,83216,Automatic,2,410000
+4575,Renault,KwidRXL1.0 EASY-R AT,2017,Bangalore,Petrol,8409,Manual,1,437699
+5903,Volkswagen,PoloTRENDLINE 1.5L DIESEL,2014,Chennai,Diesel,87035,Manual,2,407999
+407,Maruti,S CrossZETA 1.3 SHVS,2018,Hyderabad,Diesel,22987,Manual,1,886199
+459,Hyundai,Grand i10MAGNA 1.2 KAPPA VTVT,2016,Delhi,Petrol,26951,Manual,1,415399
+2771,Maruti,Alto 800VXI,2016,Mumbai,Petrol,19176,Manual,1,289699
+5053,Maruti,Swift DzireZDI,2014,Bangalore,Diesel,87454,Manual,2,531899
+2678,Maruti,Alto K10VXI,2012,Delhi,Petrol,110016,Manual,1,297599
+3306,Maruti,ErtigaVDI,2012,Mumbai,Diesel,81874,Manual,2,510000
+1227,Skoda,SuperbELEGANCE 1.8 TSI AT,2010,Delhi,Petrol,85270,Automatic,2,389099
+5405,Maruti,Swift DzireVXI 1.2 BS IV,2014,Chennai,Petrol,18020,Manual,1,507199
+395,Maruti,Wagon R 1.0VXI,2014,Hyderabad,Petrol,92313,Manual,1,342499
+2974,Maruti,Wagon R 1.0LXI,2013,Mumbai,Petrol,46111,Manual,1,310000
+3314,Volkswagen,PoloHIGHLINE1.2L PETROL,2011,Mumbai,Petrol,106319,Manual,2,339799
+454,Maruti,RitzVXI BS IV,2011,Delhi,Petrol,41762,Manual,1,204099
+518,Maruti,Alto K10LXI,2018,Delhi,Petrol,9253,Manual,1,341499
+4463,Maruti,CiazDELTA 1.3 DDIS SHVS,2017,Mumbai,Diesel,149019,Manual,1,636399
+2852,Renault,KwidRXT 1.0 EASY-R AT OPTION,2017,Mumbai,Petrol,19193,Automatic,2,404299
+4493,Hyundai,i10MAGNA 1.2,2009,Bangalore,Petrol,42203,Manual,2,288999
+1675,Maruti,Eeco5 STR CNG WITH AC PLUSHTR,2018,Delhi,Petrol + CNG,83025,Manual,1,388399
+1894,Hyundai,Elite i20ASTA 1.4 CRDI,2015,Delhi,Diesel,143079,Manual,1,437599
+4908,Maruti,Wagon R 1.0VXI,2014,Bangalore,Petrol,67946,Manual,1,383799
+5005,Renault,Kwid1.0 RXT,2017,Bangalore,Petrol,51306,Manual,1,344799
+5014,Maruti,IGNISZETA 1.2 K12,2018,Bangalore,Petrol,73455,Manual,1,538499
+3554,Ford,Ecosport1.5 TITANIUM TI VCT AT,2014,Mumbai,Petrol,60946,Automatic,1,482099
+1848,Maruti,ErtigaVDI ABS,2015,Delhi,Diesel,123016,Manual,1,591399
+5506,Maruti,CelerioVXI,2019,Chennai,Petrol,13079,Manual,1,498299
+4852,Maruti,AltoLXI,2009,Bangalore,Petrol,48989,Manual,3,180699
+2558,Maruti,S CrossSIGMA 1.3,2016,Delhi,Diesel,95837,Manual,1,561099
+1394,Renault,Duster85 PS RXL OPT,2013,Delhi,Diesel,93113,Manual,1,420699
+2867,Renault,Kwid1.0 RXT,2017,Mumbai,Petrol,29693,Manual,1,317099
+1205,Maruti,Alto 800LXI,2018,Delhi,Petrol,43644,Manual,1,337799
+3128,Maruti,SwiftVDI,2015,Mumbai,Diesel,51142,Manual,1,490000
+2963,Maruti,SwiftVDI,2018,Mumbai,Diesel,14206,Manual,1,681000
+3891,Maruti,SwiftZDI,2014,Mumbai,Diesel,63462,Manual,1,509899
+193,Maruti,DzireVDI,2019,Hyderabad,Diesel,21168,Manual,1,776999
+3798,Maruti,Alto 800LXI,2014,Mumbai,Petrol,34408,Manual,1,269299
+2372,Honda,CitySV MT PETROL,2014,Delhi,Petrol,124523,Manual,2,497499
+1710,Maruti,Alto 800LXI CNG,2016,Delhi,Petrol + CNG,122164,Manual,1,337299
+2614,Volkswagen,PoloTRENDLINE 1.2L PETROL,2011,Delhi,Petrol,113591,Manual,1,308999
+3228,Renault,KwidRXL,2017,Mumbai,Petrol,43347,Manual,2,328099
+1264,Mahindra,XUV500W6 AT,2016,Delhi,Diesel,48126,Automatic,1,954899
+754,Hyundai,Grand i10ASTA 1.2 KAPPA VTVT OPT,2016,Delhi,Petrol,31430,Manual,1,460000
+3345,Maruti,Vitara BrezzaVDI,2019,Mumbai,Diesel,44471,Manual,1,889099
+2474,Hyundai,NEW SANTROASTA 1.1 MT,2018,Delhi,Petrol,26188,Manual,2,445499
+5522,Hyundai,Grand i10SPORTZ 1.2 KAPPA VTVT,2018,Chennai,Petrol,15116,Manual,1,544299
+4210,Maruti,SwiftVDI,2018,Mumbai,Diesel,29446,Manual,1,641099
+1612,Ford,Ecosport1.5TITANIUM TDCI,2014,Delhi,Diesel,94413,Manual,1,489099
+3052,Hyundai,VernaFLUIDIC 1.6 SX VTVT,2012,Mumbai,Petrol,43245,Manual,1,425000
+412,Hyundai,,2021,Delhi,Petrol,2589,,1,807999
+817,Hyundai,VernaFLUIDIC 1.6 SX CRDI,2013,Delhi,Diesel,73591,Manual,1,433699
+2506,Mercedes,,2012,Delhi,Diesel,53597,,2,973999
+258,Maruti,Swift DzireVXI 1.2 BS IV,2012,Hyderabad,Petrol,112871,Manual,1,402499
+3451,Maruti,CiazZXI,2015,Mumbai,Petrol,101560,Manual,1,607099
+5423,Hyundai,i10MAGNA 1.1 IRDE2,2014,Chennai,Petrol,49378,Manual,1,357899
+735,Maruti,Swift DzireVDI BS IV,2012,Delhi,Diesel,75004,Manual,1,295299
+2552,Hyundai,Elite i20SPORTZ (O) 1.4,2015,Delhi,Diesel,65263,Manual,4,569699
+3892,Maruti,Wagon R 1.0VXI,2015,Mumbai,Petrol,68550,Manual,1,384699
+2236,Maruti,SwiftLXI,2018,Delhi,Petrol,52010,Manual,1,472000
+3006,Maruti,ErtigaZXI,2014,Mumbai,Petrol,44430,Manual,1,667899
+4703,Hyundai,i10SPORTZ 1.2 KAPPA2,2012,Bangalore,Petrol,65598,Manual,1,415299
+5246,BMW,3 Series320D,2011,Bangalore,Diesel,63649,Automatic,2,486699
+6,Maruti,AltoLXI,2011,Hyderabad,Petrol,31119,Manual,1,240599
+1682,Honda,Amaze1.2 SMT I VTEC,2014,Delhi,Petrol,140387,Manual,1,369299
+252,Maruti,SwiftVDI,2012,Hyderabad,Diesel,109540,Manual,2,402299
+744,Maruti,Swift DzireLXI 1.2 BS IV,2012,Delhi,Petrol,20875,Manual,1,365000
+785,Maruti,Wagon R 1.0VXI,2015,Delhi,Petrol,48295,Manual,1,409199
+2086,Hyundai,Grand i10MAGNA 1.2 VTVT,2018,Delhi,Petrol,13278,Manual,1,445000
+666,Hyundai,EonERA PLUS,2014,Delhi,Petrol,12232,Manual,1,308499
+3898,Hyundai,i20ASTA 1.2,2010,Mumbai,Petrol,78845,Manual,2,289899
+3229,Ford,Ecosport1.5TITANIUM TDCI,2017,Mumbai,Diesel,51901,Manual,1,810000
+1628,Maruti,ErtigaVDI ABS,2012,Delhi,Diesel,74320,Manual,1,519899
+1766,Toyota,Fortuner3.0 AT 4X2,2013,Delhi,Diesel,75631,Automatic,1,1402000
+5360,Maruti,Wagon R 1.0VXI,2011,Chennai,Petrol,20241,Manual,2,348599
+2062,Maruti,A StarVXI,2010,Delhi,Petrol + CNG,34181,Manual,1,190699
+5826,Toyota,Etios LivaGD,2012,Chennai,Diesel,140512,Manual,1,446999
+3032,Hyundai,Elite i20ASTA 1.2 (O),2016,Mumbai,Petrol,25182,Manual,1,644000
+318,Maruti,CelerioZXI OPT,2018,Hyderabad,Petrol,30292,Manual,1,464899
+5134,Maruti,Wagon RLXI,2009,Bangalore,Petrol,46859,Manual,2,290699
+1932,Honda,Amaze1.2 EMT I VTEC,2014,Delhi,Petrol,167691,Manual,1,305899
+5715,Tata,HexaVaricor 400 XT,2019,Chennai,Diesel,46337,Manual,1,1801499
+4939,Maruti,ErtigaVXI,2015,Bangalore,Petrol,95919,Manual,1,649299
+3997,Maruti,SwiftVXI,2012,Mumbai,Petrol,100481,Manual,2,309699
+2396,BMW,X1SDRIVE 20D X LINE,2013,Delhi,Diesel,70587,Automatic,1,849000
+5494,Hyundai,Grand i10MAGNA 1.2 KAPPA VTVT,2018,Chennai,Petrol,4241,Manual,1,519799
+2031,Mahindra,ScorpioS8,2015,Delhi,Diesel,50968,Manual,1,801699
+5351,Maruti,Alto K10VXI AMT,2015,Chennai,Petrol,26376,Manual,2,340899
+4133,Volkswagen,VentoHIGHLINE TDI AT,2016,Mumbai,Diesel,123078,Automatic,1,618799
+5606,Hyundai,VernaFLUIDIC 1.6 SX VTVT OPT,2014,Chennai,Petrol,54920,Manual,1,639599
+4501,Maruti,AltoLXI,2010,Bangalore,Petrol,32291,Manual,1,231799
+4092,Maruti,SwiftVDI ABS,2015,Mumbai,Diesel,107384,Manual,1,539599
+2503,Volkswagen,PoloHIGHLINE1.2L PETROL,2016,Delhi,Petrol,35728,Manual,2,494099
+492,Hyundai,EonMAGNA PLUS,2015,Delhi,Petrol,22176,Manual,1,330899
+5448,Hyundai,i10SPORTZ 1.2 AT,2009,Chennai,Petrol,59244,Automatic,2,258399
+5696,Hyundai,i20ASTA 1.2,2009,Chennai,Petrol,92439,Manual,1,335599
+934,Honda,Jazz1.2 BASE I VTEC,2010,Delhi,Petrol,69305,Manual,1,321199
+2238,Chevrolet,SparkLT 1.0,2011,Delhi,Petrol,64585,Manual,2,120000
+1869,Renault,Duster85 PS RXL OPT,2013,Delhi,Diesel,88730,Manual,1,571799
+3095,Honda,WR-V1.2 i-VTEC VX MT,2018,Mumbai,Petrol,41877,Manual,1,838199
+1008,Maruti,ErtigaZXI Plus SHVS,2019,Delhi,Petrol,8122,Manual,1,927799
+5070,Maruti,,2017,Bangalore,Petrol,102631,,1,633699
+3480,Toyota,Fortuner3.0 AT 4X2,2016,Mumbai,Diesel,170991,Automatic,1,1837099
+2316,Ford,Ecosport1.5TITANIUM TDCI,2013,Delhi,Diesel,78950,Manual,2,356999
+5788,Hyundai,Grand i101.2 ASTA (O) AT,2016,Chennai,Petrol,95754,Automatic,1,510799
+1827,Hyundai,EonERA PLUS,2015,Delhi,Petrol,75685,Manual,1,285000
+1430,Maruti,Swift DzireVDI ABS,2015,Delhi,Diesel,76604,Manual,1,534399
+4131,Maruti,SwiftZDI,2014,Mumbai,Diesel,120062,Manual,1,478099
+1767,Toyota,Fortuner3.0 AT 4X2,2013,Delhi,Diesel,74189,Automatic,1,1344799
+2269,Maruti,Swift DzireVXI,2010,Delhi,Petrol,70645,Manual,1,221000
+3600,Toyota,EtiosV,2013,Mumbai,Petrol,35973,Manual,3,308599
+3920,Hyundai,i10MAGNA 1.2,2009,Mumbai,Petrol,60172,Manual,3,188599
+4456,Maruti,Swift DzireZDI,2012,Mumbai,Diesel,141497,Manual,1,464999
+4101,Hyundai,i20MAGNA O 1.2,2011,Mumbai,Petrol,123568,Manual,2,276199
+5485,Maruti,Swift DzireVXI 1.2 BS IV,2015,Chennai,Petrol,40988,Manual,2,472099
+1727,Toyota,Innova2.5 GX 7 STR BS IV,2015,Delhi,Diesel,117450,Manual,2,676000
+232,Volkswagen,PoloHIGHLINE1.2L DIESEL,2013,Hyderabad,Diesel,77361,Manual,1,470899
+1490,Landrover,,2018,Delhi,Diesel,37482,,1,4100000
+771,Hyundai,i10SPORTZ 1.2 KAPPA2,2010,Delhi,Petrol,72846,Manual,1,235299
+3134,Maruti,SwiftVXI,2014,Mumbai,Petrol,67500,Manual,1,410000
+1758,Toyota,Etios LivaGD,2013,Delhi,Diesel,126989,Manual,1,308599
+3983,Honda,WR-V1.2 i-VTEC VX MT,2018,Mumbai,Petrol,29416,Manual,1,785499
+5806,Volkswagen,PoloHIGHLINE1.5L DIESEL,2014,Chennai,Diesel,170685,Manual,2,363599
+4215,Renault,KwidRXT,2017,Mumbai,Petrol,68429,Manual,1,298499
+3970,Honda,CivicZX CVT PETROL,2019,Mumbai,Petrol,19570,Automatic,1,1751999
+514,Hyundai,EonERA PLUS,2014,Delhi,Petrol,42855,Manual,1,253399
+1981,Maruti,SwiftLXI OPT,2015,Delhi,Petrol,34854,Manual,1,381999
+3418,Ford,Ecosport1.5 TREND TDCI,2014,Mumbai,Diesel,95884,Manual,2,532799
+3072,Maruti,BalenoDELTA 1.2 K12,2017,Mumbai,Petrol,29000,Manual,1,561000
+5187,Maruti,RitzVXI ABS,2010,Bangalore,Petrol,142988,Manual,1,372399
+2770,Hyundai,EonERA PLUS,2018,Mumbai,Petrol,15091,Manual,1,340699
+50,Hyundai,i10MAGNA 1.2 KAPPA2,2011,Hyderabad,Petrol,44470,Manual,2,346399
+5807,Toyota,Etios LivaGD,2012,Chennai,Diesel,159268,Manual,1,471699
+1139,Maruti,Swift DzireVDI,2013,Delhi,Diesel,69373,Manual,1,431499
+5600,Maruti,Wagon R 1.0VXI,2015,Chennai,Petrol,56386,Manual,1,348999
+4369,Maruti,Wagon R 1.0LXI,2015,Mumbai,Petrol,21236,Manual,2,302099
+3172,Honda,CityVX CVT PETROL,2016,Mumbai,Petrol,26424,Automatic,1,857299
+1396,Maruti,Alto K10VXI,2014,Delhi,Petrol,58616,Manual,1,320499
+3111,Hyundai,VernaFLUIDIC 1.6 EX CRDI,2012,Mumbai,Diesel,101815,Manual,2,406199
+3723,Maruti,ErtigaVXI CNG,2016,Mumbai,Petrol + CNG,47403,Manual,1,785000
+3290,Toyota,Innova Crysta2.8 ZX AT 7 STR,2018,Mumbai,Diesel,62241,Automatic,1,2090000
+5240,Maruti,DzireVXI,2018,Bangalore,Petrol,17431,Manual,1,688499
+4254,Volkswagen,PoloHIGHLINE1.2L PETROL,2015,Mumbai,Petrol,84079,Manual,1,461599
+1138,Chevrolet,BeatLS DIESEL,2014,Delhi,Diesel,89872,Manual,1,163000
+5705,Honda,CityV MT PETROL,2015,Chennai,Petrol,79725,Manual,3,593199
+5446,Maruti,SwiftVXI OPT,2017,Chennai,Petrol,23663,Manual,1,542599
+2896,Maruti,Wagon R 1.0VXI,2017,Mumbai,Petrol,33601,Manual,1,402000
+1975,Hyundai,Grand i10Magna 1.2 AT  VTVT,2017,Delhi,Petrol,16725,Automatic,2,457799
+4467,Hyundai,EonMAGNA PLUS,2014,Mumbai,Petrol,4551,Manual,1,320599
+797,Hyundai,EonERA PLUS,2015,Delhi,Petrol,29793,Manual,1,255000
+582,Maruti,Alto K10VXI,2019,Delhi,Petrol,13026,Manual,2,348299
+2185,Hyundai,Elite i20ASTA 1.2 (O),2019,Delhi,Petrol,19131,Manual,1,685000
+358,Maruti,,2018,Hyderabad,Petrol,25568,,1,280299
+510,Volkswagen,PoloGTI TSI AT,2016,Delhi,Petrol,26584,Automatic,2,664899
+1469,Honda,CityS MT PETROL,2010,Delhi,Petrol,142754,Manual,3,316099
+2025,Jeep,Compass2.0 LONGITUDE,2017,Delhi,Diesel,56955,Manual,1,1144899
+607,Maruti,CelerioVXI (O),2018,Delhi,Petrol,21136,Manual,1,425199
+4953,Maruti,Alto K10LXI,2011,Bangalore,Petrol,85649,Manual,2,206699
+3177,Toyota,EtiosVD,2012,Mumbai,Diesel,91003,Manual,2,362999
+4010,Volkswagen,PoloHIGHLINE1.2L PETROL,2011,Mumbai,Petrol,100982,Manual,1,301299
+1226,Hyundai,Grand i10SPORTZ (O) 1.2 AT VTVT,2017,Delhi,Petrol,39242,Manual,1,521000
+4399,Maruti,Alto 800LXI,2016,Mumbai,Petrol,50872,Manual,1,293799
+3646,Honda,WR-V1.2 i-VTEC VX MT,2017,Mumbai,Petrol,30982,Manual,2,673099
+3908,Maruti,SwiftZDI,2014,Mumbai,Diesel,27388,Manual,1,528899
+2696,Hyundai,Verna1.4 CRDi EX MT,2018,Delhi,Diesel,51969,Manual,1,818299
+4124,Maruti,DzireZXI AMT,2017,Mumbai,Petrol,116512,Automatic,1,602599
+4722,Hyundai,Elite i20ASTA 1.2,2014,Bangalore,Petrol,43542,Manual,2,611099
+4940,Hyundai,i20ASTA 1.4 CRDI,2014,Bangalore,Diesel,128553,Manual,1,453099
+2045,Maruti,SwiftVDI,2012,Delhi,Diesel,174563,Manual,1,291299
+3932,Maruti,BalenoALPHA 1.2 K12,2019,Mumbai,Petrol,4921,Manual,1,752499
+5033,Hyundai,i10SPORTZ 1.2,2009,Bangalore,Petrol,102544,Manual,2,258199
+2887,Toyota,Etios LivaG,2014,Mumbai,Petrol,28363,Manual,1,365000
+2034,Maruti,SwiftLXI OPT,2017,Delhi,Petrol,53388,Manual,1,425000
+3421,Honda,Amaze1.5 EMT I DTEC,2016,Mumbai,Diesel,56889,Manual,1,525000
+2560,Maruti,Vitara BrezzaVDI,2019,Delhi,Diesel,35428,Manual,1,777899
+2594,Toyota,Etios LivaD 4D GD,2012,Delhi,Diesel,124471,Manual,1,272699
+2182,Hyundai,Elite i20ASTA 1.2,2015,Delhi,Petrol,44611,Manual,1,539499
+2003,Maruti,IGNISZETA 1.2 K12,2017,Delhi,Petrol,38292,Manual,1,391500
+3481,Toyota,Innova2.5 G4 8 STR,2010,Mumbai,Diesel,233928,Manual,2,494599
+2237,Ford,,2017,Delhi,Diesel,52609,,1,654099
+3327,Renault,KwidRXT Opt,2016,Mumbai,Petrol,59660,Manual,1,392199
+2111,Maruti,SwiftLXI,2018,Delhi,Petrol,32922,Manual,1,469699
+2936,Hyundai,,2017,Mumbai,Petrol,14217,,1,584199
+2055,Renault,Duster85 PS RXL,2014,Delhi,Diesel,128979,Manual,3,325000
+413,Maruti,SwiftLXI OPT,2016,Delhi,Petrol,29893,Manual,1,407099
+1372,Toyota,Corolla AltisG,2010,Delhi,Petrol,114876,Manual,2,339699
+556,Maruti,,2020,Delhi,Petrol,3176,,1,402199
+1642,Hyundai,i20ASTA 1.4 CRDI,2012,Delhi,Diesel,159912,Manual,1,364499
+5162,Maruti,Swift DzireVXI 1.3,2009,Bangalore,Petrol,71678,Manual,1,397899
+4847,Maruti,DzireVXI,2018,Bangalore,Petrol,21352,Manual,1,647199
+1299,Ford,Ecosport1.5TITANIUM TDCI,2014,Delhi,Diesel,64984,Manual,2,550000
+4885,Hyundai,i10SPORTZ 1.2,2009,Bangalore,Petrol,65199,Manual,3,267499
+927,Maruti,SwiftVXI,2018,Delhi,Petrol,18035,Manual,1,555000
+1594,Maruti,Wagon R 1.0LXI,2010,Delhi,Petrol,104870,Manual,2,182699
+1697,Audi,A42.0 TDI PREMIUM PLUS,2012,Delhi,Diesel,45643,Automatic,1,1242099
+953,Maruti,SwiftVDI,2013,Delhi,Diesel,82591,Manual,1,327699
+2065,Maruti,Alto 800LXI,2017,Delhi,Petrol,8501,Manual,1,305099
+150,Maruti,Alto K10VXI,2017,Hyderabad,Petrol,84937,Manual,1,316599
+1791,Audi,A42.0 TDI PREMIUM PLUS,2012,Delhi,Diesel,90722,Automatic,2,910999
+1942,Maruti,Swift DzireVDI BS IV,2013,Delhi,Diesel,156670,Manual,1,344999
+4195,Volkswagen,,2015,Mumbai,Petrol,23591,,1,534799
+4589,Maruti,Alto K10VXI,2012,Bangalore,Petrol,50282,Manual,3,256299
+761,Volkswagen,PoloCOMFORTLINE 1.2L PETROL,2013,Delhi,Petrol,70331,Manual,1,287599
+5182,Maruti,Swift DzireVXI 1.2 BS IV,2011,Bangalore,Petrol,112617,Manual,1,384799
+3176,Maruti,DzireVDI,2018,Mumbai,Diesel,52996,Manual,1,704999
+4190,Tata,TiagoXZA 1.2 REVOTRON,2018,Mumbai,Petrol,15969,Automatic,1,509999
+4397,Hyundai,Grand i10SPORTZ 1.2 KAPPA VTVT,2019,Mumbai,Petrol,5110,Manual,1,601599
+4176,Hyundai,i10SPORTZ 1.2 AT KAPPA2,2013,Mumbai,Petrol,24480,Automatic,1,364699
+43,Maruti,AltoLXI,2012,Hyderabad,Petrol,34881,Manual,1,238099
+3359,Volkswagen,VentoHIGHLINE DIESEL,2013,Mumbai,Diesel,119721,Manual,1,434599
+2126,Ford,Ecosport1.5 TITANIUM TI VCT AT,2015,Delhi,Petrol,27509,Automatic,1,581599
+1784,Honda,,2010,Delhi,Petrol,148945,,1,480499
+4116,Volkswagen,VentoTRENDLINE PETROL,2011,Mumbai,Petrol,152770,Manual,3,235999
+1166,Ford,FiestaTITANIUM PETROL,2011,Delhi,Petrol,80477,Manual,3,290599
+2800,Volkswagen,PoloCOMFORTLINE 1.2L PETROL,2011,Mumbai,Petrol,39230,Manual,2,284199
+970,Maruti,,2020,Delhi,Petrol,13764,,1,975499
+5515,Maruti,IGNISZETA 1.2 K12 DUAL TONE,2017,Chennai,Petrol,42048,Manual,1,498599
+4105,Maruti,Vitara BrezzaZDI + AMT,2019,Mumbai,Diesel,69729,Automatic,1,948799
+5364,Maruti,Swift DzireZXI 1.2 BS IV,2011,Chennai,Petrol,38976,Manual,2,428599
+5623,Honda,,2019,Chennai,Petrol,5183,,1,951199
+4393,Renault,KwidRXT,2016,Mumbai,Petrol,18294,Manual,2,268699
+4440,Hyundai,XcentSX 1.1 CRDI OPT,2014,Mumbai,Diesel,74215,Manual,1,392099
+126,Maruti,Wagon R 1.0VXI,2016,Hyderabad,Petrol,35463,Manual,1,427199
+4104,Maruti,Swift DzireVDI BS IV,2010,Mumbai,Diesel,160205,Manual,2,270099
+5021,Mahindra,XUV500W4 4X2,2016,Bangalore,Diesel,81252,Manual,2,855999
+433,Hyundai,Grand i10MAGNA 1.2 VTVT,2017,Delhi,Petrol,27050,Manual,1,379499
+1995,Datsun,Redi GoT (O),2016,Delhi,Petrol,39204,Manual,1,210099
+3599,Hyundai,AccentGLE,2011,Mumbai,Petrol,68002,Manual,1,150000
+1985,Maruti,CelerioZXI AMT,2018,Delhi,Petrol,28071,Automatic,1,426699
+5524,Hyundai,i20 Active1.2 S,2015,Chennai,Petrol,48628,Manual,1,553999
+3507,Hyundai,i20SPORTZ 1.2 VTVT,2013,Mumbai,Petrol + CNG,175537,Manual,1,429399
+1066,Hyundai,Elite i20MAGNA 1.4 CRDI,2014,Delhi,Diesel,48180,Manual,1,538599
+463,Hyundai,EonERA PLUS,2016,Delhi,Petrol,14776,Manual,1,278199
+309,Toyota,Innova Crysta2.4 VX 8 STR,2017,Hyderabad,Diesel,147554,Manual,1,1588499
+715,Hyundai,Elite i20Magna Executive 1.2,2018,Delhi,Petrol,12481,Manual,1,639199
+4627,Hyundai,i10MAGNA 1.2,2010,Bangalore,Petrol,27225,Manual,1,297999
+1492,Hyundai,Elite i20SPORTZ 1.4,2016,Delhi,Diesel,105733,Manual,1,496799
+4525,Maruti,Wagon R 1.0VXI,2010,Bangalore,Petrol,22696,Manual,1,339099
+1113,Maruti,,2019,Delhi,Petrol,13552,,1,1083430
+2407,Honda,CityV MT PETROL,2010,Delhi,Petrol,42868,Manual,2,290499
+1862,Maruti,SwiftVDI,2013,Delhi,Diesel,134421,Manual,1,353599
+2629,Maruti,S CrossALPHA SHVS,2018,Delhi,Diesel,149171,Manual,1,791999
+679,Maruti,BalenoDELTA 1.2 K12,2020,Delhi,Petrol,8206,Manual,1,720699
+3352,Maruti,CiazVDI PLUS,2015,Mumbai,Diesel,83414,Manual,2,523999
+1478,Hyundai,,2018,Delhi,Petrol,48877,,1,1015000
+4673,Honda,Jazz1.2 V MT,2015,Bangalore,Petrol,29519,Manual,2,521499
+3013,Maruti,IGNISDELTA 1.2 K12 AMT,2017,Mumbai,Petrol,18008,Automatic,1,515000
+1187,Maruti,Vitara BrezzaVDI,2019,Delhi,Diesel,37057,Manual,1,791499
+2416,Maruti,DzireLXI,2019,Delhi,Petrol + CNG,64262,Manual,1,576499
+1258,Ford,Ecosport1.5TITANIUM TDCI,2014,Delhi,Diesel,78423,Manual,1,428000
+3952,Honda,CityS AT,2009,Mumbai,Petrol,96796,Automatic,3,239899
+1329,Maruti,ErtigaVDI SHVS,2016,Delhi,Diesel,70063,Manual,1,603599
+1456,Maruti,BalenoALPHA DDIS 190,2016,Delhi,Diesel,71114,Manual,1,649499
+5174,Maruti,Alto K10VXI,2010,Bangalore,Petrol,70185,Manual,1,316399
+2761,Volkswagen,VentoHIGHLINE PETROL,2011,Mumbai,Petrol,21091,Manual,1,367999
+3294,Maruti,Wagon R 1.0VXI,2015,Mumbai,Petrol,75146,Manual,1,349999
+1870,Maruti,SwiftZDI,2014,Delhi,Diesel,122254,Manual,2,398299
+770,Maruti,Swift DzireVDI BS IV,2012,Delhi,Diesel,68930,Manual,1,316199
+2443,Honda,CityV MT DIESEL,2014,Delhi,Diesel,75507,Manual,2,406199
+2745,Hyundai,Santro XingGL CNG,2012,Mumbai,Petrol + CNG,21484,Manual,1,226000
+5180,Maruti,SwiftVXI,2016,Bangalore,Petrol,65030,Manual,1,572099
+4433,Maruti,Alto 800LXI,2015,Mumbai,Petrol,57004,Manual,1,283699
+10,Maruti,AltoLXI,2011,Hyderabad,Petrol,35039,Manual,1,229499
+5860,Mahindra,,2018,Chennai,Diesel,25098,,1,769599
+2868,Maruti,CelerioVXI AMT,2014,Mumbai,Petrol,41047,Automatic,3,368440
+3328,TOYOTA,,2012,Mumbai,Petrol,19191,,2,6500000
+3475,Mahindra,XUV500W8 FWD,2014,Mumbai,Diesel,118113,Manual,1,725000
+533,Maruti,Alto K10LXI,2016,Delhi,Petrol,32519,Manual,1,306499
+5293,Honda,Brio1.2 S MT I VTEC,2014,Bangalore,Petrol,33332,Manual,1,400799
+4358,Maruti,Vitara BrezzaVDI AMT,2019,Mumbai,Diesel,10813,Manual,1,911799
+18,Hyundai,i10SPORTZ 1.1 IRDE2,2014,Hyderabad,Petrol,28446,Manual,1,361899
+1234,Hyundai,i20ASTA 1.2,2009,Delhi,Petrol,96410,Manual,2,235299
+4950,Hyundai,VernaFLUIDIC 1.6 SX VTVT,2015,Bangalore,Petrol,35447,Manual,1,794199
+4803,Hyundai,i10SPORTZ 1.2 KAPPA2,2013,Bangalore,Petrol,56861,Manual,2,406099
+3114,Honda,WR-V1.2 i-VTEC VX MT,2017,Mumbai,Petrol,23780,Manual,1,701799
+5177,Maruti,BalenoDELTA 1.2 K12,2017,Bangalore,Petrol,64827,Manual,1,637099
+5095,Maruti,RitzVXI BS IV,2011,Bangalore,Petrol,45719,Manual,2,371699
+2849,Toyota,,2014,Mumbai,Petrol,42889,,1,369000
+5776,Maruti,SwiftZDI,2015,Chennai,Diesel,104642,Manual,1,503299
+3295,Maruti,ErtigaVDI ABS,2013,Mumbai,Diesel,86834,Manual,2,618899
+4404,Honda,WR-V1.5 i-DTEC VX MT,2018,Mumbai,Diesel,32522,Manual,1,838599
+1693,Maruti,Vitara BrezzaVDI,2016,Delhi,Diesel,72364,Manual,2,717799
+630,Hyundai,VernaFLUIDIC 1.6 EX VTVT,2013,Delhi,Petrol,41359,Manual,1,619799
+4224,Maruti,S CrossZETA 1.3 SHVS,2018,Mumbai,Diesel,18414,Manual,1,848699
+1668,Maruti,RitzLDI,2014,Delhi,Diesel,73353,Manual,1,242000
+446,Maruti,Alto K10VXI,2017,Delhi,Petrol,11691,Manual,1,390099
+1700,Maruti,RitzVDI,2012,Delhi,Diesel,122524,Manual,1,229899
+2563,Maruti,ErtigaVDI SHVS,2018,Delhi,Diesel,69993,Manual,1,797299
+3261,Maruti,Swift DzireVDI BS IV,2013,Mumbai,Diesel,87964,Manual,1,502899
+4100,Maruti,BalenoALPHA DDIS 190,2016,Mumbai,Diesel,92601,Manual,1,593699
+4389,Maruti,,2016,Mumbai,Diesel,133455,,1,479799
+3283,Hyundai,Creta1.6 SX PLUS AUTO PETROL,2016,Mumbai,Petrol,65599,Automatic,1,882099
+3498,Honda,Amaze1.2 EXMT I VTEC,2015,Mumbai,Petrol,162610,Manual,1,325699
+2357,Maruti,CiazVDI PLUS,2014,Delhi,Diesel,93198,Manual,1,444199
+522,Maruti,SwiftVDI,2013,Delhi,Diesel,50647,Manual,2,349299
+1464,Maruti,SwiftVXI,2014,Delhi,Petrol,91931,Manual,1,368099
+2612,Maruti,Vitara BrezzaZDI,2016,Delhi,Diesel,113257,Manual,1,800799
+2762,Maruti,Wagon RVXI,2011,Mumbai,Petrol,26689,Manual,1,309599
+3799,Maruti,SwiftVXI,2013,Mumbai,Petrol,29982,Manual,1,406999
+3624,Honda,Jazz1.2 BASE I VTEC,2010,Mumbai,Petrol,43651,Manual,1,283499
+3985,Maruti,ErtigaZDI PLUS,2019,Mumbai,Diesel,20544,Manual,1,1218499
+3788,Maruti,Alto 800LXI,2018,Mumbai,Petrol,4065,Manual,1,355399
+842,Volkswagen,VentoHIGHLINE TDI AT,2015,Delhi,Diesel,48299,Automatic,2,550000
+4740,Maruti,SwiftVXI,2015,Bangalore,Petrol,24740,Manual,1,497999
+1931,Maruti,Swift DzireVXI 1.2 BS IV,2014,Delhi,Petrol,241014,Manual,1,320099
+3759,Maruti,SwiftVXI,2014,Mumbai,Petrol,35965,Manual,1,395899
+671,Datsun,Redi GoS 1.0,2019,Delhi,Petrol,9620,Manual,1,323600
+1753,Hyundai,VernaFLUIDIC 1.6 SX CRDI,2012,Delhi,Diesel,112798,Manual,1,471599
+633,Maruti,Alto 800VXI,2016,Delhi,Petrol,34587,Manual,1,318799
+160,Hyundai,Elite i20SPORTZ 1.2,2018,Hyderabad,Petrol,67132,Manual,1,551699
+882,Renault,DusterRXL DIESEL 110,2013,Delhi,Diesel,74809,Manual,1,418799
+3899,Hyundai,Santro XingGLS,2008,Mumbai,Petrol,36002,Manual,1,186499
+2514,Maruti,BalenoZETA 1.2 K12,2018,Delhi,Petrol,42832,Manual,2,589499
+5473,Maruti,Swift DzireVXI 1.2 BS IV,2013,Chennai,Petrol,41318,Manual,2,431099
+3503,Toyota,Innova Crysta2.4 ZX 7 STR,2019,Mumbai,Diesel,31825,Manual,1,2125000
+1604,Maruti,RitzVXI GENUS,2010,Delhi,Petrol,108338,Manual,1,230799
+2203,Maruti,CelerioVXI,2015,Delhi,Petrol,59212,Manual,1,319499
+2559,Hyundai,EonERA PLUS,2012,Delhi,Petrol,71748,Manual,1,268299
+4234,Maruti,RitzLDI,2016,Mumbai,Diesel,65765,Manual,1,385199
+1132,Maruti,Vitara BrezzaVDI,2019,Delhi,Diesel,25374,Manual,1,895199
+4652,Maruti,RitzLXI,2013,Bangalore,Petrol,58907,Manual,2,364299
+3216,Maruti,CiazZETA 1.4 VVT AMT,2018,Mumbai,Petrol,30699,Automatic,1,817399
+860,Honda,CityS MT PETROL,2009,Delhi,Petrol,43568,Manual,1,295000
+1191,Mahindra,ScorpioS11,2019,Delhi,Diesel,7881,Manual,1,1725000
+5210,Maruti,SwiftVXI,2014,Bangalore,Petrol,24892,Manual,1,599299
+4419,Maruti,Wagon R 1.0VXI,2015,Mumbai,Petrol,41740,Manual,1,392699
+2323,Renault,ScalaRXZ,2013,Delhi,Diesel,89370,Manual,1,256999
+559,Hyundai,EonERA PLUS,2018,Delhi,Petrol,1412,Manual,1,340000
+2014,Ford,Ecosport1.5 TITANIUM PLUS TI VCT AT,2019,Delhi,Petrol,12777,Manual,1,916799
+772,Hyundai,Elite i20ASTA 1.2,2014,Delhi,Petrol,42707,Manual,2,513799
+5746,Maruti,BalenoDELTA DDIS 190,2016,Chennai,Diesel,83205,Manual,2,571399
+4737,Maruti,CelerioZXI AMT,2016,Bangalore,Petrol,24915,Automatic,1,522999
+3580,Maruti,ErtigaZDI SHVS,2016,Mumbai,Diesel,51019,Manual,1,895199
+1366,Maruti,Alto K10VXI,2015,Delhi,Petrol,60016,Manual,1,335299
+5651,Maruti,ErtigaVDI SHVS,2016,Chennai,Diesel,20952,Manual,1,800299
+2081,Maruti,SwiftVXI,2012,Delhi,Petrol,34092,Manual,1,338999
+1447,Toyota,Corolla AltisGL,2015,Delhi,Petrol,79084,Manual,2,914999
+3988,Maruti,S CrossALPHA SHVS,2018,Mumbai,Diesel,40057,Manual,1,897099
+20,Maruti,Alto K10VXI,2017,Hyderabad,Petrol,24809,Manual,2,356099
+4212,Skoda,SuperbELEGANCE 1.8 TSI MT,2012,Mumbai,Petrol,77034,Manual,2,393899
+930,Maruti,BalenoDELTA 1.2 K12,2018,Delhi,Petrol,35075,Manual,1,545000
+2590,Ford,Figo Aspire1.5 TITANIUM DIESEL,2017,Delhi,Diesel,90601,Manual,1,514199
+2717,Maruti,DzireZDI Plus AMT,2017,Delhi,Diesel,23358,Automatic,1,730199
+384,Hyundai,Elite i20ASTA 1.2 (O),2019,Hyderabad,Petrol,35244,Manual,1,740899
+1083,Maruti,ErtigaZXI PLUS,2017,Delhi,Petrol,44971,Manual,1,656599
+4067,Maruti,A StarVXI,2009,Mumbai,Petrol,94036,Manual,1,235099
+2286,Fiat,Grand PuntoEMOTION PACK 1.3,2012,Delhi,Diesel,115684,Manual,1,146499
+4582,Maruti,AltoLXI,2010,Bangalore,Petrol,36141,Manual,1,250699
+1598,Maruti,SwiftVDI ABS,2015,Delhi,Diesel,91461,Manual,1,413599
+5254,Mahindra,,2019,Bangalore,Petrol,2742,,1,1194399
+3795,Maruti,Alto K10VXI,2017,Mumbai,Petrol,14391,Manual,1,309499
+824,Maruti,BalenoDELTA 1.2 K12,2017,Delhi,Petrol,32712,Manual,1,582699
+467,Maruti,S PRESSOVXI,2020,Delhi,Petrol,6100,Manual,1,430399
+3844,Hyundai,i10MAGNA 1.2,2010,Mumbai,Petrol,66817,Manual,1,221099
+1928,Ford,Ecosport1.5 TDCI TITANIUM PLUS,2018,Delhi,Diesel,91093,Manual,1,850000
+1078,Maruti,DzireZDI Plus AMT,2017,Delhi,Diesel,80717,Automatic,1,558399
+2827,Maruti,CelerioVXI AMT,2016,Mumbai,Petrol,40012,Automatic,3,332565
+2674,Maruti,CiazVDI+ SHVS,2017,Delhi,Diesel,72253,Manual,1,589699
+973,Hyundai,Grand i10SPORTS 1.2 VTVT,2016,Delhi,Petrol,45232,Manual,1,431000
+2200,Maruti,CelerioVXI CNG,2017,Delhi,Petrol + CNG,40527,Manual,1,407099
+4975,Hyundai,i20SPORTZ 1.4 CRDI,2013,Bangalore,Diesel,73269,Manual,3,420999
+4410,Maruti,CiazZDI+ SHVS,2016,Mumbai,Diesel,98340,Manual,1,607099
+5080,Maruti,Swift DzireVXI 1.2 BS IV,2012,Bangalore,Petrol,115096,Manual,1,398699
+1059,Maruti,Vitara BrezzaVDI OPT,2018,Delhi,Diesel,35796,Manual,1,694699
+4929,Honda,CityVX (O) PETROL,2015,Bangalore,Petrol,35576,Manual,2,720699
+3088,Volkswagen,PoloGT TSI 1.2 PETROL AT,2016,Mumbai,Petrol,39720,Automatic,1,695000
+1624,Maruti,SwiftVDI ABS,2015,Delhi,Diesel,126223,Manual,1,380000
+5699,Maruti,Vitara BrezzaZDI PLUS DUAL TONE,2017,Chennai,Diesel,53498,Manual,1,886299
+5146,Hyundai,Grand i10SPORTZ (O) 1.2 AT VTVT,2017,Bangalore,Petrol,46722,Manual,1,628999
+3841,Maruti,CelerioVXI,2014,Mumbai,Petrol,48110,Manual,1,376399
+1638,Maruti,BalenoALPHA DDIS 190,2016,Delhi,Diesel,107803,Manual,1,495899
+3401,Mahindra,BoleroPOWER+ SLE,2018,Mumbai,Diesel,76919,Manual,1,630000
+2254,Mahindra,TharCRDE 4X4 BS IV,2017,Delhi,Diesel,33853,Manual,1,705099
+4945,Hyundai,Grand i10MAGNA 1.2 VTVT,2017,Bangalore,Petrol,36778,Manual,1,521899
+1251,Chevrolet,CruzeLTZ,2013,Delhi,Diesel,91254,Manual,1,496999
+2225,Maruti,Wagon R 1.0VXI,2015,Delhi,Petrol,47252,Manual,1,299000
+3694,Ford,,2018,Mumbai,Petrol,46610,,2,836999
+4842,Volkswagen,PoloGT TDI 1.6 MT DIESEL,2013,Bangalore,Diesel,79849,Manual,1,543299
+3105,Maruti,AltoLXI,2009,Mumbai,Petrol,87978,Manual,1,144799
+1916,Hyundai,i20MAGNA O 1.2,2014,Delhi,Petrol,100165,Manual,1,428699
+3784,Maruti,Swift DzireVXI 1.2 BS IV,2015,Mumbai,Petrol,14881,Manual,1,531299
+3487,Toyota,Innova2.5 G4 8 STR,2010,Mumbai,Diesel,171011,Manual,1,540000
+5466,Hyundai,i10MAGNA 1.2,2009,Chennai,Petrol,48964,Manual,1,257699
+3303,Maruti,DzireZXI Plus AMT,2019,Mumbai,Petrol,19147,Automatic,1,826000
+4157,Maruti,BalenoDELTA DDIS 190,2016,Mumbai,Diesel,162864,Manual,1,517699
+3769,Hyundai,i20SPORTZ 1.2 VTVT,2012,Mumbai,Petrol,36697,Manual,2,363799
+585,Hyundai,Elite i20ASTA 1.2,2015,Delhi,Petrol,47354,Manual,1,464899
+3990,Toyota,,2010,Mumbai,Petrol,85763,,3,276899
+2911,Maruti,SX4ZXI,2009,Mumbai,Petrol,53366,Manual,2,175000
+4919,Maruti,Wagon R 1.0VXI,2011,Bangalore,Petrol,94359,Manual,1,302699
+4473,Maruti,RitzVXI BS IV,2009,Mumbai,Petrol,72696,Manual,1,175599
+1553,Mahindra,ScorpioS7 140 BHP 2WD,2018,Delhi,Diesel,71335,Manual,1,1100000
+2920,Maruti,SwiftVDI,2011,Mumbai,Diesel,66356,Manual,1,367799
+777,Hyundai,Grand i10SPORTZ 1.2 KAPPA VTVT,2013,Delhi,Petrol,49276,Manual,3,398699
+3867,Maruti,Swift DzireVXI 1.2 BS IV,2016,Mumbai,Petrol,39389,Manual,1,580699
+4985,Hyundai,Elite i20ASTA 1.2 DUAL TONE,2018,Bangalore,Petrol,27247,Manual,1,760399
+1004,Maruti,IGNISZETA 1.2 K12,2017,Delhi,Petrol,34036,Manual,1,478000
+2824,Honda,Brio1.2 S MT I VTEC,2015,Mumbai,Petrol,32118,Manual,1,350000
+3025,Hyundai,Elite i20Magna Executive 1.2,2018,Mumbai,Petrol,5260,Manual,1,649000
+1127,Maruti,BalenoDELTA 1.2 K12,2017,Delhi,Petrol,37507,Manual,1,558099
+4102,Maruti,Swift DzireVDI BS IV,2013,Mumbai,Diesel,84797,Manual,1,496699
+3430,Maruti,Swift DzireVDI,2013,Mumbai,Diesel,161540,Manual,1,438899
+5680,Maruti,RitzVXI BS IV,2010,Chennai,Petrol,83163,Manual,3,267599
+2430,Toyota,Innova Crysta2.8 GX AT 7 STR,2019,Delhi,Diesel,30729,Automatic,1,1754199
+383,Ford,Ecosport1.5TITANIUM TDCI,2018,Hyderabad,Diesel,71483,Manual,1,784599
+4386,Maruti,BalenoDELTA 1.2 K12,2017,Mumbai,Petrol,30840,Manual,1,587699
+725,Hyundai,VernaFLUIDIC 1.6 SX VTVT,2014,Delhi,Petrol,47451,Manual,1,520899
+4424,Maruti,Alto K10VXI AMT,2016,Mumbai,Petrol,34256,Manual,1,312599
+1875,Honda,CitySV MT DIESEL,2014,Delhi,Diesel,79358,Manual,1,492000
+244,Maruti,AltoLXI,2007,Hyderabad,Petrol,132515,Manual,1,144899
+1064,Maruti,Swift DzireVDI BS IV,2015,Delhi,Diesel,69039,Manual,1,431299
+4345,Hyundai,i20ASTA 1.2,2009,Mumbai,Petrol,120578,Manual,2,229899
+1133,Ford,Ecosport1.5AMBIENTE TI VCT,2016,Delhi,Petrol,74781,Manual,2,524599
+1671,Toyota,Etios LivaGD,2013,Delhi,Diesel,105493,Manual,2,256499
+5698,Hyundai,Grand i10ASTA AT 1.2 KAPPA VTVT,2014,Chennai,Petrol,110322,Manual,1,362499
+1313,Maruti,Swift DzireVDI BS IV,2014,Delhi,Diesel,95770,Manual,1,374799
+2412,Honda,CityS MT PETROL,2010,Delhi,Petrol,87756,Manual,1,358599
+4616,Honda,Amaze1.2 SX MT I VTEC,2016,Bangalore,Petrol,33215,Manual,1,530899
+4084,Mahindra,XUV500W6 AT,2016,Mumbai,Diesel,49128,Automatic,1,1110599
+1136,Toyota,Innova2.5 VX 7 STR BS IV,2015,Delhi,Diesel,73147,Manual,2,852799
+211,Maruti,,2019,Hyderabad,Petrol,10348,,1,973399
+2901,Maruti,SwiftVXI,2018,Mumbai,Petrol,8000,Manual,1,635099
+2327,Hyundai,Creta1.6 SX PLUS DIESEL,2018,Delhi,Diesel,48639,Manual,1,1137799
+1178,Maruti,Swift DzireZDI,2013,Delhi,Diesel,88228,Manual,1,397299
+4782,Renault,,2018,Bangalore,Petrol,14176,,1,425499
+5765,Honda,Mobilio1.5 V I DTEC,2014,Chennai,Diesel,78595,Manual,1,525299
+5569,Maruti,Alto K10VXI OPT,2018,Chennai,Petrol,35899,Manual,1,394799
+5002,Maruti,Vitara BrezzaZDI,2018,Bangalore,Diesel,31071,Manual,1,847299
+4488,Hyundai,EonERA PLUS,2014,Bangalore,Petrol,24444,Manual,2,290299
+958,Maruti,SwiftVDI ABS,2015,Delhi,Diesel,59849,Manual,1,470199
+3609,Maruti,Wagon R 1.0LXI CNG,2017,Mumbai,Petrol + CNG,17999,Manual,1,450899
+617,Maruti,Alto 800LXI,2013,Delhi,Petrol,53237,Manual,1,191200
+3780,Hyundai,i20SPORTZ 1.2 VTVT,2013,Mumbai,Petrol,45254,Manual,1,447899
+235,Maruti,SwiftLDI,2009,Hyderabad,Diesel,84156,Manual,1,365699
+2146,Maruti,RitzVDI,2013,Delhi,Diesel,54316,Manual,1,241799
+3492,Landrover,Freelander 2TD4 SE,2014,Mumbai,Diesel,117361,Automatic,2,1482899
+616,Renault,KwidRXL,2020,Delhi,Petrol,12549,Manual,1,382999
+2109,Maruti,Alto K10LXI,2012,Delhi,Petrol,50067,Manual,1,188000
+4321,Hyundai,Creta1.6 SX VTVT,2019,Mumbai,Petrol,17046,Manual,1,1101099
+1265,Hyundai,Creta1.6 CRDI SX PLUS AUTO,2017,Delhi,Diesel,54815,Automatic,1,1125599
+2428,Maruti,Swift DzireVXI 1.2 BS IV,2017,Delhi,Petrol,64430,Manual,1,486799
+3991,Mahindra,XUV500W8 FWD,2015,Mumbai,Diesel,93753,Manual,1,832599
+4721,Hyundai,Santro XingGL,2008,Bangalore,Petrol + LPG,60152,Manual,1,230299
+2162,Renault,Kwid1.0 RXT Opt,2019,Delhi,Petrol,16685,Manual,1,386599
+864,Hyundai,i10MAGNA 1.2 KAPPA2,2011,Delhi,Petrol,72299,Manual,1,191000
+5899,Hyundai,Elite i20ASTA 1.4 CRDI,2015,Chennai,Diesel,77957,Manual,2,535399
+720,Maruti,RitzVXI,2009,Delhi,Petrol,87557,Manual,1,232799
+3688,Hyundai,Creta1.6 SX PLUS PETROL,2015,Mumbai,Petrol,57176,Manual,1,790000
+5836,Maruti,Alto 800VXI,2014,Chennai,Petrol,29878,Manual,1,251499
+1351,Maruti,CiazVDI+ SHVS,2016,Delhi,Diesel,67322,Manual,1,569000
+3444,Volkswagen,VentoCOMFORTLINE DIESEL,2014,Mumbai,Diesel,74078,Manual,1,450000
+1626,Honda,Jazz1.2 VX I-VTECH,2015,Delhi,Petrol,89422,Manual,1,477699
+2267,Maruti,SwiftVDI ABS,2015,Delhi,Diesel,76724,Manual,1,439099
+3173,Hyundai,i20ASTA 1.2,2012,Mumbai,Petrol,66639,Manual,1,405099
+2833,Hyundai,Grand i10SPORTS 1.2 VTVT,2014,Mumbai,Petrol,42967,Manual,2,372599
+959,Honda,CityS MT PETROL,2010,Delhi,Petrol,87755,Manual,2,323799
+5322,Hyundai,EonSPORTZ,2015,Chennai,Petrol,15346,Manual,3,320099
+3321,Maruti,,2016,Mumbai,Diesel,69011,,1,609000
+2040,Hyundai,Creta1.6 SX (O) CRDI,2015,Delhi,Diesel,24325,Manual,1,967299
+2889,MG,,2020,Mumbai,Diesel,5759,,1,1852499
+2910,Maruti,CelerioVXI AMT,2014,Mumbai,Petrol,11192,Automatic,2,321099
+2253,Honda,WR-V1.2 i-VTEC VX MT,2017,Delhi,Petrol,28894,Manual,1,755999
+4474,Maruti,DzireVXI,2017,Mumbai,Petrol,9487,Manual,1,602799
+2370,Maruti,SwiftZXI,2014,Delhi,Petrol,111086,Manual,1,395999
+4717,Hyundai,Grand i10ASTA 1.2 KAPPA VTVT OPT,2015,Bangalore,Petrol,33077,Manual,1,513799
+2719,Maruti,Vitara BrezzaVDI AMT,2019,Delhi,Diesel,51814,Manual,1,898099
+5859,Maruti,Vitara BrezzaZDI,2016,Chennai,Diesel,62482,Manual,1,689299
+870,Maruti,Swift DzireVDI BS IV,2014,Delhi,Diesel,66906,Manual,2,364899
+3207,Maruti,Vitara BrezzaVDI,2019,Mumbai,Diesel,21135,Manual,1,952499
+1732,Maruti,SwiftVDI,2013,Delhi,Diesel,144263,Manual,2,293799
+1795,Ford,Ecosport1.5TITANIUM TDCI,2014,Delhi,Diesel,65281,Manual,2,520000
+4566,Maruti,AltoLXI,2010,Bangalore,Petrol,47758,Manual,1,253999
+3073,Honda,Amaze1.2 EXMT I VTEC,2014,Mumbai,Petrol,54155,Manual,1,430999
+1124,Skoda,Rapid1.6 TDI MT AMBITION,2013,Delhi,Diesel,66577,Manual,1,384799
+4057,Ford,Figo1.4 ZXI DURATORQ,2011,Mumbai,Diesel,105505,Manual,1,215699
+57,Hyundai,i10MAGNA 1.2,2010,Hyderabad,Petrol,55317,Manual,1,312399
+3589,Hyundai,VernaFLUIDIC 1.6 SX VTVT,2013,Mumbai,Petrol,130768,Manual,1,442299
+5367,Volkswagen,PoloCOMFORTLINE 1.2L PETROL,2015,Chennai,Petrol,39268,Manual,1,467899
+5798,Hyundai,i10SPORTZ 1.2 KAPPA2,2011,Chennai,Petrol,112807,Manual,2,337999
+1256,Maruti,SwiftVXI,2018,Delhi,Petrol,58099,Manual,1,574799
+246,Maruti,SwiftVDI,2011,Hyderabad,Diesel,110597,Manual,1,330199
+4110,Maruti,Vitara BrezzaVDI AMT,2019,Mumbai,Diesel,66990,Manual,1,872386
+3235,Volkswagen,AmeoCOMFORTLINE 1.2,2016,Mumbai,Petrol,86431,Manual,2,411000
+5626,Maruti,SwiftVXI AMT,2019,Chennai,Petrol,13523,Automatic,1,658399
+3868,Nissan,MicraXL CVT (PETROL),2018,Mumbai,Petrol,21125,Automatic,1,619599
+857,Volvo,S60SUMMUM D5,2012,Delhi,Diesel,40899,Automatic,2,940499
+1826,Hyundai,,2015,Delhi,Diesel,207890,,1,633699
+4665,Maruti,Alto K10VXI,2014,Bangalore,Petrol,66079,Manual,1,334199
+3514,Renault,Kwid1.0 RXT Opt AT,2020,Mumbai,Petrol,2834,Automatic,1,480000
+214,Volkswagen,PoloTrendline 1.0 L Petrol,2019,Hyderabad,Petrol,42284,Manual,1,591999
+5548,Volkswagen,PoloHIGHLINE1.2L PETROL,2015,Chennai,Petrol,57417,Manual,2,480499
+3357,Toyota,Innova2.5 GX 8 STR BS IV,2012,Mumbai,Diesel,122351,Manual,1,723299
+1274,Ford,Ecosport1.5 TITANIUM TI VCT AT,2017,Delhi,Petrol,35515,Automatic,1,760000
+4238,Maruti,Vitara BrezzaLDI,2019,Mumbai,Diesel,24435,Manual,1,759499
+4164,Volkswagen,PoloHIGHLINE1.2L PETROL,2015,Mumbai,Petrol,44993,Manual,1,523399
+4228,Hyundai,i10SPORTZ 1.2 KAPPA2,2011,Mumbai,Petrol,99820,Manual,1,231699
+2402,Mahindra,,2019,Delhi,Diesel,13391,,1,790782
+138,Maruti,BalenoZETA DDIS 190,2015,Hyderabad,Diesel,65879,Manual,1,611899
+4637,Hyundai,i10SPORTZ 1.1 IRDE2,2014,Bangalore,Petrol,42135,Manual,1,399499
+2211,Maruti,SwiftLXI,2018,Delhi,Petrol,25400,Manual,1,482000
+2193,Maruti,SwiftVXI,2018,Delhi,Petrol,11550,Manual,1,518899
+5307,Maruti,Alto K10LXI,2010,Chennai,Petrol,33888,Manual,1,224499
+250,Toyota,Innova Crysta2.8 ZX AT 7 STR,2017,Hyderabad,Diesel,71780,Automatic,2,1799599
+1343,Chevrolet,BeatLS DIESEL,2014,Delhi,Diesel,73411,Manual,1,168810
+1577,Toyota,Corolla AltisD 4D J,2015,Delhi,Diesel,83358,Manual,1,721000
+4356,Honda,Amaze1.5 SMT I DTEC,2013,Mumbai,Diesel,116584,Manual,1,303399
+4198,Maruti,Wagon R 1.0LXI,2011,Mumbai,Petrol,61495,Manual,1,305199
+174,Maruti,Alto K10LXI,2011,Hyderabad,Petrol,92261,Manual,2,214899
+1921,Toyota,Etios LivaGD,2012,Delhi,Diesel,150244,Manual,2,301399
+4158,Maruti,CiazVDI,2015,Mumbai,Diesel,161403,Manual,1,554299
+3089,Toyota,Corolla AltisGL,2009,Mumbai,Petrol,65905,Manual,2,278000
+3046,Maruti,IGNISALPHA 1.2 K12,2017,Mumbai,Petrol,35879,Manual,2,467000
+2788,Hyundai,NEW SANTROSPORTZ 1.1,2019,Mumbai,Petrol,9521,Manual,1,495299
+2544,Maruti,Alto K10VXI,2016,Delhi,Petrol,63355,Manual,2,335699
+858,Maruti,Swift DzireVDI BS IV,2013,Delhi,Diesel,62602,Manual,1,349799
+5535,Hyundai,i10SPORTZ 1.2 AT,2010,Chennai,Petrol,64666,Automatic,1,319999
+1851,Audi,Q335 TDI Quattro,2015,Delhi,Diesel,87872,Automatic,1,1868999
+3856,Honda,Amaze1.2 SMT I VTEC,2014,Mumbai,Petrol,35265,Manual,1,423599
+3205,Maruti,ErtigaZXI,2014,Mumbai,Petrol,36604,Manual,1,628000
+2420,Hyundai,Elite i20ASTA 1.2,2015,Delhi,Petrol,55683,Manual,1,558799
+2677,Hyundai,New Elantra1.6 SX AT O,2018,Delhi,Diesel,44347,Automatic,1,1347299
+784,Hyundai,Grand i10SPORTZ 1.2 KAPPA VTVT,2016,Delhi,Petrol,35754,Manual,2,433899
+4055,Maruti,Wagon R 1.0VXI,2015,Mumbai,Petrol,70814,Manual,1,337899
+1513,Honda,CityV MT PETROL,2015,Delhi,Petrol,70633,Manual,2,656999
+300,Maruti,Swift DzireVXI 1.3,2009,Hyderabad,Petrol,173278,Manual,2,327599
+5428,Maruti,Alto 800LXI,2016,Chennai,Petrol,41120,Manual,2,280299
+4790,Maruti,Wagon R 1.0VXI,2014,Bangalore,Petrol,62642,Manual,1,395699
+4072,Mercedes,Benz CLA ClassCLA 200 CDI SPORT,2015,Mumbai,Diesel,73412,Manual,2,1889199
+4994,Maruti,Vitara BrezzaVDI,2019,Bangalore,Diesel,22808,Manual,1,861299
+4567,Hyundai,Santro XingGLS,2007,Bangalore,Petrol,8437,Manual,1,274099
+2769,Nissan,MicraXV CVT,2014,Mumbai,Petrol,43013,Automatic,1,374999
+1169,Maruti,Vitara BrezzaVDI,2018,Delhi,Diesel,50854,Manual,1,735000
+5908,Maruti,Swift DzireVDI BS IV,2013,Chennai,Diesel,162017,Manual,1,426299
+5734,Ford,Ecosport1.5AMBIENTE TI VCT,2015,Chennai,Petrol,85750,Manual,1,598999
+519,Maruti,SwiftLXI,2020,Delhi,Petrol,16684,Manual,1,574000
+4955,Maruti,BalenoSIGMA 1.2 K12,2018,Bangalore,Petrol,31289,Manual,1,615799
+2482,Hyundai,Grand i10MAGNA 1.2 KAPPA VTVT,2018,Delhi,Petrol,11991,Manual,3,499599
+507,Maruti,BalenoDELTA 1.2 K12,2019,Delhi,Petrol,17916,Manual,1,614299
+2382,Maruti,Swift DzireZDI,2016,Delhi,Diesel,162671,Manual,1,473499
+4146,Renault,DusterRXZ DIESEL 110,2012,Mumbai,Diesel,125767,Manual,2,501699
+3861,Maruti,CelerioZDI,2016,Mumbai,Diesel,57924,Manual,1,346399
+4201,Hyundai,VernaFLUIDIC 1.6 VTVT SX AT,2014,Mumbai,Petrol,33135,Automatic,1,529499
+4833,Hyundai,i10SPORTZ 1.2 AT KAPPA2,2013,Bangalore,Petrol,25060,Automatic,1,543099
+5642,Honda,,2018,Chennai,Petrol,29177,,1,684999
+3019,Hyundai,Verna1.6 SX VTVT,2018,Mumbai,Petrol,12699,Manual,1,851799
+4890,Maruti,SwiftVXI,2016,Bangalore,Petrol,60553,Manual,2,507599
+1607,Mahindra,TUV300T8,2017,Delhi,Diesel,64833,Manual,2,725099
+1347,Maruti,Swift DzireVDI BS IV,2012,Delhi,Diesel,94644,Manual,1,312899
+1238,Maruti,Wagon R 1.0VXI,2016,Delhi,Petrol,45321,Manual,1,375000
+1945,Toyota,Fortuner3.0 MT 4X4,2012,Delhi,Diesel,194439,Manual,1,1146399
+3936,Maruti,ErtigaVDI SHVS,2016,Mumbai,Diesel,43399,Manual,1,710399
+1922,Audi,,2014,Delhi,Diesel,95859,,3,1325000
+3287,Volkswagen,VentoHIGHLINE 1.2 TSI AT,2015,Mumbai,Petrol,87177,Manual,2,538899
+2510,Mahindra,ScorpioS7 140 BHP 2WD,2018,Delhi,Diesel,36232,Manual,1,1155199
+4272,Toyota,Innova Crysta2.8 GX AT 7 STR,2017,Mumbai,Diesel,98968,Automatic,1,1429999
+1593,Maruti,SwiftVDI ABS,2015,Delhi,Diesel,113889,Manual,1,396599
+5243,Hyundai,Santro XingGLS,2008,Bangalore,Petrol,33184,Manual,2,239799
+1763,Maruti,Alto 800LXI,2013,Delhi,Petrol,82016,Manual,1,195000
+2882,Honda,Amaze1.5 SX MT I DTEC,2014,Mumbai,Diesel,56436,Manual,1,407599
+4123,Skoda,Rapid1.5 TDI MT ELEGANCE,2015,Mumbai,Diesel,109203,Manual,2,442299
+220,Hyundai,i10SPORTZ 1.2,2008,Hyderabad,Petrol,89270,Manual,1,265699
+662,Tata,TIAGO NRGPETROL,2018,Delhi,Petrol,22997,Manual,1,496599
+1023,Toyota,EtiosGD,2012,Delhi,Diesel,65756,Manual,1,388299
+1267,Maruti,Swift DzireLDI BS IV,2014,Delhi,Diesel,56317,Manual,1,425099
+1069,Hyundai,Elite i20MAGNA 1.4 CRDI,2015,Delhi,Diesel,76443,Manual,1,464499
+4679,Tata,NanoXT TWIST,2015,Bangalore,Petrol,26137,Manual,2,226599
+1489,Toyota,Innova2.5 VX 7 STR BS IV,2013,Delhi,Diesel,92292,Manual,1,772299
+4544,Maruti,Alto K10LXI,2012,Bangalore,Petrol,10801,Manual,1,294599
+5589,Maruti,SwiftVXI,2017,Chennai,Petrol,36752,Manual,1,591799
+571,Maruti,SwiftVXI,2015,Delhi,Petrol,11047,Manual,1,498399
+2285,Hyundai,,2018,Delhi,Diesel,44510,,1,1193799
+4292,Maruti,SwiftVXI,2012,Mumbai,Petrol,47260,Manual,1,363199
+1653,Maruti,CiazALPHA 1.3 DDIS SHVS,2017,Delhi,Diesel,71358,Manual,1,675000
+884,Maruti,Alto 800LXI,2018,Delhi,Petrol,29465,Manual,1,280000
+4540,Renault,KwidRXT Opt,2016,Bangalore,Petrol,411,Manual,1,419199
+3830,Maruti,BalenoDELTA 1.2 K12,2018,Mumbai,Petrol,8519,Manual,1,627899
+356,Maruti,Swift DzireVDI,2013,Hyderabad,Diesel,52330,Manual,2,471499
+2359,Maruti,Swift DzireVXI 1.2 BS IV,2013,Delhi,Petrol,117081,Manual,2,361099
+3781,Maruti,Alto 800LXI,2014,Mumbai,Petrol,22626,Manual,2,260499
+4792,Hyundai,i10MAGNA 1.2,2009,Bangalore,Petrol,100339,Manual,2,284299
+4233,Maruti,,2019,Mumbai,Petrol,11689,,1,1013299
+1339,Maruti,SwiftVDI,2012,Delhi,Diesel,89809,Manual,1,290599
+5145,Renault,PulseRX Z DIESEL,2013,Bangalore,Diesel,56277,Manual,2,356099
+2835,Hyundai,Grand i10MAGNA 1.2 VTVT,2015,Mumbai,Petrol,16048,Manual,1,438099
+5222,Maruti,Vitara BrezzaZDI,2016,Bangalore,Diesel,24502,Manual,1,849899
+331,Toyota,Innova2.5 GX 8 STR BS IV,2012,Hyderabad,Diesel,105927,Manual,1,730399
+5176,Hyundai,Creta1.6 SX (O) CRDI,2015,Bangalore,Diesel,77458,Manual,2,1105399
+3995,Hyundai,,2019,Mumbai,Petrol,8459,,1,1099999
+1466,Maruti,Swift DzireVDI,2013,Delhi,Diesel,90775,Manual,1,349099
+4454,Maruti,Wagon R 1.0VXI,2013,Mumbai,Petrol,120570,Manual,1,335999
+2398,Volkswagen,PoloTRENDLINE 1.2L PETROL,2011,Delhi,Petrol,86336,Manual,2,233799
+4194,Maruti,Alto K10LXI,2012,Mumbai,Petrol,55072,Manual,3,177999
+2679,Hyundai,i10SPORTZ 1.2 KAPPA2,2010,Delhi,Petrol,82249,Manual,2,248699
+3457,Volkswagen,PoloHIGHLINE1.2L DIESEL,2012,Mumbai,Diesel,80363,Manual,1,360000
+4147,Toyota,Fortuner3.0 MT 4X4,2011,Mumbai,Diesel,190210,Manual,2,912099
+4976,Maruti,Swift DzireZXI 1.2 BS IV,2015,Bangalore,Petrol,80800,Manual,3,477999
+303,Maruti,Vitara BrezzaVDI AMT,2018,Hyderabad,Diesel,99039,Manual,2,763999
+698,Honda,CityS MT PETROL,2011,Delhi,Petrol,56073,Manual,1,412099
+328,Hyundai,i10SPORTZ 1.2 AT KAPPA2,2010,Hyderabad,Petrol,78735,Automatic,1,326199
+3901,Hyundai,Elite i20ASTA 1.2,2017,Mumbai,Petrol,19113,Manual,1,611899
+178,Maruti,AltoLXI CNG,2012,Hyderabad,Petrol + CNG,80388,Manual,2,202599
+1946,Renault,Duster85 PS RXL,2013,Delhi,Diesel,106391,Manual,2,476999
+5472,Maruti,Wagon R 1.0VXI PLUS AMT,2018,Chennai,Petrol,16640,Automatic,1,487599
+5308,Maruti,AltoLXI,2011,Chennai,Petrol,21809,Manual,1,267899
+4388,Hyundai,i20MAGNA 1.2 VTVT,2013,Mumbai,Petrol + CNG,98182,Manual,1,340499
+1157,Maruti,Swift DzireVDI BS IV,2012,Delhi,Diesel,77500,Manual,1,422499
+3264,Ford,Figo1.4 LXI DURATORQ,2013,Mumbai,Diesel,53394,Manual,1,275000
+3146,Maruti,SwiftVXI,2018,Mumbai,Petrol,38198,Manual,1,619599
+4507,Maruti,Eeco5 STR WITH AC PLUSHTR,2019,Bangalore,Petrol,5711,Manual,1,486799
+4165,Hyundai,Creta1.6 SX PLUS AUTO,2018,Mumbai,Petrol,39511,Automatic,1,1163399
+406,Maruti,CiazALPHA 1.5 MT VVT SHVS,2018,Hyderabad,Petrol,18515,Manual,1,732799
+781,Maruti,AltoLXI,2008,Delhi,Petrol,54799,Manual,1,117599
+5690,Maruti,Alto 800LXI,2013,Chennai,Petrol,58171,Manual,2,323999
+5697,Hyundai,Elite i20ASTA 1.2 (O),2019,Chennai,Petrol,11172,Manual,1,727899
+1043,Maruti,Wagon R 1.0VXI,2018,Delhi,Petrol,36481,Manual,1,395099
+4012,Volkswagen,VentoTRENDLINE DIESEL,2010,Mumbai,Diesel,62983,Manual,1,340999
+2223,Maruti,Zen EstiloLXI,2010,Delhi,Petrol,66275,Manual,2,183699
+2627,Maruti,CiazDELTA 1.3 DDIS SHVS,2018,Delhi,Diesel,129155,Manual,1,792499
+140,Maruti,Vitara BrezzaVDI AMT,2018,Hyderabad,Diesel,8592,Manual,1,901099
+3087,Nissan,MicraXV CVT,2015,Mumbai,Petrol,28633,Automatic,1,460000
+4162,Maruti,SwiftVXI,2012,Mumbai,Petrol,67065,Manual,1,359999
+2075,Toyota,,2011,Delhi,Petrol,43114,,1,416799
+4911,Maruti,SwiftVXI,2014,Bangalore,Petrol,60963,Manual,1,466899
+4517,Hyundai,i10MAGNA 1.2 KAPPA2,2010,Bangalore,Petrol,25571,Manual,1,344299
+4343,Honda,CityV MT PETROL,2012,Mumbai,Petrol,109760,Manual,1,417399
+5291,Toyota,Innova2.5 VX 8 STR BS IV,2012,Bangalore,Diesel,128797,Manual,2,909499
+3655,Maruti,CiazVXI PLUS,2015,Mumbai,Petrol,48551,Manual,1,560199
+4565,Maruti,Wagon R 1.0VXI,2013,Bangalore,Petrol,23353,Manual,1,410399
+3001,Honda,Amaze1.5 EXMT I DTEC,2013,Mumbai,Diesel,57650,Manual,2,383999
+1317,Maruti,SwiftLXI OPT,2015,Delhi,Petrol,82431,Manual,1,366299
+2853,Honda,Brio1.2 S MT I VTEC,2012,Mumbai,Petrol,62257,Manual,1,335799
+1734,Mercedes,Benz E ClassE 220 CDI ELEGANCE,2013,Delhi,Diesel,69864,Automatic,3,1217699
+2915,Maruti,Vitara BrezzaZXI +,2020,Mumbai,Petrol,4728,Manual,1,1100299
+2090,Honda,Amaze1.2 EMT I VTEC,2013,Delhi,Petrol,28181,Manual,1,304099
+5710,Hyundai,Grand i10ASTA 1.2 KAPPA VTVT,2018,Chennai,Petrol,54187,Manual,1,517199
+5411,Maruti,Wagon R 1.0VXI,2012,Chennai,Petrol,51551,Manual,1,330399
+3121,Honda,CityS AT,2008,Mumbai,Petrol,73921,Automatic,2,240000
+894,Hyundai,Grand i10magna 1.2 crdi,2018,Delhi,Diesel,63695,Manual,1,493899
+954,Maruti,ErtigaVDI SHVS,2017,Delhi,Diesel,49237,Manual,1,657000
+5754,Maruti,SwiftVXI,2015,Chennai,Petrol,86119,Manual,2,449399
+313,Maruti,Alto K10VXI,2015,Hyderabad,Petrol,33573,Manual,1,286599
+2942,Maruti,CelerioVXI AMT,2014,Mumbai,Petrol,25561,Automatic,1,417599
+1751,Hyundai,,2015,Delhi,Diesel,117182,,1,781999
+4706,Maruti,CelerioVXI (O) AMT,2016,Bangalore,Petrol,30904,Automatic,1,503599
+5681,Ford,Figo1.2 ZXI DURATEC,2010,Chennai,Petrol,83014,Manual,2,274199
+131,Maruti,Wagon RLXI,2009,Hyderabad,Petrol,68635,Manual,2,238699
+998,Chevrolet,Aveo U VALS 1.2,2012,Delhi,Petrol,71131,Manual,1,165000
+2276,Maruti,SwiftZDI,2012,Delhi,Diesel,79122,Manual,2,363499
+4175,Toyota,Etios LivaGD,2012,Mumbai,Diesel,51484,Manual,1,301199
+2368,Maruti,Wagon R 1.0LXI CNG,2013,Delhi,Petrol + CNG,124636,Manual,2,237499
+5551,Maruti,SwiftVDI,2013,Chennai,Diesel,66970,Manual,2,430999
+2575,Maruti,Vitara BrezzaZDI AMT,2018,Delhi,Diesel,56810,Automatic,1,963899
+2350,Maruti,Alto 800LXI,2014,Delhi,Petrol,134007,Manual,1,194199
+1968,Hyundai,XcentS 1.1 CRDI,2014,Delhi,Diesel,94768,Manual,1,300000
+5772,Mahindra,XUV500W10,2015,Chennai,Diesel,107564,Manual,1,1110499
+2365,Maruti,Eeco7 STR,2014,Delhi,Petrol + CNG,71861,Manual,1,227000
+5392,Maruti,Wagon R 1.0VXI,2016,Chennai,Petrol,33463,Manual,1,392599
+908,Maruti,ErtigaVXI SMART HYBRID,2019,Delhi,Petrol,20173,Manual,1,816799
+5803,Hyundai,i10SPORTZ 1.2,2009,Chennai,Petrol,135372,Manual,1,239099
+551,Datsun,Redi GoS 1.0,2019,Delhi,Petrol,13752,Manual,1,336199
+1810,Maruti,SwiftVDI ABS,2015,Delhi,Diesel,104093,Manual,1,608399
+4819,Hyundai,VernaFLUIDIC 1.6 SX VTVT,2013,Bangalore,Petrol,42627,Manual,1,533299
+5133,Hyundai,Grand i10SPORTS 1.2 VTVT,2015,Bangalore,Petrol,45929,Manual,1,475299
+4476,Hyundai,i20SPORTZ 1.4 CRDI,2013,Mumbai,Diesel,88809,Manual,1,379099
+1930,Toyota,Fortuner3.0 AT 4X2,2013,Delhi,Diesel,154297,Automatic,1,1338899
+3197,Hyundai,i20SPORTZ 1.4 CRDI,2012,Mumbai,Diesel,73606,Manual,1,360000
+5702,Honda,Brio1.2 S MT I VTEC,2012,Chennai,Petrol,81396,Manual,1,361899
+5420,Nissan,Micra ActiveXL(O),2018,Chennai,Petrol,11813,Manual,1,513099
+4764,Maruti,S CrossZETA 1.3,2016,Bangalore,Diesel,31699,Manual,2,725899
+5415,Maruti,Eeco5 STR WITH AC PLUSHTR,2017,Chennai,Petrol,24142,Manual,1,453699
+340,Maruti,DzireVXI,2017,Hyderabad,Petrol,12576,Manual,1,622801
+1312,Maruti,Swift DzireVDI BS IV,2013,Delhi,Diesel,83315,Manual,1,369399
+825,Maruti,Alto 800VXI,2017,Delhi,Petrol,65480,Manual,1,307999
+4641,Maruti,Eeco5 STR WITH AC PLUSHTR,2016,Bangalore,Petrol,38114,Manual,1,379599
+4185,Hyundai,Grand i10ASTA 1.2 KAPPA VTVT,2015,Mumbai,Petrol,34314,Manual,2,348799
+4663,Hyundai,Santro XingGLS,2013,Bangalore,Petrol,45209,Manual,2,287099
+5458,Hyundai,EonERA PLUS,2017,Chennai,Petrol,41998,Manual,1,351299
+3809,Hyundai,i10MAGNA 1.1 IRDE2,2012,Mumbai,Petrol,33209,Manual,1,294199
+1793,Renault,DusterRXL PETROL 104,2015,Delhi,Petrol,138957,Manual,1,531599
+4357,Maruti,Wagon RLXI,2009,Mumbai,Petrol,72047,Manual,1,186099
+610,Maruti,AltoLXI,2009,Delhi,Petrol,31579,Manual,1,167999
+4077,Ford,,2019,Mumbai,Petrol,9675,,1,1014399
+5424,Hyundai,EonD LITE PLUS,2016,Chennai,Petrol,39041,Manual,1,303699
+685,Maruti,Alto 800LXI,2018,Delhi,Petrol,20128,Manual,1,353799
+3649,Honda,CityS MT PETROL,2009,Mumbai,Petrol,49788,Manual,4,194199
+3934,Hyundai,,2019,Mumbai,Petrol,5450,,1,1138099
+1410,Maruti,Alto K10LXI,2016,Delhi,Petrol,56793,Manual,1,275399
+2122,Hyundai,CretaSX PETROL MT,2020,Delhi,Petrol,7383,Manual,1,1430899
+3618,Hyundai,VernaFLUIDIC 1.6 SX VTVT OPT AT,2011,Mumbai,Petrol,41717,Automatic,1,425899
+2224,Toyota,EtiosVX,2016,Delhi,Petrol + CNG,40276,Manual,1,558599
+3913,Maruti,SwiftZDI,2016,Mumbai,Diesel,42484,Manual,1,574499
+2671,Maruti,Swift DzireZDI,2013,Delhi,Diesel,65239,Manual,1,472299
+2661,Honda,Amaze1.2 S CVT I VTEC,2019,Delhi,Petrol,20444,Automatic,1,701500
+1889,Maruti,SwiftVDI,2012,Delhi,Diesel,127383,Manual,1,344199
+1414,Honda,CityS MT PETROL,2010,Delhi,Petrol,113701,Manual,1,350599
+614,Maruti,Swift DzireZDI,2012,Delhi,Diesel,52072,Manual,1,363299
+2825,Maruti,Alto 800LXI,2013,Mumbai,Petrol,23526,Manual,1,269899
+2691,Maruti,Vitara BrezzaZDI,2017,Delhi,Diesel,41289,Manual,1,763799
+4615,Hyundai,i10SPORTZ 1.2,2010,Bangalore,Petrol,36981,Manual,1,329799
+3144,Maruti,SwiftZDI,2012,Mumbai,Diesel,123914,Manual,1,374499
+4300,Maruti,SwiftZDI,2014,Mumbai,Diesel,50674,Manual,1,463899
+1296,Maruti,Swift DzireVDI BS IV,2013,Delhi,Diesel,78368,Manual,1,415799
+1721,Maruti,Swift DzireVDI BS IV,2013,Delhi,Diesel,84311,Manual,1,395099
+961,Maruti,BalenoZETA 1.2 K12 AMT,2017,Delhi,Petrol,34677,Automatic,1,625000
+3520,Mercedes,Benz E ClassE 200 AVANTGARDE,2012,Mumbai,Petrol,98842,Manual,2,966899
+1782,Maruti,Wagon R 1.0VXI,2013,Delhi,Petrol,84654,Manual,1,275199
+2991,MG,,2020,Mumbai,Petrol,3677,,1,1475000
+4455,Maruti,SwiftVDI,2012,Mumbai,Diesel,170576,Manual,1,409099
+1298,Mercedes,Benz CLA ClassCLA 200 SPORT,2016,Delhi,Petrol,33108,Automatic,2,2148299
+3933,Maruti,SwiftVDI,2011,Mumbai,Diesel,80805,Manual,2,371799
+3621,Volkswagen,PoloCOMFORTLINE 1.2L PETROL,2013,Mumbai,Petrol,21404,Manual,1,314999
+3104,Ford,Figo Aspire1.5 TREND DIESEL,2018,Mumbai,Diesel,47965,Manual,1,551699
+86,Maruti,Alto 800LXI,2014,Hyderabad,Petrol,32811,Manual,1,290099
+4626,Hyundai,EonD LITE PLUS,2013,Bangalore,Petrol,55546,Manual,3,297899
+3160,Hyundai,Elite i20ASTA 1.2 (O),2017,Mumbai,Petrol,11225,Manual,1,762244
+4623,Maruti,RitzVXI BS IV,2011,Bangalore,Petrol,62420,Manual,1,378599
+1809,Toyota,Innova2.5 GX 7 STR BS IV,2013,Delhi,Diesel,111759,Manual,2,545000
+4858,Mahindra,,2019,Bangalore,Petrol,30916,,1,1089399
+2716,Maruti,ErtigaVDI SHVS,2016,Delhi,Diesel,32226,Manual,1,753099
+5616,Maruti,CelerioZXI AMT,2016,Chennai,Petrol,57563,Automatic,1,418999
+234,Maruti,Swift DzireVXI 1.2 BS IV,2015,Hyderabad,Petrol,107589,Manual,1,522799
+1140,Honda,CityS MT DIESEL,2014,Delhi,Diesel,69406,Manual,1,487499
+1731,Maruti,SwiftVDI,2013,Delhi,Diesel,103557,Manual,2,349299
+3561,Ford,,2019,Mumbai,Petrol,10868,,1,989099
+3526,Honda,Brio1.2 S MT I VTEC,2015,Mumbai,Petrol,41014,Manual,1,334500
+3428,Toyota,Innova2.5 G2,2010,Mumbai,Diesel,142988,Manual,2,511000
+3240,Maruti,ErtigaVDI SHVS,2017,Mumbai,Diesel,59847,Manual,1,711799
+1214,Maruti,RitzVXI GENUS,2010,Delhi,Petrol,80283,Manual,2,202000
+1830,Honda,CityS MT PETROL,2014,Delhi,Petrol,171211,Manual,1,405499
+1811,Maruti,CiazZDI+ SHVS RS MT,2016,Delhi,Diesel,85077,Manual,1,641499
+4171,Maruti,AltoLXI,2011,Mumbai,Petrol,17340,Manual,1,200799
+3063,Maruti,Celerio XVxi AMT,2019,Mumbai,Petrol,10046,Automatic,1,499000
+3677,Maruti,SwiftVDI ABS,2008,Mumbai,Diesel,108344,Manual,2,183499
+4670,Maruti,RitzVXI BS IV,2011,Bangalore,Petrol,60921,Manual,2,360299
+3308,Maruti,Alto K10VXI,2015,Mumbai,Petrol,62298,Manual,1,309899
+4931,Hyundai,Santro XingGLS,2010,Bangalore,Petrol,97395,Manual,1,272399
+5372,Hyundai,Grand i10SPORTS 1.2 VTVT,2013,Chennai,Petrol,30420,Manual,1,416599
+3190,Maruti,Vitara BrezzaVDI,2017,Mumbai,Diesel,24165,Manual,1,748799
+3054,Maruti,CelerioVXI CNG,2017,Mumbai,Petrol + CNG,82973,Manual,1,427099
+3411,Maruti,S CrossDELTA 1.3,2017,Mumbai,Diesel,103539,Manual,1,696099
+3486,Volkswagen,PoloCOMFORTLINE 1.2L DIESEL,2013,Mumbai,Diesel,85577,Manual,2,425000
+5563,Hyundai,i20SPORTZ 1.4 CRDI,2013,Chennai,Diesel,69617,Manual,1,360699
+855,Maruti,Wagon R 1.0VXI AMT,2015,Delhi,Petrol,41092,Automatic,1,350000
+2149,Mahindra,Kuv100K8 6 STR,2016,Delhi,Petrol,45326,Manual,1,391899
+5323,Maruti,Eeco5 STR WITH AC PLUSHTR,2017,Chennai,Petrol,9328,Manual,1,430999
+4554,Maruti,,2015,Bangalore,Petrol,12593,,2,379199
+570,Honda,Amaze1.2 VXMT I VTEC,2015,Delhi,Petrol,27407,Manual,1,491999
+574,Maruti,SwiftVDI ABS,2015,Delhi,Diesel,44379,Manual,1,447799
+629,Hyundai,Grand i10MAGNA 1.2 VTVT,2016,Delhi,Petrol,36143,Manual,1,385000
+1552,Ford,Ecosport1.5TITANIUM TDCI,2014,Delhi,Diesel,73120,Manual,1,525000
+2258,Ford,Ecosport1.5 TREND TDCI,2014,Delhi,Diesel,87448,Manual,2,394299
+5794,Hyundai,i10MAGNA 1.2 KAPPA2,2012,Chennai,Petrol,138629,Manual,1,320899
+5861,Maruti,Zen EstiloVXI,2012,Chennai,Petrol,76275,Manual,1,281999
+5027,Hyundai,i20ASTA 1.2,2010,Bangalore,Petrol,77770,Manual,1,429299
+4421,Maruti,Alto 800LXI,2016,Mumbai,Petrol,36692,Manual,1,279599
+3426,Honda,Amaze1.2 SAT I VTEC,2015,Mumbai,Petrol,115022,Automatic,1,429999
+4177,Hyundai,i20SPORTZ 1.2 VTVT,2013,Mumbai,Petrol,30709,Manual,1,430799
+741,Maruti,SwiftVXI,2015,Delhi,Petrol,35725,Manual,1,490199
+3378,Maruti,ErtigaZDI SHVS,2016,Mumbai,Diesel,96172,Manual,1,727799
+3270,Maruti,Vitara BrezzaZDI,2017,Mumbai,Diesel,74197,Manual,1,769583
+460,Hyundai,Grand i10MAGNA 1.2 KAPPA VTVT,2016,Delhi,Petrol,19017,Manual,2,410499
+1590,Maruti,Swift DzireLDI BS IV,2015,Delhi,Diesel,99782,Manual,1,374399
+1861,Maruti,DzireVXI,2017,Delhi,Petrol,77926,Manual,1,600000
+5279,Mahindra,,2018,Bangalore,Diesel,33834,,1,1455899
+173,Maruti,AltoLXI,2012,Hyderabad,Petrol,45552,Manual,2,281099
+4394,Hyundai,i20MAGNA O 1.2,2011,Mumbai,Petrol,57798,Manual,4,261599
+1180,Maruti,SwiftVDI,2015,Delhi,Diesel,86567,Manual,1,370799
+4071,Maruti,RitzVDI,2012,Mumbai,Diesel,109285,Manual,1,316199
+2156,Maruti,BalenoZETA 1.2 K12,2017,Delhi,Petrol,37288,Manual,1,495099
+3731,Maruti,Vitara BrezzaLDI OPT,2018,Mumbai,Diesel,28641,Manual,1,742599
+5842,Hyundai,Grand i10MAGNA 1.2 KAPPA VTVT,2017,Chennai,Petrol,14965,Manual,1,491899
+4034,Hyundai,,2018,Mumbai,Diesel,30872,,1,1408899
+115,Maruti,AltoLXI,2009,Hyderabad,Petrol,54950,Manual,1,176999
+271,Maruti,CelerioVXI AMT,2014,Hyderabad,Petrol,141639,Automatic,3,351199
+3179,Honda,CityS MT PETROL,2009,Mumbai,Petrol,86276,Manual,2,230000
+1286,Tata,TiagoXM 1.2 REVOTRON,2016,Delhi,Petrol,68892,Manual,1,352000
+5909,Honda,Amaze1.5 EXMT I DTEC,2014,Chennai,Diesel,106819,Manual,1,426899
+3537,Skoda,SuperbELEGANCE 1.8 TSI MT,2012,Mumbai,Petrol,32144,Manual,1,480599
+891,Maruti,SwiftVDI,2013,Delhi,Diesel,62639,Manual,2,339599
+5814,Maruti,CelerioZXI AMT,2016,Chennai,Petrol,148728,Automatic,1,456499
+3890,Ford,Ecosport1.5 TITANIUM TI VCT AT,2016,Mumbai,Petrol,39012,Automatic,2,674199
+801,Maruti,Alto K10LXI,2013,Delhi,Petrol,40184,Manual,1,276999
+4587,Hyundai,EonERA PLUS,2014,Bangalore,Petrol,31491,Manual,2,293999
+778,Hyundai,VernaFLUIDIC 1.6 SX VTVT,2016,Delhi,Petrol,26410,Manual,1,672000
+3849,Maruti,Alto K10VXI,2014,Mumbai,Petrol,60402,Manual,1,262399
+5137,Maruti,SwiftZXI+,2019,Bangalore,Petrol,7216,Manual,1,741500
+2301,Maruti,RitzLXI,2012,Delhi,Petrol,102747,Manual,1,229999
+1955,Maruti,AltoLX,2008,Delhi,Petrol,68064,Manual,1,91000
+5857,Hyundai,i10ASTA 1.2,2008,Chennai,Petrol,74711,Manual,4,201399
+3740,Maruti,Swift DzireVXI,2009,Mumbai,Petrol,42533,Manual,2,269199
+779,Maruti,BalenoDELTA 1.2 K12,2017,Delhi,Petrol,87865,Manual,1,468799
+3135,Mercedes,Benz C Class200 K ELEGANCE AT,2009,Mumbai,Petrol,67315,Automatic,1,465000
+2204,Maruti,AltoLXI,2019,Delhi,Petrol,25191,Manual,1,312199
+441,Maruti,CelerioZXI,2014,Delhi,Petrol,35828,Manual,2,359199
+4037,Jeep,,2017,Mumbai,Diesel,67410,,1,1520099
+1010,Hyundai,EonERA PLUS,2014,Delhi,Petrol,40438,Manual,2,276899
+2947,Maruti,IGNISZETA 1.2 K12,2018,Mumbai,Petrol,27599,Manual,1,495000
+1620,Hyundai,i10SPORTZ 1.2 KAPPA2,2011,Delhi,Petrol,89631,Manual,1,314999
+2378,Mercedes,Benz C ClassC 220 CDI CLASSIC,2012,Delhi,Diesel,108785,Automatic,1,672000
+1481,Hyundai,Elite i20ASTA 1.4 CRDI,2015,Delhi,Diesel,82388,Manual,1,471699
+3944,Hyundai,,2018,Mumbai,Petrol,10105,,1,474899
+1291,Maruti,Alto 800LXI,2018,Delhi,Petrol,33424,Manual,1,351799
+3133,Hyundai,i10SPORTZ 1.2 KAPPA2,2010,Mumbai,Petrol,57127,Manual,1,230000
+2290,Honda,WR-V1.5 i-DTEC S MT,2017,Delhi,Diesel,79597,Manual,1,561099
+3300,Maruti,ErtigaVDI SHVS LIMITED EDITION,2018,Mumbai,Diesel,54359,Manual,1,878899
+3124,Maruti,SwiftVDI AMT,2018,Mumbai,Diesel,32470,Automatic,1,718499
+4150,Maruti,SwiftZDI,2017,Mumbai,Diesel,142321,Manual,1,590599
+3548,Volkswagen,AmeoHIGHLINE 1.2,2016,Mumbai,Petrol,29098,Manual,1,545799
+2602,Volkswagen,PoloHIGHLINE1.2L DIESEL,2013,Delhi,Diesel,108349,Manual,1,443099
+2555,Honda,Jazz1.2 V MT,2015,Delhi,Petrol,82135,Manual,3,410699
+390,Maruti,SwiftLDI BS IV,2013,Hyderabad,Diesel,85915,Manual,1,391599
+1062,Maruti,Alto 800LXI,2015,Delhi,Petrol,65644,Manual,1,235199
+2668,Maruti,Vitara BrezzaVDI OPT,2017,Delhi,Diesel,42723,Manual,1,728799
+5603,Maruti,Swift DzireVDI BS IV,2016,Chennai,Diesel,46150,Manual,1,667799
+649,Honda,Amaze1.5 SMT I DTEC,2013,Delhi,Diesel,56121,Manual,1,281299
+403,Toyota,Innova2.5 VX 7 STR BS IV,2012,Hyderabad,Diesel,134217,Manual,1,571599
+127,Honda,Amaze1.2 SMT I VTEC,2015,Hyderabad,Petrol,37907,Manual,1,466399
+105,Honda,Amaze1.2 VXMT I VTEC,2017,Hyderabad,Petrol,17922,Manual,2,516399
+387,Maruti,Alto K10LXI,2010,Hyderabad,Petrol,102362,Manual,2,186799
+1587,Toyota,Etios LivaGD,2013,Delhi,Diesel,110645,Manual,1,292999
+1013,Maruti,Vitara BrezzaZDI,2016,Delhi,Diesel,58078,Manual,1,643799
+4668,Hyundai,i10SPORTZ 1.2 KAPPA2,2012,Bangalore,Petrol,54131,Manual,1,366899
+798,Honda,CityS MT PETROL,2012,Delhi,Petrol,72095,Manual,1,386799
+5653,Maruti,SwiftVDI ABS,2015,Chennai,Diesel,65160,Manual,2,465199
+3956,KIA,SELTOSHTK 1.5 PETROL,2019,Mumbai,Petrol,12872,Manual,1,1172999
+1486,Mahindra,TUV300T8,2015,Delhi,Diesel,49754,Manual,1,555954
+1119,Hyundai,VernaFLUIDIC 1.6 EX CRDI,2013,Delhi,Diesel,32862,Manual,2,466799
+1908,Hyundai,i20SPORTZ 1.4 CRDI,2013,Delhi,Diesel,114943,Manual,2,346099
+920,Honda,Jazz1.2 S MT,2017,Delhi,Petrol,35279,Manual,1,513299
+4086,Honda,Amaze1.2 SMT I VTEC,2013,Mumbai,Petrol,105820,Manual,1,406399
+5366,Maruti,,2015,Chennai,Petrol,31802,,2,365699
+3201,Maruti,Vitara BrezzaZDI PLUS DUAL TONE,2018,Mumbai,Diesel,37061,Manual,1,892299
+3366,Nissan,SunnyXV DIESEL,2012,Mumbai,Diesel,100477,Manual,1,305000
+677,Honda,CityS MT PETROL,2010,Delhi,Petrol,35578,Manual,1,390599
+935,Toyota,EtiosVX,2016,Delhi,Petrol,67669,Manual,1,474000
+448,Maruti,SwiftLXI,2018,Delhi,Petrol,12268,Manual,1,485599
+974,Maruti,SwiftVXI,2011,Delhi,Petrol,78545,Manual,1,331799
+708,Maruti,Alto 800LXI,2018,Delhi,Petrol,11373,Manual,1,326672
+5471,Maruti,Wagon R 1.0VXI,2013,Chennai,Petrol,57595,Manual,2,359599
+987,Maruti,Vitara BrezzaLDI OPT,2017,Delhi,Diesel,50363,Manual,1,725000
+1309,Renault,Duster85 PS RXE,2013,Delhi,Diesel,84715,Manual,2,379399
+1245,Nissan,TerranoXL P,2016,Delhi,Petrol,61139,Manual,2,519499
+5898,Honda,Jazz1.2 V AT,2015,Chennai,Petrol,81461,Automatic,2,483099
+3026,Maruti,DzireVXI AMT,2017,Mumbai,Petrol,10114,Automatic,1,665000
+3566,Tata,NEXONXZ+ 1.5,2018,Mumbai,Diesel,30464,Manual,1,838099
+253,Maruti,Wagon R 1.0VXI,2014,Hyderabad,Petrol,90978,Manual,2,362199
+567,Maruti,Alto 800LXI,2016,Delhi,Petrol,40565,Manual,2,281599
+3603,Hyundai,i20ASTA 1.2,2011,Mumbai,Petrol,38262,Manual,1,268099
+5711,Maruti,Swift DzireVXI 1.2 BS IV,2015,Chennai,Petrol,95389,Manual,1,486699
+3211,Toyota,GlanzaV MT PETROL,2019,Mumbai,Petrol,19928,Manual,1,755000
+4856,Maruti,Swift DzireVXI 1.2 BS IV,2013,Bangalore,Petrol,56518,Manual,2,484299
+4141,Maruti,ErtigaVXI,2012,Mumbai,Petrol,94872,Manual,2,556299
+3251,Maruti,DzireVDI,2019,Mumbai,Diesel,43858,Manual,1,786399
+4170,Volkswagen,VentoHIGHLINE TDI AT,2015,Mumbai,Diesel,103483,Automatic,1,547499
+2092,Chevrolet,BeatPS PETROL,2010,Delhi,Petrol,43708,Manual,2,128500
+1091,Maruti,Swift DzireVDI BS IV,2013,Delhi,Diesel,76462,Manual,1,373499
+795,Honda,Amaze1.5 VXMT I DTEC,2013,Delhi,Diesel,63748,Manual,3,285999
+757,Maruti,CelerioVXI AMT,2014,Delhi,Petrol,55769,Automatic,1,392299
+349,Nissan,MicraXE DIESEL,2013,Hyderabad,Diesel,50151,Manual,1,301599
+727,Hyundai,VENUE1.0L Turbo GDI SX MT,2020,Delhi,Petrol,10339,Manual,1,1000000
+2580,Maruti,SwiftVDI,2012,Delhi,Diesel,83380,Manual,1,453699
+1307,Hyundai,i20SPORTZ 1.2 O,2011,Delhi,Petrol,68000,Manual,1,327199
+1656,Maruti,SwiftLDI BS IV,2012,Delhi,Diesel,123852,Manual,1,232599
+1776,Maruti,ErtigaVDI ABS,2013,Delhi,Diesel,118878,Manual,3,505699
+2297,Renault,Duster85 PS RXL OPT,2014,Delhi,Diesel,83433,Manual,1,385899
+4310,Maruti,ErtigaZXI,2015,Mumbai,Petrol,31048,Manual,1,640699
+933,Maruti,SwiftLXI,2014,Delhi,Petrol,61924,Manual,1,421199
+1146,Hyundai,Elite i20Magna Executive 1.2,2018,Delhi,Petrol,28544,Manual,1,580000
+4804,Hyundai,i10SPORTZ 1.2 KAPPA2,2012,Bangalore,Petrol,108611,Manual,1,346399
+2419,Ford,Ecosport1.5TITANIUM TDCI,2016,Delhi,Diesel,39766,Manual,1,683299
+2457,Maruti,Alto K10VXI,2016,Delhi,Petrol,18003,Manual,1,320099
+3293,Maruti,CelerioVXI,2015,Mumbai,Petrol,60748,Manual,1,370699
+2767,Hyundai,Grand i10SPORTS 1.2 VTVT,2014,Mumbai,Petrol,25150,Manual,1,410999
+1076,Renault,KwidRXT Opt,2016,Delhi,Petrol,87631,Manual,1,237199
+5380,Chevrolet,SparkLT 1.0,2012,Chennai,Petrol,27264,Manual,1,206599
+4331,Maruti,DzireZDI Plus AMT,2017,Mumbai,Diesel,61713,Automatic,1,780999
+3388,Tata,HexaXM+,2019,Mumbai,Diesel,56090,Manual,1,1240099
+3690,Honda,CityZX CVT,2017,Mumbai,Petrol,12369,Automatic,1,1015499
+840,Maruti,IGNISDELTA 1.2 K12,2018,Delhi,Petrol,30591,Manual,2,466899
+4151,BMW,X1SDRIVE 20D,2011,Mumbai,Diesel,166437,Automatic,1,851199
+2961,Maruti,BalenoDELTA 1.2 K12,2016,Mumbai,Petrol,20909,Manual,1,538899
+739,Maruti,Swift DzireVXI,2009,Delhi,Petrol,44248,Manual,1,207000
+5504,Maruti,Alto K10VXI,2017,Chennai,Petrol,36458,Manual,2,329199
+558,Hyundai,i20MAGNA O 1.2,2012,Delhi,Petrol,21419,Manual,1,325000
+1352,Maruti,Vitara BrezzaZDI PLUS DUAL TONE,2017,Delhi,Diesel,19772,Manual,1,850000
+2129,Hyundai,i20SPORTZ 1.2 VTVT,2014,Delhi,Petrol + CNG,45890,Manual,3,350799
+1098,Maruti,SwiftVDI ABS,2014,Delhi,Diesel,97711,Manual,1,384299
+2134,Honda,Mobilio1.5 S I DTEC,2015,Delhi,Diesel,43196,Manual,2,434599
+4261,Hyundai,,2018,Mumbai,Diesel,52987,,1,976399
+2906,Maruti,Alto K10VXI,2016,Mumbai,Petrol,45448,Manual,1,318199
+2452,Maruti,AltoLXI,2020,Delhi,Petrol,4895,Manual,1,395799
+3896,Hyundai,EonERA PLUS,2012,Mumbai,Petrol,68845,Manual,1,266899
+909,Hyundai,Elite i20SPORTZ 1.2,2017,Delhi,Petrol,50827,Manual,1,542299
+2403,Maruti,Wagon R 1.0VXI,2012,Delhi,Petrol,30868,Manual,1,260000
+2342,Toyota,Corolla AltisG,2009,Delhi,Petrol,145640,Manual,2,186971
+4326,Mahindra,TUV300T8,2016,Mumbai,Diesel,53203,Manual,1,662199
+3633,Maruti,CiazVXI,2015,Mumbai,Petrol,34107,Manual,1,536699
+3131,Maruti,Swift DzireVDI BS IV,2010,Mumbai,Diesel,80822,Manual,2,374699
+1601,Maruti,SwiftVDI,2012,Delhi,Diesel,129639,Manual,1,297699
+1956,Toyota,Fortuner3.0 MT 4X2,2013,Delhi,Diesel,205697,Manual,1,1263599
+700,Volkswagen,PoloHIGHLINE1.2L PETROL,2012,Delhi,Petrol,34364,Manual,1,431399
+1746,Hyundai,Grand i10SPORTZ 1.1 CRDI,2013,Delhi,Diesel,107815,Manual,2,279799
+1104,Maruti,DzireVDI,2018,Delhi,Diesel,29001,Manual,1,724299
+5901,Honda,CityV AT,2010,Chennai,Petrol,95673,Automatic,1,387199
+546,Maruti,SwiftVDI,2012,Delhi,Diesel,30589,Manual,1,313999
+5242,Fiat,,2011,Bangalore,Petrol,46727,,1,393499
+4561,Maruti,Wagon R 1.0VXI,2014,Bangalore,Petrol,51642,Manual,2,369499
+1284,Maruti,CiazZDI+ SHVS,2016,Delhi,Diesel,85159,Manual,1,615899
+4742,Volkswagen,PoloCOMFORTLINE 1.2L PETROL,2011,Bangalore,Petrol,38263,Manual,2,431999
+3651,Maruti,Swift DzireVXI 1.2 BS IV,2015,Mumbai,Petrol,52532,Manual,1,492599
+976,Maruti,BalenoZETA 1.2 K12,2017,Delhi,Petrol,37166,Manual,2,581299
+3362,Honda,Jazz1.2 V AT,2016,Mumbai,Petrol,87453,Automatic,1,549899
+941,Maruti,SwiftVXI,2010,Delhi,Petrol,55980,Manual,1,304599
+1716,Hyundai,i20SPORTZ 1.2 O,2011,Delhi,Petrol,114657,Manual,1,262399
+4733,Maruti,Wagon R 1.0VXI,2014,Bangalore,Petrol,46468,Manual,2,363199
+5468,Hyundai,EonMAGNA PLUS,2016,Chennai,Petrol,42946,Manual,2,287299
+2628,Toyota,Corolla AltisD 4D G,2014,Delhi,Diesel,145718,Manual,1,805499
+3395,Hyundai,i10MAGNA 1.1 IRDE2,2012,Mumbai,Petrol + CNG,88631,Manual,1,275000
+1377,Hyundai,Grand i10MAGNA 1.1 CRDI,2014,Delhi,Diesel,85203,Manual,2,267399
+3967,Hyundai,Grand i10ASTA AT 1.2 KAPPA VTVT,2016,Mumbai,Petrol,29440,Manual,1,525899
+4280,Toyota,Innova2.5 G4 8 STR,2008,Mumbai,Diesel,182406,Manual,2,377399
+957,Hyundai,Santro XingGLS,2009,Delhi,Petrol,54657,Manual,1,143000
+651,Hyundai,Elite i20Magna Executive 1.2,2017,Delhi,Petrol,13140,Manual,1,583199
+3800,Maruti,Eeco5 STR,2011,Mumbai,Petrol,55911,Manual,1,220999
+431,Maruti,ErtigaZXI SMART HYBRID,2019,Delhi,Petrol,353,Manual,1,926299
+3522,Volkswagen,PoloTRENDLINE 1.2L PETROL,2015,Mumbai,Petrol,23244,Manual,1,377699
+5567,Hyundai,i10MAGNA 1.2 KAPPA2,2010,Chennai,Petrol,80382,Manual,1,249099
+1213,Hyundai,,2019,Delhi,Diesel,25835,,1,1013699
+5161,Hyundai,,2010,Bangalore,Petrol,64773,,1,438799
+5158,Hyundai,Grand i10SPORTZ (O) 1.2 AT VTVT,2017,Bangalore,Petrol,46832,Manual,1,581999
+1263,Maruti,Swift DzireVDI BS IV,2012,Delhi,Diesel,86910,Manual,1,378699
+5834,Maruti,AltoLXI,2011,Chennai,Petrol,9924,Manual,1,274199
+3299,Mahindra,TUV300T8 AT,2015,Mumbai,Diesel,94177,Automatic,2,540299
+2400,Tata,Safari Storme2.2 LX 4X2,2013,Delhi,Diesel,87317,Manual,2,350000
+943,Honda,CityS MT PETROL,2010,Delhi,Petrol,86479,Manual,3,313799
+1972,Hyundai,i20ASTA 1.2,2011,Delhi,Petrol,12672,Manual,1,287599
+4728,Hyundai,Grand i101.2 ASTA (O) AT,2016,Bangalore,Petrol,26300,Automatic,1,588599
+1834,Audi,Q32.0 TDI QUATTRO,2012,Delhi,Diesel,80021,Automatic,2,1048699
+3083,Maruti,Wagon R 1.0LXI,2010,Mumbai,Petrol,93978,Manual,1,186099
+494,Hyundai,Elite i201.2 MAGNA PLUS VTVT,2020,Delhi,Petrol,16962,Manual,1,631499
+1980,Tata,ZestXM RT 90 PS ABS,2015,Delhi,Petrol,48849,Manual,1,297599
+196,Maruti,AltoLXI,2010,Hyderabad,Petrol,103310,Manual,1,191699
+1333,Maruti,Vitara BrezzaZDI AMT,2018,Delhi,Diesel,54790,Automatic,1,830999
+3456,Hyundai,VernaFLUIDIC 1.6 SX CRDI OPT,2011,Mumbai,Diesel,144101,Manual,1,445499
+3137,Tata,NEXONXZ+ 1.5,2018,Mumbai,Diesel,21708,Manual,1,850000
+2529,Hyundai,VernaFLUIDIC 1.6 SX CRDI,2014,Delhi,Diesel,71599,Manual,1,493399
+4121,Maruti,SwiftVXI,2014,Mumbai,Petrol,117914,Manual,1,388799
+1230,Maruti,Vitara BrezzaVDI,2018,Delhi,Diesel,57789,Manual,1,655999
+5827,Hyundai,Creta1.6 SX PLUS VTVT,2016,Chennai,Petrol,127733,Manual,1,770499
+5164,Tata,NanoXT TWIST,2016,Bangalore,Petrol,39183,Manual,2,262899
+5481,Hyundai,EonERA PLUS,2016,Chennai,Petrol,36784,Manual,1,271600
+1852,Honda,CRV2.0 2WD AT,2016,Delhi,Petrol,117885,Automatic,2,1250000
+3736,Maruti,Wagon RLXI,2010,Mumbai,Petrol + CNG,90996,Manual,2,175000
+2340,Volkswagen,PoloCOMFORTLINE 1.2L PETROL,2014,Delhi,Petrol,62805,Manual,1,332000
+686,Maruti,CiazVXI PLUS,2016,Delhi,Petrol,39122,Manual,1,636199
+3596,Maruti,New  Wagon-RZXI 1.2,2020,Mumbai,Petrol,17310,Manual,1,611999
+2166,Honda,Jazz1.2 V AT,2015,Delhi,Petrol,44356,Automatic,1,469000
+5326,Maruti,,2016,Chennai,Petrol,13660,,1,370499
+5520,Hyundai,NEW SANTROSPORTZ 1.1,2019,Chennai,Petrol,20728,Manual,1,453999
+1659,Mahindra,XUV500W10,2015,Delhi,Diesel,82882,Manual,1,970999
+4924,Maruti,AltoLXI,2008,Bangalore,Petrol,72819,Manual,3,192299
+3149,MG,HECTORSHARP DCT PETROL,2019,Mumbai,Petrol,21778,Automatic,2,1650399
+2032,Maruti,SwiftVDI ABS,2017,Delhi,Diesel,96866,Manual,1,556399
+4464,Maruti,Swift DzireVDI BS IV,2013,Mumbai,Diesel,213670,Manual,1,486099
+664,Hyundai,i10SPORTZ 1.2 KAPPA2,2011,Delhi,Petrol,53077,Manual,1,267899
+1799,Maruti,SwiftLDI O,2015,Delhi,Diesel,114204,Manual,1,366799
+5811,Hyundai,,2017,Chennai,Diesel,123713,,2,874499
+2148,Maruti,A StarLXI,2009,Delhi,Petrol,30403,Manual,1,175799
+82,Maruti,DzireVDI,2017,Hyderabad,Diesel,33397,Manual,1,659699
+5018,Volkswagen,VentoHIGHLINE TDI AT,2015,Bangalore,Diesel,112010,Automatic,1,640899
+5447,Hyundai,EonMAGNA PLUS,2015,Chennai,Petrol,40102,Manual,1,291099
+1475,Hyundai,i10MAGNA 1.2,2009,Delhi,Petrol,101309,Manual,1,214999
+97,Hyundai,i10SPORTZ 1.2 AT KAPPA2,2011,Hyderabad,Petrol,73802,Automatic,2,334499
+4645,Maruti,Wagon R 1.0VXI,2016,Bangalore,Petrol,16989,Manual,2,425099
+2964,Hyundai,i10MAGNA 1.2 KAPPA2,2012,Mumbai,Petrol,52405,Manual,2,260000
+575,Maruti,Alto K10VXI,2017,Delhi,Petrol,34273,Manual,1,306099
+3693,Maruti,Wagon R 1.0LXI CNG,2011,Mumbai,Petrol + CNG,98542,Manual,1,247299
+5121,Tata,TiagoXT 1.2 REVOTRON,2017,Bangalore,Petrol,30778,Manual,1,485399
+2393,Hyundai,XcentS 1.2,2014,Delhi,Petrol,20503,Manual,1,300099
+2307,Chevrolet,BeatPS PETROL,2011,Delhi,Petrol,112375,Manual,1,140000
+4018,Honda,Amaze1.2 EXMT I VTEC,2014,Mumbai,Petrol,75156,Manual,1,373099
+5294,Volkswagen,PoloHIGHLINE1.2L PETROL,2015,Bangalore,Petrol,21326,Manual,2,606599
+2356,Jaguar,XFPETROL 2.0,2014,Delhi,Petrol,54500,Automatic,1,1669099
+1582,Honda,WR-V1.5 i-DTEC VX MT,2018,Delhi,Diesel,39051,Manual,1,800000
+3619,Maruti,Eeco5 STR WITH AC PLUSHTR,2018,Mumbai,Petrol,7965,Manual,1,384099
+4025,Maruti,DzireZXI,2017,Mumbai,Petrol,65919,Manual,1,642799
+4968,Maruti,RitzVXI BS IV,2010,Bangalore,Petrol,72003,Manual,1,370099
+2333,Hyundai,i10MAGNA 1.1 IRDE2,2013,Delhi,Petrol + CNG,79966,Manual,3,261399
+5813,Maruti,SwiftZDI AMT,2018,Chennai,Diesel,113765,Automatic,1,687399
+2642,Maruti,Alto K10VXI,2016,Delhi,Petrol,13827,Manual,1,352999
+5281,Hyundai,Elite i20ASTA 1.2,2014,Bangalore,Petrol,65151,Manual,1,550499
+4231,Hyundai,Santro XingGLS,2008,Mumbai,Petrol,44533,Manual,1,152499
+5688,Maruti,Swift DzireVDI ABS,2015,Chennai,Diesel,85558,Manual,1,561299
+2063,Maruti,Alto 800LXI,2018,Delhi,Petrol + CNG,17109,Manual,1,305099
+1110,Hyundai,Grand i10SPORTS 1.2 VTVT,2017,Delhi,Petrol,45251,Manual,1,456000
+1570,Hyundai,Creta1.6 SX PLUS AUTO PETROL,2017,Delhi,Petrol,38926,Automatic,1,1075000
+2871,Maruti,BalenoZETA 1.2 K12,2016,Mumbai,Petrol,50022,Manual,1,590199
+745,Volkswagen,VentoCOMFORTLINE MT PETROL,2014,Delhi,Petrol,57461,Manual,1,417699
+1458,Honda,CityV AT,2010,Delhi,Petrol,88567,Automatic,1,428899
+3333,Maruti,AltoLXI,2010,Mumbai,Petrol,112961,Manual,1,141999
+2869,Volkswagen,PoloHIGHLINE1.2L PETROL,2013,Mumbai,Petrol,50804,Manual,3,399399
+2249,Honda,CityS MT PETROL,2008,Delhi,Petrol,91032,Manual,3,250199
+542,Maruti,Alto 800LXI,2013,Delhi,Petrol,19919,Manual,1,257199
+1778,Maruti,SwiftVDI,2014,Delhi,Diesel,109180,Manual,1,341899
+2897,Maruti,,2016,Mumbai,Petrol,19138,,1,292599
+3683,Toyota,,2018,Mumbai,Petrol,26989,,1,808099
+728,Maruti,Swift DzireLXI 1.2 BS IV,2012,Delhi,Petrol,20883,Manual,1,365000
+3585,Hyundai,Elite i20SPORTZ 1.4,2014,Mumbai,Diesel,912380,Manual,1,544799
+136,Maruti,,2016,Hyderabad,Petrol,47897,,2,337799
+4788,Maruti,Wagon RVXI BS III,2009,Bangalore,Petrol,46546,Manual,1,289299
+2266,Renault,KwidRXL,2016,Delhi,Petrol + CNG,38549,Manual,1,235000
+5519,Renault,KwidRXT,2017,Chennai,Petrol,42259,Manual,2,341199
+2094,Honda,Jazz1.2 S MT,2015,Delhi,Petrol,19431,Manual,1,444899
+2639,Toyota,Fortuner3.0 AT 4X2,2012,Delhi,Diesel,154591,Automatic,2,1260799
+3466,Maruti,ErtigaVDI ABS,2012,Mumbai,Diesel,141061,Manual,1,544199
+5244,Volkswagen,PoloHIGHLINE1.2L DIESEL,2010,Bangalore,Diesel,59580,Manual,1,363299
+3825,Toyota,Etios LivaG,2011,Mumbai,Petrol,36419,Manual,2,246599
+4597,Datsun,GoT,2015,Bangalore,Petrol,30569,Manual,1,359399
+125,Hyundai,i10SPORTZ 1.2 AT KAPPA2,2011,Hyderabad,Petrol,109888,Automatic,2,328399
+36,Maruti,Alto K10LXI,2012,Hyderabad,Petrol,36870,Manual,2,254299
+4324,Hyundai,,2016,Mumbai,Petrol,61905,,2,779799
+4967,Maruti,SwiftVXI OPT,2017,Bangalore,Petrol,60406,Manual,1,622599
+191,Hyundai,Santro XingGLS,2009,Hyderabad,Petrol,105529,Manual,1,172299
+1703,Renault,Duster85 PS RXE,2016,Delhi,Diesel,85227,Manual,1,553450
+2496,Maruti,SwiftVDI,2015,Delhi,Diesel,60022,Manual,1,495299
+4341,Skoda,Superb1.8 TSI LK AT,2016,Mumbai,Petrol,22869,Automatic,1,1767199
+2990,Honda,Brio1.2 V MT I VTEC,2012,Mumbai,Petrol,40708,Manual,1,321000
+3676,Skoda,Superb1.8 TSI STYLE AT,2016,Mumbai,Petrol,15997,Automatic,1,1555999
+1774,Hyundai,,2015,Delhi,Diesel,98904,,2,603299
+2219,Maruti,ErtigaZDI,2015,Delhi,Diesel,57933,Manual,2,547799
+3525,Maruti,Wagon R 1.0LXI,2012,Mumbai,Petrol,11983,Manual,1,354899
+4446,Maruti,SwiftVXI,2017,Mumbai,Petrol,49565,Manual,1,548599
+780,Tata,ZestXT RT,2014,Delhi,Petrol,30784,Manual,2,427199
+1708,Mercedes,Benz E ClassE 250 CDI AVANTGARDE,2015,Delhi,Diesel,66910,Manual,1,1995000
+3642,Maruti,AltoXCITE,2009,Mumbai,Petrol,32330,Manual,1,148899
+3224,Maruti,SwiftVDI,2012,Mumbai,Diesel,81900,Manual,1,432499
+2705,Toyota,Etios LivaD 4D GD,2014,Delhi,Diesel,103468,Manual,2,320999
+419,Maruti,RitzLXI,2010,Delhi,Petrol,26740,Manual,1,249199
+1687,Maruti,SwiftZDI,2012,Delhi,Diesel,140967,Manual,1,297699
+2724,Maruti,SwiftZXI,2013,Mumbai,Petrol,35746,Manual,2,368799
+4793,Maruti,CelerioZXI AMT,2017,Bangalore,Petrol,72907,Automatic,1,429099
+343,Hyundai,i20 Active1.2 S,2015,Hyderabad,Petrol,40206,Manual,1,567099
+5417,Maruti,Eeco5 STR WITH AC PLUSHTR,2018,Chennai,Petrol,6145,Manual,1,412399
+0,Hyundai,EonERA PLUS,2016,Hyderabad,Petrol,10674,Manual,2,330399
+2735,Honda,Brio1.2 S MT I VTEC,2012,Mumbai,Petrol,28817,Manual,2,350399
+5582,Honda,CityV MT PETROL,2012,Chennai,Petrol,67767,Manual,2,477899
+1114,Toyota,EtiosG,2011,Delhi,Petrol,81892,Manual,1,283599
+2607,Hyundai,Elite i20ASTA 1.4 CRDI,2015,Delhi,Diesel,91663,Manual,2,693299
+588,Maruti,Swift DzireZXI 1.2 BS IV,2014,Delhi,Petrol,52149,Manual,1,410000
+202,Maruti,Swift DzireVDI OPT,2017,Hyderabad,Diesel,57889,Manual,1,645799
+2786,Maruti,Alto K10VXI (O) AMT,2017,Mumbai,Petrol,5562,Manual,1,394399
+2888,Maruti,RitzZXI ABS,2014,Mumbai,Petrol,40675,Manual,1,349000
+2158,Maruti,BalenoALPHA 1.2 K12,2017,Delhi,Petrol,19675,Manual,2,621899
+718,Maruti,SwiftVXI,2010,Delhi,Petrol,46441,Manual,1,220000
+1568,Hyundai,Elite i20SPORTZ 1.2,2014,Delhi,Petrol,61025,Manual,1,488500
+5404,Maruti,Eeco5 STR WITH AC PLUSHTR,2012,Chennai,Petrol,48814,Manual,1,298199
+3022,Honda,Jazz1.2 BASE I VTEC,2010,Mumbai,Petrol,69317,Manual,2,256999
+5340,Renault,KwidRXT,2015,Chennai,Petrol,46226,Manual,2,341499
+3536,Maruti,BalenoZETA 1.2 K12,2017,Mumbai,Petrol,15544,Manual,1,596620
+5067,Hyundai,Elite i20ASTA 1.4 CRDI,2015,Bangalore,Diesel,93289,Manual,2,667799
+2058,Toyota,Fortuner3.0 AT 4X2,2012,Delhi,Diesel,84760,Automatic,1,1174399
+3323,Honda,Amaze1.5 EMT I DTEC,2015,Mumbai,Diesel,84226,Manual,1,423899
+5499,Hyundai,i10MAGNA 1.2,2009,Chennai,Petrol,63988,Manual,2,263199
+2113,Maruti,Wagon R 1.0LXI CNG,2011,Delhi,Petrol + CNG,60621,Manual,1,228499
+5299,Hyundai,Elite i20ASTA 1.2 (O),2019,Bangalore,Petrol,51371,Manual,1,741299
+2801,Maruti,Alto 800LXI,2013,Mumbai,Petrol,40256,Manual,1,249699
+4657,Maruti,Alto K10VXI OPT,2016,Bangalore,Petrol,34767,Manual,1,333299
+5370,Maruti,SwiftVXI,2015,Chennai,Petrol,40987,Manual,1,480199
+596,Maruti,Alto K10VXI,2016,Delhi,Petrol,39756,Manual,1,269000
+4938,Honda,Amaze1.2 SMT I VTEC,2015,Bangalore,Petrol,45021,Manual,2,507799
+1236,Renault,Duster85 PS RXL OPT,2015,Delhi,Diesel,80599,Manual,1,482199
+1839,Maruti,SwiftVDI ABS,2015,Delhi,Diesel,122762,Manual,1,372599
+2541,Ford,Ecosport1.5TITANIUM TDCI,2019,Delhi,Diesel,18721,Manual,1,881499
+5269,Hyundai,Elite i20ASTA 1.2 (O),2019,Bangalore,Petrol,16097,Manual,2,699099
+355,Hyundai,i10MAGNA,2008,Hyderabad,Petrol,45699,Manual,1,241199
+945,Maruti,SwiftVDI,2012,Delhi,Diesel,76353,Manual,1,313499
+1338,Maruti,Vitara BrezzaZDI PLUS,2017,Delhi,Diesel,89751,Manual,1,765299
+4430,Hyundai,Elite i20ASTA 1.2 (O),2019,Mumbai,Petrol,13214,Manual,2,752899
+2006,Renault,DusterRXL DIESEL 110,2013,Delhi,Diesel,63766,Manual,1,370099
+5278,Maruti,SwiftZDI,2014,Bangalore,Diesel,69860,Manual,2,504000
+417,Mahindra,Kuv100K2 6 STR,2016,Delhi,Petrol,11817,Manual,1,374199
+5141,Maruti,SwiftLXI OPT,2017,Bangalore,Petrol,38561,Manual,3,480399
+5245,Hyundai,XcentSX 1.2 OPT,2014,Bangalore,Petrol,89674,Manual,1,436899
+640,Hyundai,Santro XingGLS,2013,Delhi,Petrol,40181,Manual,2,218936
+3758,Maruti,AltoLXI,2011,Mumbai,Petrol,48837,Manual,1,192399
+1546,Maruti,DzireVDI,2017,Delhi,Diesel,70017,Manual,1,596000
+537,Maruti,Alto 800LXI,2018,Delhi,Petrol,7093,Manual,1,381899
+1056,Hyundai,EonD LITE PLUS,2014,Delhi,Petrol,64105,Manual,1,226799
+2743,Honda,Brio1.2 E MT I VTEC,2012,Mumbai,Petrol,23307,Manual,2,258999
+947,Maruti,RitzVXI BS IV,2011,Delhi,Petrol,76919,Manual,1,250499
+3668,Maruti,CiazVXI PLUS,2016,Mumbai,Petrol,58113,Manual,1,558999
+3057,Maruti,Swift DzireVDI BS IV,2016,Mumbai,Diesel,37395,Manual,1,679199
+743,Maruti,ErtigaVDI ABS,2013,Delhi,Diesel,51981,Manual,1,475399
+1385,Renault,KwidRXL,2017,Delhi,Petrol,75572,Manual,1,295000
+5337,Hyundai,i10MAGNA 1.2,2009,Chennai,Petrol,31179,Manual,1,276599
+2392,Volkswagen,PoloGT TSI 1.2 PETROL AT,2016,Delhi,Petrol,126585,Automatic,1,556699
+3380,Maruti,BalenoZETA 1.2 K12 AMT,2017,Mumbai,Petrol,38472,Automatic,1,685000
+4107,Mahindra,XUV500W8 FWD,2014,Mumbai,Diesel,85129,Manual,2,753699
+5490,Maruti,Swift DzireVXI 1.2 BS IV,2013,Chennai,Petrol,43859,Manual,1,467899
+5586,Volkswagen,VentoHIGHLINE PETROL,2018,Chennai,Petrol,19139,Manual,1,779999
+2069,Hyundai,EonERA PLUS,2017,Delhi,Petrol,22157,Manual,1,277099
+4934,Maruti,AltoLXI,2009,Bangalore,Petrol,67415,Manual,2,264599
+2384,Skoda,Rapid1.5 TDI AT ELEGANCE,2015,Delhi,Diesel,111357,Automatic,2,400799
+1060,Nissan,TerranoXV PREMIUM 110 PS AMT DEISEL,2017,Delhi,Diesel,47956,Automatic,1,712899
+4514,Maruti,Alto K10VXI (O) AMT,2017,Bangalore,Petrol,8095,Manual,1,402899
+660,Maruti,Alto 800LXI,2012,Delhi,Petrol,25610,Manual,2,254599
+5100,Maruti,CelerioVXI (O) AMT,2016,Bangalore,Petrol,24075,Automatic,1,512699
+116,Hyundai,i10MAGNA 1.2,2010,Hyderabad,Petrol,78302,Manual,2,293299
+5346,Maruti,Alto 800LXI,2016,Chennai,Petrol,18251,Manual,2,298099
+4112,Maruti,CelerioVXI CNG,2015,Mumbai,Petrol + CNG,122289,Manual,2,350199
+3443,Hyundai,Verna1.6 SX VTVT AT (O),2018,Mumbai,Petrol,42194,Automatic,1,1097000
+1320,Maruti,Vitara BrezzaZDI,2016,Delhi,Diesel,65146,Manual,1,774999
+5006,Hyundai,Elite i20ASTA 1.2 (O),2016,Bangalore,Petrol,89984,Manual,1,665999
+4569,Maruti,AltoLXI,2011,Bangalore,Petrol,47876,Manual,2,249899
+2973,Maruti,Celerio XZXI OPT AMT,2018,Mumbai,Petrol,12436,Automatic,1,475000
+2870,Hyundai,i10MAGNA 1.2 KAPPA2,2011,Mumbai,Petrol,63784,Manual,1,239299
+5144,Hyundai,Grand i10ASTA 1.2 VTVT,2017,Bangalore,Petrol,35740,Manual,1,560699
+2192,Chevrolet,SparkLT 1.0,2011,Delhi,Petrol,72375,Manual,1,107000
+3494,Tata,TIGORRevotron XT,2018,Mumbai,Petrol,16715,Manual,1,578999
+2188,Renault,KwidRXT,2016,Delhi,Petrol,44199,Manual,1,287599
+4715,Maruti,SwiftVXI,2012,Bangalore,Petrol,39236,Manual,1,469299
+5552,Maruti,BalenoDELTA 1.2 K12,2018,Chennai,Petrol,24627,Manual,1,589799
+760,Hyundai,CretaSX PETROL MT,2020,Delhi,Petrol,10671,Manual,1,1479399
+1749,Audi,Q330 TDI Premium,2015,Delhi,Diesel,69074,Manual,1,1607399
+4510,Renault,PulseRX L PETROL,2016,Bangalore,Petrol,30523,Manual,1,371199
+3493,Toyota,Innova2.5 VX 7 STR BS IV,2012,Mumbai,Diesel,245329,Manual,1,741099
+359,Maruti,Swift DzireZXI 1.2 BS IV,2015,Hyderabad,Petrol,71639,Manual,1,543699
+4364,Hyundai,EonERA PLUS,2013,Mumbai,Petrol,42099,Manual,3,209099
+2048,Toyota,EtiosG SP,2012,Delhi,Petrol,118764,Manual,1,257999
+732,Maruti,Alto K10VXI,2010,Delhi,Petrol,63843,Manual,3,179899
+3163,KIA,SELTOSGTX 1.4 GDI AT PETROL,2019,Mumbai,Petrol,20989,Automatic,1,1620899
+5738,Hyundai,Verna1.6 SX (O) CRDI MT,2018,Chennai,Diesel,70084,Manual,1,919299
+2979,Hyundai,Elite i20ASTA 1.2,2017,Mumbai,Petrol,22691,Manual,1,622199
+4405,Maruti,Alto 800LXI,2014,Mumbai,Petrol,69630,Manual,4,261899
+3391,Hyundai,Creta1.6 SX PLUS AUTO PETROL,2017,Mumbai,Petrol,36803,Automatic,1,1125000
+3581,Hyundai,Creta1.6 SX PLUS AUTO PETROL,2017,Mumbai,Petrol,67688,Automatic,1,1061799
+5763,Hyundai,i10MAGNA 1.2 KAPPA2,2013,Chennai,Petrol,92104,Manual,2,321399
+4257,Maruti,DzireZDI Plus,2017,Mumbai,Diesel,48556,Manual,1,673799
+1143,Hyundai,Creta1.6 SX VTVT,2019,Delhi,Petrol,9697,Manual,1,1185000
+4301,Maruti,Wagon R 1.0VXI,2014,Mumbai,Petrol,49738,Manual,2,293199
+3523,Honda,Amaze1.2 SMT I VTEC,2013,Mumbai,Petrol,31019,Manual,1,380399
+3502,Toyota,Innova2.5 G4 7 STR,2010,Mumbai,Diesel,164404,Manual,1,525000
+4591,Renault,KwidRXT Opt,2016,Bangalore,Petrol,30759,Manual,2,355699
+2722,Honda,Brio1.2 S MT I VTEC,2012,Mumbai,Petrol,13567,Manual,3,311399
+1768,Maruti,Swift DzireVDI BS IV,2013,Delhi,Diesel,137368,Manual,1,394599
+1162,Maruti,SwiftVDI,2012,Delhi,Diesel,84213,Manual,1,322899
+92,Maruti,Eeco5 STR WITH AC PLUSHTR,2019,Hyderabad,Petrol,23410,Manual,1,479999
+5003,Hyundai,Santro XingGLS,2008,Bangalore,Petrol,73378,Manual,1,309699
+4200,Hyundai,VernaFLUIDIC 1.6 SX VTVT,2014,Mumbai,Petrol,16814,Manual,2,535299
+4739,Maruti,CelerioVXI AMT,2014,Bangalore,Petrol,63902,Automatic,1,393799
+3143,Maruti,Swift DzireVXI,2010,Mumbai,Petrol,81184,Manual,1,248000
+3212,Hyundai,Creta1.6 E + VTVT,2018,Mumbai,Petrol,18544,Manual,1,995000
+2958,Honda,CityV MT PETROL,2012,Mumbai,Petrol,82525,Manual,2,386699
+3184,Toyota,URBAN CRUISERHIGH MT,2020,Mumbai,Petrol,17202,Manual,1,950599
+628,Hyundai,EonERA PLUS,2015,Delhi,Petrol,45715,Manual,2,221999
+1685,Maruti,RitzLDI,2014,Delhi,Diesel,69930,Manual,1,305299
+1491,Hyundai,Elite i201.4 CRDI ASTA (O),2017,Delhi,Diesel,83618,Manual,2,712499
+4232,Hyundai,i20ASTA 1.2,2011,Mumbai,Petrol,76933,Manual,1,274799
+1938,Fiat,LineaDYNAMIC 1.3 L ADVANCED MULTIJET,2014,Delhi,Diesel,154343,Manual,1,345099
+2987,Hyundai,EonERA PLUS,2014,Mumbai,Petrol,17835,Manual,1,279609
+2163,Hyundai,Grand i10MAGNA 1.2 VTVT,2016,Delhi,Petrol,41357,Manual,1,361499
+3987,Volkswagen,AmeoHIGHLINE 1.2,2016,Mumbai,Petrol,32750,Manual,2,526299
+1012,Maruti,BalenoALPHA 1.2 K12,2019,Delhi,Petrol,9663,Manual,1,726000
+4009,Tata,HexaVaricor 400 XTA,2018,Mumbai,Diesel,62957,Automatic,1,1270799
+4872,Hyundai,Elite i201.2 SPORTS PLUS VTVT,2019,Bangalore,Petrol,11791,Manual,1,743099
+1585,Maruti,Vitara BrezzaVDI,2016,Delhi,Diesel,78346,Manual,1,614599
+1806,Tata,NEXONXZ+ 1.5,2018,Delhi,Diesel,89608,Manual,1,750000
+4822,Maruti,AltoLXI,2009,Bangalore,Petrol,94064,Manual,1,225499
+495,Chevrolet,SparkLS 1.0,2011,Delhi,Petrol,34170,Manual,1,105000
+2053,BMW,X3XDRIVE 20D,2013,Delhi,Diesel,69697,Automatic,2,1299499
+3340,Maruti,Alto 800LXI CNG,2015,Mumbai,Petrol + CNG,60634,Manual,1,300000
+733,Maruti,Wagon R 1.0VXI,2017,Delhi,Petrol,50045,Manual,1,345199
+2167,Maruti,Eeco5 STR CNG WITH AC PLUSHTR,2019,Delhi,Petrol + CNG,10330,Manual,1,469299
+3707,Toyota,Innova2.5 V 8 STR,2009,Mumbai,Diesel,101849,Manual,1,554599
+3002,Maruti,SwiftVXI,2014,Mumbai,Petrol,19996,Manual,1,469999
+2217,Renault,DusterRXL PETROL 104,2018,Delhi,Petrol,31956,Manual,1,649399
+5330,Hyundai,EonERA PLUS,2017,Chennai,Petrol,16884,Manual,1,362999
+3415,Maruti,BalenoDELTA DDIS 190,2017,Mumbai,Diesel,76817,Manual,1,632731
+5852,Maruti,BalenoDELTA 1.2 K12,2016,Chennai,Petrol,61435,Manual,1,530199
+1892,Maruti,Vitara BrezzaVDI,2018,Delhi,Diesel,112230,Manual,1,638699
+2425,Maruti,SwiftVDI ABS,2015,Delhi,Diesel,52490,Manual,1,409099
+4434,Maruti,Wagon R 1.0VXI,2016,Mumbai,Petrol,54500,Manual,1,396199
+985,Maruti,,2020,Delhi,Petrol,19104,,1,437099
+2329,Maruti,Vitara BrezzaZDI,2017,Delhi,Diesel,75604,Manual,1,661999
+2115,Hyundai,Grand i10SPORTS 1.2 VTVT,2017,Delhi,Petrol,10321,Manual,1,503699
+3338,Honda,Mobilio1.5 V I VTEC,2015,Mumbai,Petrol,85434,Manual,2,509000
+844,Maruti,Swift DzireLXI 1.2 BS IV,2010,Delhi,Petrol,50475,Manual,1,249000
+5554,Hyundai,Grand i10MAGNA 1.2 KAPPA VTVT,2017,Chennai,Petrol,33960,Manual,1,514499
+3705,Maruti,CelerioVXI CNG,2014,Mumbai,Petrol + CNG,78459,Manual,1,411199
+1943,Landrover,Freelander 2TD4 SE,2014,Delhi,Diesel,92062,Automatic,3,1437799
+3140,Honda,Brio1.2 S MT I VTEC,2012,Mumbai,Petrol,87755,Manual,1,258499
+277,Maruti,Swift DzireVDI BS IV,2013,Hyderabad,Diesel,108673,Manual,2,451599
+1045,Hyundai,Creta1.6 S,2015,Delhi,Petrol,22013,Manual,1,851099
+2886,Hyundai,Elite i20MAGNA 1.4 AT,2017,Mumbai,Petrol,15683,Automatic,1,655999
+5629,Hyundai,Elite i20ASTA 1.2,2017,Chennai,Petrol,36416,Manual,1,605999
+5416,Maruti,Wagon R 1.0VXI,2011,Chennai,Petrol,72997,Manual,2,295899
+2423,Hyundai,Verna1.6 CRDI SX + AT,2018,Delhi,Diesel,41160,Automatic,2,978699
+5197,Maruti,AltoLXI,2010,Bangalore,Petrol,28345,Manual,1,217599
+4000,Tata,HexaVaricor 400 XTA,2017,Mumbai,Diesel,72842,Automatic,1,1157999
+4069,Maruti,Wagon R 1.0LXI,2011,Mumbai,Petrol,117927,Manual,1,225299
+2969,Maruti,Alto 800LXI CNG,2016,Mumbai,Petrol + CNG,65486,Manual,1,311199
+3582,Maruti,CelerioVXI AMT,2015,Mumbai,Petrol,67619,Automatic,2,427499
+3955,Skoda,,2017,Mumbai,Petrol,41413,,1,702399
+5526,Hyundai,i10SPORTZ 1.2,2009,Chennai,Petrol,61659,Manual,2,231899
+5474,Hyundai,Elite i20ASTA 1.2 (O),2016,Chennai,Petrol,25455,Manual,1,637399
+5739,Maruti,Swift DzireVXI 1.2 BS IV,2015,Chennai,Petrol,105026,Manual,1,463899
+4159,Toyota,Innova2.5 GX 8 STR BS IV,2014,Mumbai,Diesel,312882,Manual,1,784599
+5061,Maruti,Vitara BrezzaZDI PLUS DUAL TONE,2017,Bangalore,Diesel,53007,Manual,1,1038199
+429,Renault,KwidRXT Opt,2015,Delhi,Petrol,20231,Manual,1,295599
+2566,Toyota,Innova Crysta2.4 VX 7 STR,2017,Delhi,Diesel,89348,Manual,1,1527399
+5660,Toyota,Corolla AltisG,2013,Chennai,Petrol,68214,Manual,1,495399
+4887,Hyundai,,2019,Bangalore,Petrol,10154,,1,849399
+2089,Maruti,CelerioVXI AMT,2016,Delhi,Petrol,17839,Automatic,1,396899
+4581,Maruti,Alto 800LXI,2013,Bangalore,Petrol,16178,Manual,3,302899
+1450,Honda,Amaze1.5 SX MT I DTEC,2015,Delhi,Diesel,74626,Manual,1,361499
+3209,Jeep,CompassLIMITED O 1.4 AT,2018,Mumbai,Petrol,25259,Automatic,2,1666099
+4541,Maruti,CelerioZXI,2017,Bangalore,Petrol,18456,Manual,1,496799
+3343,Tata,HexaVaricor 400 XTA,2018,Mumbai,Diesel,54600,Automatic,1,1169699
+2097,Hyundai,Grand i10ASTA 1.2 VTVT,2014,Delhi,Petrol,29395,Manual,1,372000
+913,Maruti,Alto 800LXI,2018,Delhi,Petrol,48375,Manual,1,279899
+3776,Toyota,EtiosVX,2011,Mumbai,Petrol,66259,Manual,1,304699
+3031,Honda,Jazz1.2 V AT,2016,Mumbai,Petrol,36741,Automatic,2,670099
+5756,Hyundai,Elite i20ASTA 1.2,2015,Chennai,Petrol,79674,Manual,1,606399
+2463,Hyundai,NEW SANTRO1.1 SPORTS AMT,2020,Delhi,Petrol,4369,Manual,1,570599
+1271,Renault,,2020,Delhi,Petrol,19551,,1,489000
+4794,Maruti,AltoLXI,2009,Bangalore,Petrol,38264,Manual,1,255399
+147,Hyundai,i20SPORTZ 1.2 O,2011,Hyderabad,Petrol,83890,Manual,1,397499
+3974,Maruti,Vitara BrezzaVDI OPT,2017,Mumbai,Diesel,38464,Manual,1,795799
+2838,Hyundai,AURAS MT CNG,2020,Mumbai,Petrol + CNG,12294,Manual,1,831599
+5034,Toyota,Innova Crysta2.8 ZX AT 7 STR,2017,Bangalore,Diesel,36613,Automatic,2,1808999
+4426,Maruti,Swift DzireVDI BS IV,2012,Mumbai,Diesel,51522,Manual,1,481799
+3578,Toyota,Innova2.5 GX 8 STR BS IV,2012,Mumbai,Diesel,85100,Manual,1,831999
+5495,Maruti,SwiftVXI AMT,2019,Chennai,Petrol,7655,Automatic,1,669499
+4850,Maruti,CelerioVXI,2015,Bangalore,Petrol,48978,Manual,1,423299
+2647,Audi,Q32.0 TDI QUATTRO,2013,Delhi,Diesel,66838,Automatic,2,1161199
+1678,Maruti,SwiftLXI OPT,2015,Delhi,Petrol,71325,Manual,1,450000
+1923,Toyota,Corolla AltisD 4D G,2013,Delhi,Diesel,129508,Manual,1,467199
+1655,Honda,CitySV MT DIESEL,2014,Delhi,Diesel,85140,Manual,1,493000
+1783,Maruti,SwiftLXI 1.3,2008,Delhi,Petrol + CNG,130707,Manual,2,204399
+4905,Hyundai,i10MAGNA 1.2 KAPPA2,2010,Bangalore,Petrol,84426,Manual,1,316099
+4720,Hyundai,Grand i10MAGNA 1.2 KAPPA VTVT,2017,Bangalore,Petrol,24590,Manual,2,520399
+392,Audi,Q335 TDI Quattro,2015,Hyderabad,Diesel,87654,Automatic,1,1433799
+2105,Hyundai,Grand i10MAGNA 1.2 KAPPA VTVT,2015,Delhi,Petrol + CNG,42198,Manual,1,355699
+4217,Maruti,BalenoZETA 1.2 K12,2019,Mumbai,Petrol,30793,Manual,1,645999
+4499,Maruti,IGNISDELTA 1.2 K12,2017,Bangalore,Petrol,26569,Manual,1,528699
+1190,Hyundai,Elite i20MAGNA 1.2,2016,Delhi,Petrol,65031,Manual,1,470000
+5502,Maruti,Wagon R 1.0VXI,2011,Chennai,Petrol,75822,Manual,2,300899
+5839,Maruti,,2017,Chennai,Petrol,14867,,1,340899
+2009,Hyundai,Elite i20MAGNA 1.4 CRDI,2015,Delhi,Diesel,54038,Manual,2,458699
+803,Maruti,BalenoDELTA 1.2 K12,2019,Delhi,Petrol,30791,Manual,1,629399
+4184,Maruti,Alto K10VXI,2017,Mumbai,Petrol,12838,Manual,1,327899
+4767,Maruti,AltoLXI,2009,Bangalore,Petrol,34605,Manual,1,248299
+3277,Hyundai,Verna1.6 SX VTVT AT (O),2018,Mumbai,Petrol,42202,Automatic,1,1025000
+2023,Toyota,Etios LivaV,2015,Delhi,Petrol,70678,Manual,1,356499
+2610,Toyota,Innova Crysta2.4 GX 7 STR,2017,Delhi,Diesel,89781,Manual,1,1384499
+5172,Skoda,Rapid1.6 TDI MT AMBITION PLUS,2013,Bangalore,Diesel,62463,Manual,2,509399
+2348,Honda,Amaze1.5 SX MT I DTEC,2015,Delhi,Diesel,108988,Manual,1,348599
+2597,Toyota,EtiosVX D,2015,Delhi,Diesel,76477,Manual,1,520199
+5106,Renault,TRIBERRXZ AT,2020,Bangalore,Petrol,2685,Automatic,1,781500
+4632,Maruti,Wagon R 1.0VXI,2013,Bangalore,Petrol,47062,Manual,1,396299
+3606,Hyundai,i10MAGNA 1.1 IRDE2,2014,Mumbai,Petrol,13068,Manual,1,371499
+2863,Volkswagen,PoloHIGHLINE1.2L PETROL,2015,Mumbai,Petrol,46554,Manual,1,426399
+2284,Maruti,SwiftZDI +,2018,Delhi,Diesel,14403,Manual,1,705000
+1376,Maruti,SwiftVDI,2013,Delhi,Diesel,87266,Manual,1,369499
+5400,Maruti,SwiftVXI,2017,Chennai,Petrol,15176,Manual,1,623699
+5640,Hyundai,EonERA PLUS,2012,Chennai,Petrol,71785,Manual,2,225999
+3269,Renault,Duster85 PS RXE,2014,Mumbai,Diesel,86253,Manual,2,507299
+3406,Maruti,ErtigaVDI SHVS,2016,Mumbai,Diesel,105716,Manual,1,778899
+750,Maruti,Wagon RLXI MINOR,2008,Delhi,Petrol,56724,Manual,1,174199
+5314,Maruti,AltoLXI,2011,Chennai,Petrol,17463,Manual,1,266499
+5454,Maruti,Wagon R DuoLXI LPG,2009,Chennai,Petrol + LPG,50928,Manual,3,228899
+4831,Hyundai,Grand i10SPORTS 1.2 VTVT,2016,Bangalore,Petrol,25000,Manual,1,538499
+5671,Maruti,Wagon R 1.0VXI,2017,Chennai,Petrol,82239,Manual,1,423199
+2234,Toyota,Etios LivaD 4D GD SP,2013,Delhi,Diesel,64430,Manual,1,317799
+4515,Hyundai,EonD LITE PLUS,2014,Bangalore,Petrol,31287,Manual,3,273699
+451,Maruti,Wagon RLXI MINOR,2009,Delhi,Petrol,36035,Manual,1,170699
+2756,Hyundai,i20MAGNA O 1.2,2010,Mumbai,Petrol,28434,Manual,2,270399
+1614,Maruti,SwiftVDI ABS,2015,Delhi,Diesel,101209,Manual,1,380899
+1363,Volkswagen,PoloCOMFORTLINE 1.2L PETROL,2010,Delhi,Petrol,70667,Manual,2,269000
+1415,Toyota,Corolla AltisD 4D J,2012,Delhi,Diesel,105865,Manual,1,371099
+2494,Toyota,Innova2.5 GX 8 STR BS IV,2012,Delhi,Diesel,78059,Manual,1,549399
+5917,Maruti,Wagon R DuoLXI LPG,2007,Chennai,Petrol + LPG,51247,Manual,2,159999
+5539,Maruti,Alto 800VXI,2016,Chennai,Petrol,50541,Manual,2,300299
+4907,Renault,DusterRXL PETROL 104,2016,Bangalore,Petrol,26732,Manual,2,752399
+4765,Maruti,SwiftVXI,2018,Bangalore,Petrol,11089,Manual,1,654599
+4874,Maruti,BalenoZETA 1.2 K12,2017,Bangalore,Petrol,27748,Manual,1,674399
+379,Skoda,OctaviaStyle 1.4 TSI MT,2017,Hyderabad,Petrol,47108,Manual,1,1399899
+1991,Maruti,CelerioVXI AMT,2015,Delhi,Petrol,40343,Automatic,2,311499
+39,Hyundai,i10SPORTZ 1.2 KAPPA2,2012,Hyderabad,Petrol,45099,Manual,1,336299
+3840,Maruti,SwiftZXI,2014,Mumbai,Petrol,43085,Manual,1,468899
+3648,Renault,TRIBER1.0 RXT,2019,Mumbai,Petrol,2058,Manual,1,551499
+2012,Maruti,CelerioVXI (O) AMT,2017,Delhi,Petrol,48721,Automatic,1,372299
+3872,Hyundai,Elite i20SPORTZ 1.2,2017,Mumbai,Petrol,40459,Manual,1,588399
+1028,Maruti,SwiftLXI 1.3,2008,Delhi,Petrol,86350,Manual,1,196599
+766,Maruti,SwiftZXI+ BS IV,2018,Delhi,Petrol,25814,Manual,3,552299
+3279,Maruti,Vitara BrezzaZDI PLUS,2017,Mumbai,Diesel,67034,Manual,1,859799
+2649,Hyundai,Elite i20ASTA 1.2,2015,Delhi,Petrol,99722,Manual,2,623699
+1228,Maruti,Vitara BrezzaZDI PLUS DUAL TONE,2018,Delhi,Diesel,49594,Manual,1,787399
+1292,Maruti,SwiftVXI,2014,Delhi,Petrol,87194,Manual,1,405599
+4963,Fiat,Grand PuntoEMOTION 1.3,2014,Bangalore,Diesel,78875,Manual,1,373099
+4951,Honda,WR-V1.2 i-VTEC VX MT,2017,Bangalore,Petrol,36511,Manual,1,839899
+822,Maruti,AltoLXI,2019,Delhi,Petrol,31825,Manual,1,317499
+3483,Toyota,Innova2.5 V 8 STR,2010,Mumbai,Diesel,247917,Manual,1,574699
+5858,Maruti,Alto K10VXI,2015,Chennai,Petrol,60384,Manual,2,298799
+2345,Honda,CityV MT DIESEL,2017,Delhi,Diesel,66599,Manual,1,701999
+2128,Maruti,Alto 800LXI,2014,Delhi,Petrol,65342,Manual,2,197899
+2740,Maruti,Wagon R 1.0LXI,2013,Mumbai,Petrol,24065,Manual,1,317299
+5627,Honda,CityV MT PETROL,2013,Chennai,Petrol,74119,Manual,2,515399
+1951,Hyundai,VernaFLUIDIC 1.6 SX CRDI,2014,Delhi,Diesel,129478,Manual,2,615299
+283,Maruti,BalenoALPHA DDIS 190,2018,Hyderabad,Diesel,93565,Manual,1,753199
+3579,Maruti,SwiftVXI OPT,2016,Mumbai,Petrol,55691,Manual,2,491299
+2116,Maruti,SwiftLXI,2018,Delhi,Petrol,23224,Manual,1,462299
+481,Maruti,Swift DzireVDI BS IV,2013,Delhi,Diesel,33554,Manual,1,408699
+372,Hyundai,Santro XingXO ERLX EURO III,2007,Hyderabad,Petrol,52521,Manual,2,166399
+2108,Hyundai,i20MAGNA O 1.2,2011,Delhi,Petrol,23104,Manual,1,300000
+3098,Maruti,Wagon R 1.0LXI CNG,2017,Mumbai,Petrol + CNG,67767,Manual,1,465000
+572,Renault,KwidRXL,2019,Delhi,Petrol,16798,Manual,1,351599
+1337,Maruti,Wagon R StingrayVXI,2016,Delhi,Petrol,50651,Manual,1,369000
+4557,Hyundai,i10SPORTZ 1.2 KAPPA2,2011,Bangalore,Petrol,39213,Manual,1,386199
+176,Maruti,Alto 800LXI,2018,Hyderabad,Petrol,42143,Manual,1,297499
+4351,Hyundai,Grand i10SPORTZ 1.1 CRDI,2016,Mumbai,Diesel,118349,Manual,1,399999
+4315,Tata,,2020,Mumbai,Diesel,16127,,1,1434999
+554,Maruti,Zen EstiloLXI,2011,Delhi,Petrol,39300,Manual,2,225699
+5054,Hyundai,i20MAGNA 1.4 CRDI,2012,Bangalore,Diesel,119610,Manual,1,362399
+462,Maruti,SwiftVDI,2012,Delhi,Diesel,35969,Manual,1,336499
+1106,Maruti,SwiftVDI,2012,Delhi,Diesel,80682,Manual,1,305899
+3698,Toyota,Innova CrystaTouring Sport Diesel AT,2017,Mumbai,Diesel,54730,Automatic,3,1562799
+5387,Maruti,Wagon R 1.0VXI,2013,Chennai,Petrol,48821,Manual,1,367599
+298,Maruti,DzireVDI,2017,Hyderabad,Diesel,175702,Manual,2,599499
+4961,Toyota,Corolla AltisD 4D G,2014,Bangalore,Diesel,63529,Manual,1,995599
+587,Maruti,Alto K10LXI,2012,Delhi,Petrol,42321,Manual,1,208199
+4943,Hyundai,Grand i10SPORTZ 1.2 KAPPA VTVT,2015,Bangalore,Petrol,63982,Manual,1,477999
+3669,Chevrolet,Sail UVA1.3 LS,2013,Mumbai,Diesel,75518,Manual,2,180000
+4572,Hyundai,i20MAGNA O 1.2,2011,Bangalore,Petrol,59172,Manual,2,419399
+1460,Hyundai,Creta1.6 SX PLUS AUTO PETROL,2017,Delhi,Petrol,39160,Automatic,1,1075000
+195,Hyundai,i10SPORTZ 1.2 KAPPA2,2011,Hyderabad,Petrol,92151,Manual,1,303299
+868,Maruti,Swift DzireVDI BS IV,2015,Delhi,Diesel,75571,Manual,2,408699
+337,Maruti,CelerioVXI AMT,2015,Hyderabad,Petrol,34106,Automatic,1,383299
+2355,Renault,DusterRXZ DIESEL 110,2013,Delhi,Diesel,109414,Manual,1,384199
+5072,Mahindra,XUV500W8 FWD,2014,Bangalore,Diesel,127850,Manual,1,914699
+3753,Honda,Jazz1.2 BASE I VTEC,2010,Mumbai,Petrol,41759,Manual,1,279899
+3278,Maruti,CelerioVXI AMT,2017,Mumbai,Petrol,67451,Automatic,1,360000
+563,Hyundai,i20SPORTZ 1.2 VTVT,2012,Delhi,Petrol,43621,Manual,2,372199
+2858,Maruti,Alto 800LXI,2012,Mumbai,Petrol,43792,Manual,1,263899
+1381,Hyundai,,2019,Delhi,Petrol,16928,,1,1290000
+912,Renault,KwidRXT,2016,Delhi,Petrol,37413,Manual,1,343899
+2449,Maruti,AltoVXI,2020,Delhi,Petrol,5994,Manual,1,405599
+4592,Maruti,Eeco5 STR WITH AC PLUSHTR,2012,Bangalore,Petrol,46403,Manual,2,327399
+4138,Toyota,Innova2.5 G4 7 STR,2010,Mumbai,Diesel,225134,Manual,2,453799
+922,Maruti,SwiftZDI,2014,Delhi,Diesel,72636,Manual,1,433899
+4898,Hyundai,Santro XingGL PLUS,2013,Bangalore,Petrol,71938,Manual,3,247399
+4772,Hyundai,i10SPORTZ 1.2,2009,Bangalore,Petrol,38304,Manual,1,288199
+5431,Tata,TiagoXZ 1.2 REVOTRON,2017,Chennai,Petrol,35966,Manual,1,480299
+539,Hyundai,Elite i20Magna Executive 1.2,2018,Delhi,Petrol,9599,Manual,1,551699
+2446,Maruti,AltoVXI,2020,Delhi,Petrol,963,Manual,1,392399
+4947,Hyundai,i20SPORTZ 1.2 O,2010,Bangalore,Petrol,103131,Manual,2,376999
+2984,Maruti,Alto K10VXI (O) AMT,2017,Mumbai,Petrol,30820,Manual,1,393699
+3921,Hyundai,Grand i10ASTA AT 1.2 KAPPA VTVT,2015,Mumbai,Petrol,71225,Manual,1,424699
+3644,Maruti,Eeco5 STR WITH AC PLUSHTR,2011,Mumbai,Petrol + CNG,22185,Manual,1,267000
+838,Hyundai,EonD LITE PLUS,2012,Delhi,Petrol,48912,Manual,1,195000
+2527,Maruti,Alto K10VXI,2017,Delhi,Petrol,43047,Manual,1,410099
+1803,Toyota,Innova2.5 VX 8 STR BS IV,2014,Delhi,Diesel,69781,Manual,1,994499
+323,Hyundai,Elite i20ASTA 1.2,2016,Hyderabad,Petrol,30356,Manual,1,575099
+951,Maruti,A StarLXI,2008,Delhi,Petrol,59467,Manual,1,191899
+280,Honda,CityV AT,2010,Hyderabad,Petrol,167063,Automatic,1,407599
+5440,Toyota,Etios LivaG,2011,Chennai,Petrol,63932,Manual,1,383099
+2810,Maruti,Swift DzireVXI 1.2 BS IV,2012,Mumbai,Petrol,21587,Manual,1,405000
+222,Hyundai,i10SPORTZ 1.2,2010,Hyderabad,Petrol,95704,Manual,3,276999
+4611,Maruti,AltoLXI,2011,Bangalore,Petrol,46746,Manual,2,272799
+5482,Hyundai,,2019,Chennai,Petrol,3243,,1,550499
+4206,Maruti,CelerioZXI OPT AMT,2017,Mumbai,Petrol,11855,Automatic,1,471599
+3318,Maruti,BalenoALPHA DDIS 190,2016,Mumbai,Diesel,81293,Manual,1,626799
+4909,Hyundai,Santro XingGLS LPG,2008,Bangalore,Petrol + LPG,67394,Manual,1,270399
+2218,Hyundai,Creta1.4 E PLUS CRDI,2017,Delhi,Diesel,19237,Manual,1,799699
+1616,Hyundai,Elite i20MAGNA 1.2,2014,Delhi,Petrol,74726,Manual,1,474299
+4806,Maruti,Alto K10VXI,2015,Bangalore,Petrol,53989,Manual,1,304499
+4628,Maruti,Wagon R 1.0VXI,2011,Bangalore,Petrol,32725,Manual,1,399799
+1689,Hyundai,,2015,Delhi,Diesel,126315,,1,686799
+2247,Toyota,Innova2.5 GX 8 STR BS IV,2013,Delhi,Diesel,63747,Manual,1,630799
+4573,Hyundai,i10SPORTZ 1.2 KAPPA2,2011,Bangalore,Petrol,53572,Manual,1,371599
+3701,Maruti,Vitara BrezzaZDI+ DUAL TONE AMT,2018,Mumbai,Diesel,54432,Manual,1,864299
+1828,Maruti,Swift DzireVDI BS IV,2012,Delhi,Diesel,129390,Manual,1,299999
+3148,Hyundai,Grand i10ASTA AT 1.2 KAPPA VTVT,2014,Mumbai,Petrol,37891,Manual,1,490000
+4132,Toyota,Innova2.5 V 7STR,2009,Mumbai,Diesel,193505,Manual,2,463199
+4466,Maruti,Alto 800LXI,2016,Mumbai,Petrol,5089,Manual,1,316699
+4475,Ford,Ecosport1.5 TITANIUM TI VCT,2016,Mumbai,Petrol,18451,Manual,1,713599
+3227,Honda,CityZX MT I-DTEC,2017,Mumbai,Diesel,28126,Manual,1,995000
+1531,Maruti,SwiftZXI AMT,2018,Delhi,Petrol,50984,Automatic,1,577299
+5237,Maruti,Wagon R DuoLXI LPG,2010,Bangalore,Petrol + LPG,63163,Manual,1,230299
+398,Hyundai,Creta1.6 CRDI SX PLUS AUTO,2016,Hyderabad,Diesel,108963,Automatic,1,951099
+2464,Maruti,CelerioVXI AMT,2018,Delhi,Petrol,6052,Automatic,1,536699
+5205,Skoda,Rapid1.5 TDI AT ELEGANCE,2015,Bangalore,Diesel,30495,Automatic,1,613099
+4109,Maruti,RitzVXI BS IV,2013,Mumbai,Petrol,83185,Manual,1,405499
+2361,BMW,3 Series320D SPORTLINE,2012,Delhi,Diesel,58537,Automatic,1,895000
+1024,Toyota,Etios LivaD 4D GD,2015,Delhi,Diesel,64927,Manual,1,442299
+2165,Hyundai,Grand i10SPORTZ 1.1 CRDI,2014,Delhi,Diesel,44117,Manual,1,355499
+217,Maruti,Wagon RLXI,2009,Hyderabad,Petrol,74291,Manual,1,280899
+942,Maruti,Alto 800LXI,2019,Delhi,Petrol,36612,Manual,1,326599
+4288,Maruti,Swift DzireVDI BS IV,2013,Mumbai,Diesel,53675,Manual,1,487199
+487,Honda,Brio1.2 S MT I VTEC,2012,Delhi,Petrol,39831,Manual,2,292199
+5261,Maruti,AltoLXI,2009,Bangalore,Petrol,102742,Manual,1,198299
+3373,Maruti,CelerioVXI,2018,Mumbai,Petrol + CNG,49469,Manual,1,540000
+3099,Maruti,Wagon RVXI BS III,2009,Mumbai,Petrol,46894,Manual,1,183000
+1316,Hyundai,VENUE1.0 TURBO GDI SX+ AT,2019,Delhi,Petrol,18268,Automatic,1,1069131
+289,Maruti,SwiftVDI,2012,Hyderabad,Diesel,164028,Manual,1,398899
+3257,Maruti,Vitara BrezzaZDI + AMT,2018,Mumbai,Diesel,22904,Automatic,1,1033000
+3611,Maruti,Alto 800LXI,2015,Mumbai,Petrol,3370,Manual,1,267599
+5818,Mahindra,XyloH8 ABS AIRBAG BS IV,2017,Chennai,Diesel,212781,Manual,1,739599
+1750,Hyundai,i20MAGNA O 1.4 CRDI,2013,Delhi,Diesel,113692,Manual,2,274999
+2593,Maruti,SwiftVDI,2013,Delhi,Diesel,104098,Manual,1,421399
+1340,Mahindra,XUV500W8 FWD,2014,Delhi,Diesel,60070,Manual,1,796999
+4962,Maruti,AltoLXI,2010,Bangalore,Petrol,91313,Manual,2,202899
+3384,Maruti,Vitara BrezzaZDI PLUS DUAL TONE,2018,Mumbai,Diesel,61701,Manual,1,932800
+129,Maruti,Eeco5 STR WITH AC PLUSHTR,2019,Hyderabad,Petrol,21402,Manual,1,451499
+3860,Honda,Amaze1.2 SMT I VTEC,2015,Mumbai,Petrol,27398,Manual,1,493999
+3117,Maruti,Swift DzireVXI AT,2015,Mumbai,Petrol,39064,Automatic,1,535000
+1077,Maruti,Swift DzireVXI 1.2 BS IV,2011,Delhi,Petrol,59473,Manual,1,254000
+5284,Honda,,2018,Bangalore,Diesel,54652,,1,686199
+5809,Hyundai,i10MAGNA 1.2 KAPPA2,2011,Chennai,Petrol,244412,Manual,2,333499
+4699,Hyundai,i10SPORTZ 1.2 AT,2009,Bangalore,Petrol,34607,Automatic,1,373799
+5475,Maruti,Alto 800LXI,2018,Chennai,Petrol,17986,Manual,1,337199
+3005,Hyundai,Grand i10ASTA 1.2 CRDI,2017,Mumbai,Diesel,34262,Manual,1,629799
+3225,Maruti,Alto K10VXI,2012,Mumbai,Petrol,79287,Manual,1,196174
+1853,Mercedes,Benz Ml Class250 CDI,2014,Delhi,Diesel,96351,Manual,2,1998000
+3166,MG,HECTORSHARP 2.0 DIESEL,2019,Mumbai,Diesel,14939,Manual,1,1864299
+143,Maruti,BalenoALPHA 1.2 K12,2018,Hyderabad,Petrol,17499,Manual,1,705099
+1035,Maruti,Vitara BrezzaVDI,2019,Delhi,Diesel,27711,Manual,1,822799
+1787,Maruti,RitzVDI,2012,Delhi,Diesel,184227,Manual,1,286999
+2537,Toyota,Innova Crysta2.4 VX 7 STR,2018,Delhi,Diesel,20795,Manual,2,1706099
+1211,Maruti,SwiftVDI,2012,Delhi,Diesel,98323,Manual,1,289899
+5912,Audi,Q32.0 TDI,2014,Chennai,Diesel,67509,Automatic,2,1108999
+1470,Maruti,SwiftVXI,2014,Delhi,Petrol,53872,Manual,1,440000
+4840,Hyundai,Santro XingGLS,2010,Bangalore,Petrol + LPG,73792,Manual,3,227599
+4286,Hyundai,i20SPORTZ 1.4 CRDI,2013,Mumbai,Diesel,214799,Manual,1,338199
+3008,Maruti,BalenoZETA 1.2 K12,2019,Mumbai,Petrol,4085,Manual,1,728499
+1053,Maruti,Swift DzireVXI 1.2 BS IV,2011,Delhi,Petrol,57458,Manual,1,320099
+430,Hyundai,EonERA PLUS,2013,Delhi,Petrol,20439,Manual,2,245000
+5727,Volkswagen,PoloHIGHLINE1.5L DIESEL,2017,Chennai,Diesel,64360,Manual,2,566799
+5099,Maruti,Alto 800LXI,2016,Bangalore,Petrol,24003,Manual,1,330599
+2044,Hyundai,Creta1.6 SX PLUS DIESEL,2016,Delhi,Diesel,78878,Manual,1,759199
+523,Maruti,Wagon R 1.0LXI,2010,Delhi,Petrol,578889,Manual,1,198699
+5126,Maruti,SwiftVXI,2014,Bangalore,Petrol,45734,Manual,1,550299
+1896,Toyota,Innova2.5 GX 7 STR BS IV,2013,Delhi,Diesel,195338,Manual,1,608699
+3627,Honda,Brio1.2 S MT I VTEC,2011,Mumbai,Petrol,55264,Manual,1,239000
+2281,Honda,CRV2.4 MT,2008,Delhi,Petrol,62677,Manual,2,350000
+1356,Maruti,SwiftVDI,2014,Delhi,Diesel,81137,Manual,2,381299
+5828,Toyota,Innova2.5 GX 7 STR BS IV,2014,Chennai,Diesel,123683,Manual,1,1029899
+2444,Maruti,Swift DzireVDI BS IV,2014,Delhi,Diesel,29626,Manual,1,397699

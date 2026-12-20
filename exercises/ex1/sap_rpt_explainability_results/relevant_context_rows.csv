@@ -1,0 +1,41 @@
+query_position,query_source_row,relevance_rank,request_row_position,Car Brand,Model,Model Year,Location,Fuel,Driven (Kms),Gear,Ownership,Price,__row_idx__
+0,1535,1,1603,Maruti,SwiftVDI,2014,Delhi,Diesel,109180,Manual,1,341899,1001603
+0,1535,2,560,Maruti,SwiftVDI,2014,Delhi,Diesel,72597,Manual,1,349799,1000560
+0,1535,3,2045,Maruti,SwiftVDI,2014,Delhi,Diesel,81137,Manual,2,381299,1002045
+0,1535,4,1366,Maruti,SwiftVDI,2015,Delhi,Diesel,86567,Manual,1,370799,1001366
+0,1535,5,1624,Maruti,SwiftVDI,2015,Delhi,Diesel,60022,Manual,1,495299,1001624
+1,2302,1,753,Volkswagen,PoloGTI TSI AT,2016,Delhi,Petrol,26584,Automatic,2,664899,1000753
+1,2302,2,1699,Volkswagen,VentoHIGHLINE PETROL,2018,Chennai,Petrol,19139,Manual,1,779999,1001699
+1,2302,3,1695,Volkswagen,PoloGT TSI 1.2 PETROL AT,2016,Delhi,Petrol,126585,Automatic,1,556699,1001695
+1,2302,4,135,Toyota,Corolla AltisGL,2018,Delhi,Petrol,20378,Manual,1,1331000,1000135
+1,2302,5,45,Volkswagen,PoloCOMFORTLINE 1.0 PETROL,2018,Chennai,Petrol,21823,Manual,1,561099,1000045
+2,1197,1,1114,Maruti,Swift DzireVDI BS IV,2013,Delhi,Diesel,62602,Manual,1,349799,1001114
+2,1197,2,1067,Maruti,Swift DzireVDI BS IV,2014,Delhi,Diesel,66906,Manual,2,364899,1001067
+2,1197,3,416,Maruti,Swift DzireVDI BS IV,2014,Delhi,Diesel,103554,Manual,2,509499,1000416
+2,1197,4,1302,Maruti,Swift DzireVDI BS IV,2013,Delhi,Diesel,84311,Manual,1,395099,1001302
+2,1197,5,1301,Maruti,Swift DzireVDI BS IV,2013,Delhi,Diesel,78368,Manual,1,415799,1001301
+3,5057,1,1629,Maruti,ErtigaZDI,2015,Delhi,Diesel,57933,Manual,2,547799,1001629
+3,5057,2,682,Maruti,ErtigaVXI,2015,Bangalore,Petrol,95919,Manual,1,649299,1000682
+3,5057,3,1679,Maruti,SwiftZDI,2014,Bangalore,Diesel,69860,Manual,2,504000,1001679
+3,5057,4,932,Maruti,ErtigaZDI SHVS,2016,Mumbai,Diesel,51019,Manual,1,895199,1000932
+3,5057,5,1358,Maruti,ErtigaZDI SHVS,2016,Mumbai,Diesel,96172,Manual,1,727799,1001358
+4,5793,1,1569,Volkswagen,VentoHIGHLINE TDI AT,2015,Bangalore,Diesel,112010,Automatic,1,640899,1001569
+4,5793,2,902,Volkswagen,VentoHIGHLINE TDI AT,2015,Delhi,Diesel,48299,Automatic,2,550000,1000902
+4,5793,3,1453,Volkswagen,VentoHIGHLINE TDI AT,2015,Mumbai,Diesel,103483,Automatic,1,547499,1001453
+4,5793,4,688,Volkswagen,VentoHIGHLINE TDI AT,2016,Mumbai,Diesel,123078,Automatic,1,618799,1000688
+4,5793,5,722,Volkswagen,PoloHIGHLINE1.5L DIESEL,2014,Chennai,Diesel,170685,Manual,2,363599,1000722
+5,4691,1,1918,Hyundai,i10SPORTZ 1.2 KAPPA2,2011,Bangalore,Petrol,39213,Manual,1,386199,1001918
+5,4691,2,1979,Hyundai,i10SPORTZ 1.2 KAPPA2,2011,Bangalore,Petrol,53572,Manual,1,371599,1001979
+5,4691,3,1142,Hyundai,i10SPORTZ 1.2 AT KAPPA2,2013,Bangalore,Petrol,25060,Automatic,1,543099,1001142
+5,4691,4,661,Hyundai,i10SPORTZ 1.2 KAPPA2,2012,Bangalore,Petrol,65598,Manual,1,415299,1000661
+5,4691,5,1223,Hyundai,i10MAGNA 1.2 KAPPA2,2010,Bangalore,Petrol,25571,Manual,1,344299,1001223
+6,3897,1,1515,Hyundai,EonMAGNA PLUS,2016,Chennai,Petrol,42946,Manual,2,287299,1001515
+6,3897,2,251,Hyundai,EonMAGNA PLUS,2015,Delhi,Petrol,127836,Manual,1,323699,1000251
+6,3897,3,748,Hyundai,EonMAGNA PLUS,2014,Mumbai,Petrol,4551,Manual,1,320599,1000748
+6,3897,4,693,Hyundai,EonMAGNA PLUS,2015,Delhi,Petrol,22176,Manual,1,330899,1000693
+6,3897,5,1570,Hyundai,EonMAGNA PLUS,2015,Chennai,Petrol,40102,Manual,1,291099,1001570
+7,5590,1,627,Maruti,CelerioVXI,2019,Chennai,Petrol,13079,Manual,1,498299,1000627
+7,5590,2,2001,Maruti,CelerioVXI,2018,Mumbai,Petrol + CNG,49469,Manual,1,540000,1002001
+7,5590,3,1816,Maruti,CelerioZXI,2017,Bangalore,Petrol,18456,Manual,1,496799,1001816
+7,5590,4,1640,Maruti,CelerioZXI AMT,2017,Bangalore,Petrol,72907,Automatic,1,429099,1001640
+7,5590,5,1833,Maruti,CelerioVXI,2015,Bangalore,Petrol,48978,Manual,1,423299,1001833

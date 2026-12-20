@@ -1,0 +1,2 @@
+source_row_index,Car Brand,Model,Model Year,Location,Fuel,Driven (Kms),Gear,Ownership,ground_truth,prediction,top_attended_column
+5793,Volkswagen,VentoHIGHLINE TDI AT,2015,Chennai,Diesel,90897,Automatic,2,644199,565491.0625,Location

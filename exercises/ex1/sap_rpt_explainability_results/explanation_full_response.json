@@ -1,0 +1,262 @@
+{
+  "explanations": {
+    "top_column_scores": [
+      {
+        "Car Brand": 0.069,
+        "Driven (Kms)": 0.162,
+        "Fuel": 0.089,
+        "Gear": 0.063,
+        "Location": 0.132,
+        "Model": 0.219,
+        "Model Year": 0.201,
+        "Ownership": 0.065
+      },
+      {
+        "Car Brand": 0.142,
+        "Driven (Kms)": 0.104,
+        "Fuel": 0.078,
+        "Gear": 0.063,
+        "Location": 0.104,
+        "Model": 0.245,
+        "Model Year": 0.211,
+        "Ownership": 0.052
+      },
+      {
+        "Car Brand": 0.071,
+        "Driven (Kms)": 0.128,
+        "Fuel": 0.088,
+        "Gear": 0.066,
+        "Location": 0.134,
+        "Model": 0.209,
+        "Model Year": 0.19,
+        "Ownership": 0.112
+      },
+      {
+        "Car Brand": 0.074,
+        "Driven (Kms)": 0.102,
+        "Fuel": 0.076,
+        "Gear": 0.053,
+        "Location": 0.188,
+        "Model": 0.251,
+        "Model Year": 0.16,
+        "Ownership": 0.098
+      },
+      {
+        "Car Brand": 0.122,
+        "Driven (Kms)": 0.108,
+        "Fuel": 0.079,
+        "Gear": 0.076,
+        "Location": 0.198,
+        "Model": 0.198,
+        "Model Year": 0.155,
+        "Ownership": 0.064
+      },
+      {
+        "Car Brand": 0.063,
+        "Driven (Kms)": 0.143,
+        "Fuel": 0.078,
+        "Gear": 0.066,
+        "Location": 0.192,
+        "Model": 0.192,
+        "Model Year": 0.192,
+        "Ownership": 0.074
+      },
+      {
+        "Car Brand": 0.081,
+        "Driven (Kms)": 0.122,
+        "Fuel": 0.079,
+        "Gear": 0.063,
+        "Location": 0.161,
+        "Model": 0.266,
+        "Model Year": 0.165,
+        "Ownership": 0.063
+      },
+      {
+        "Car Brand": 0.073,
+        "Driven (Kms)": 0.125,
+        "Fuel": 0.081,
+        "Gear": 0.053,
+        "Location": 0.153,
+        "Model": 0.24,
+        "Model Year": 0.224,
+        "Ownership": 0.052
+      }
+    ],
+    "top_relevant_context_rows": [
+      [
+        1603,
+        560,
+        2045,
+        1366,
+        1624
+      ],
+      [
+        753,
+        1699,
+        1695,
+        135,
+        45
+      ],
+      [
+        1114,
+        1067,
+        416,
+        1302,
+        1301
+      ],
+      [
+        1629,
+        682,
+        1679,
+        932,
+        1358
+      ],
+      [
+        1569,
+        902,
+        1453,
+        688,
+        722
+      ],
+      [
+        1918,
+        1979,
+        1142,
+        661,
+        1223
+      ],
+      [
+        1515,
+        251,
+        748,
+        693,
+        1570
+      ],
+      [
+        627,
+        2001,
+        1816,
+        1640,
+        1833
+      ]
+    ]
+  },
+  "id": "a1f68f77-90c6-4df9-b77a-53a84bf396be",
+  "metadata": {
+    "context_mode": "default",
+    "num_columns": 10,
+    "num_predictions": 8,
+    "num_query_rows": 8,
+    "num_rows": 2056
+  },
+  "predictions": [
+    {
+      "Price": [
+        {
+          "confidence": null,
+          "confidence_interval": [
+            278009.9375,
+            657103.875
+          ],
+          "prediction": 384996.53125
+        }
+      ],
+      "__row_idx__": "2000000"
+    },
+    {
+      "Price": [
+        {
+          "confidence": null,
+          "confidence_interval": [
+            596192.1875,
+            1133529.0
+          ],
+          "prediction": 801340.875
+        }
+      ],
+      "__row_idx__": "2000001"
+    },
+    {
+      "Price": [
+        {
+          "confidence": null,
+          "confidence_interval": [
+            268210.0,
+            689383.0
+          ],
+          "prediction": 386174.9375
+        }
+      ],
+      "__row_idx__": "2000002"
+    },
+    {
+      "Price": [
+        {
+          "confidence": null,
+          "confidence_interval": [
+            509999.625,
+            799699.0
+          ],
+          "prediction": 630557.9375
+        }
+      ],
+      "__row_idx__": "2000003"
+    },
+    {
+      "Price": [
+        {
+          "confidence": null,
+          "confidence_interval": [
+            496966.0,
+            657103.875
+          ],
+          "prediction": 565491.0625
+        }
+      ],
+      "__row_idx__": "2000004"
+    },
+    {
+      "Price": [
+        {
+          "confidence": null,
+          "confidence_interval": [
+            212434.0,
+            799699.0
+          ],
+          "prediction": 380056.25
+        }
+      ],
+      "__row_idx__": "2000005"
+    },
+    {
+      "Price": [
+        {
+          "confidence": null,
+          "confidence_interval": [
+            257250.0,
+            377498.0
+          ],
+          "prediction": 318261.65625
+        }
+      ],
+      "__row_idx__": "2000006"
+    },
+    {
+      "Price": [
+        {
+          "confidence": null,
+          "confidence_interval": [
+            278009.9375,
+            914101.0625
+          ],
+          "prediction": 470171.375
+        }
+      ],
+      "__row_idx__": "2000007"
+    }
+  ],
+  "status": {
+    "code": 0,
+    "message": "ok"
+  }
+}

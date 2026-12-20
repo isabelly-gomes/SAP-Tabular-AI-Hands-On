@@ -1,0 +1,4 @@
+Dataset,Rows,Percentage (%),Features,Target
+Training Pool,4734,79.99,8,Price
+Test Pool,1184,20.01,8,Price
+Total,5918,100.0,8,Price

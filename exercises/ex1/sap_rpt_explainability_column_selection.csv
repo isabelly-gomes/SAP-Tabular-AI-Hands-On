@@ -1,0 +1,12 @@
+Column,Status,Reason
+idx,Excluded,Row identifier
+Car Brand,Retained,Input feature
+Model,Retained,Input feature
+Price,Retained,Target column
+Model Year,Retained,Input feature
+Location,Retained,Input feature
+Fuel,Retained,Input feature
+Driven (Kms),Retained,Input feature
+Gear,Retained,Input feature
+Ownership,Retained,Input feature
+EMI (monthly),Excluded,Target leakage

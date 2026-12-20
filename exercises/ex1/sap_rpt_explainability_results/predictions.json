@@ -1,0 +1,106 @@
+[
+  {
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          278009.9375,
+          657103.875
+        ],
+        "prediction": 384996.53125
+      }
+    ],
+    "__row_idx__": "2000000"
+  },
+  {
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          596192.1875,
+          1133529.0
+        ],
+        "prediction": 801340.875
+      }
+    ],
+    "__row_idx__": "2000001"
+  },
+  {
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          268210.0,
+          689383.0
+        ],
+        "prediction": 386174.9375
+      }
+    ],
+    "__row_idx__": "2000002"
+  },
+  {
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          509999.625,
+          799699.0
+        ],
+        "prediction": 630557.9375
+      }
+    ],
+    "__row_idx__": "2000003"
+  },
+  {
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          496966.0,
+          657103.875
+        ],
+        "prediction": 565491.0625
+      }
+    ],
+    "__row_idx__": "2000004"
+  },
+  {
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          212434.0,
+          799699.0
+        ],
+        "prediction": 380056.25
+      }
+    ],
+    "__row_idx__": "2000005"
+  },
+  {
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          257250.0,
+          377498.0
+        ],
+        "prediction": 318261.65625
+      }
+    ],
+    "__row_idx__": "2000006"
+  },
+  {
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          278009.9375,
+          914101.0625
+        ],
+        "prediction": 470171.375
+      }
+    ],
+    "__row_idx__": "2000007"
+  }
+]

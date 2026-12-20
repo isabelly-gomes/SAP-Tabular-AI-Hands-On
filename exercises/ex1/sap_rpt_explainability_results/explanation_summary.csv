@@ -1,0 +1,9 @@
+source_row_index,Car Brand,Model,Model Year,Location,Fuel,Driven (Kms),Gear,Ownership,ground_truth,prediction,top_attended_column
+1535,Maruti,SwiftVDI,2014,Delhi,Diesel,117196,Manual,1,328599,384996.53125,Model
+2302,Volkswagen,PoloGT TSI,2018,Delhi,Petrol,43872,Manual,1,716799,801340.875,Model
+1197,Maruti,Swift DzireVDI BS IV,2013,Delhi,Diesel,79248,Manual,2,358699,386174.9375,Model
+5057,Maruti,ErtigaZDI,2014,Bangalore,Diesel,94656,Manual,3,676199,630557.9375,Model
+5793,Volkswagen,VentoHIGHLINE TDI AT,2015,Chennai,Diesel,90897,Automatic,2,644199,565491.0625,Location
+4691,Hyundai,i10SPORTZ 1.2 KAPPA2,2011,Bangalore,Petrol,31738,Manual,1,404499,380056.25,Location
+3897,Hyundai,EonMAGNA PLUS,2016,Mumbai,Petrol,59113,Manual,1,324699,318261.65625,Model
+5590,Maruti,CelerioVXI,2018,Chennai,Petrol,53793,Manual,1,458199,470171.375,Model

@@ -1,0 +1,6 @@
+request_row_position,relevance_rank,Car Brand,Model,Model Year,Location,Fuel,Driven (Kms),Gear,Ownership,Price,__row_idx__
+1569,1,Volkswagen,VentoHIGHLINE TDI AT,2015,Bangalore,Diesel,112010,Automatic,1,640899,1001569
+902,2,Volkswagen,VentoHIGHLINE TDI AT,2015,Delhi,Diesel,48299,Automatic,2,550000,1000902
+1453,3,Volkswagen,VentoHIGHLINE TDI AT,2015,Mumbai,Diesel,103483,Automatic,1,547499,1001453
+688,4,Volkswagen,VentoHIGHLINE TDI AT,2016,Mumbai,Diesel,123078,Automatic,1,618799,1000688
+722,5,Volkswagen,PoloHIGHLINE1.5L DIESEL,2014,Chennai,Diesel,170685,Manual,2,363599,1000722
