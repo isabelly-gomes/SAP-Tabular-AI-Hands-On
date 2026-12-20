@@ -1,0 +1,52 @@
+{
+  "explanations": {
+    "top_column_scores": [
+      {
+        "Car Brand": 0.119,
+        "Driven (Kms)": 0.109,
+        "Fuel": 0.085,
+        "Gear": 0.088,
+        "Location": 0.183,
+        "Model": 0.201,
+        "Model Year": 0.153,
+        "Ownership": 0.062
+      }
+    ],
+    "top_relevant_context_rows": [
+      [
+        902,
+        688,
+        603,
+        930,
+        301
+      ]
+    ]
+  },
+  "id": "687064c8-6a29-41a9-9fa5-ef0536d132a3",
+  "metadata": {
+    "context_mode": "default",
+    "num_columns": 10,
+    "num_predictions": 1,
+    "num_query_rows": 1,
+    "num_rows": 1025
+  },
+  "predictions": [
+    {
+      "Price": [
+        {
+          "confidence": null,
+          "confidence_interval": [
+            505302.0312,
+            681881.375
+          ],
+          "prediction": 583301.625
+        }
+      ],
+      "__row_idx__": "2000004"
+    }
+  ],
+  "status": {
+    "code": 0,
+    "message": "ok"
+  }
+}

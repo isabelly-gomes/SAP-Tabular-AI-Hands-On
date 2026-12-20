@@ -1,0 +1,26 @@
+context_size,rank,request_row_position,Car Brand,Model,Model Year,Location,Fuel,Driven (Kms),Gear,Ownership,Price,__row_idx__
+128,1,54,Mahindra,XUV500W11 (O) AT,2018,Bangalore,Diesel,38198,Manual,1,1657399,1000054
+128,2,45,Volkswagen,PoloCOMFORTLINE 1.0 PETROL,2018,Chennai,Petrol,21823,Manual,1,561099,1000045
+128,3,18,Volkswagen,PoloHIGHLINE1.2L DIESEL,2014,Delhi,Diesel,47571,Manual,1,373499,1000018
+128,4,31,Nissan,TerranoXL PLUS 85 PS DEISEL,2014,Delhi,Diesel,121443,Manual,1,378299,1000031
+128,5,27,Hyundai,Creta1.6 CRDI SX PLUS AUTO,2017,Mumbai,Diesel,52753,Automatic,1,1190899,1000027
+256,1,247,Renault,DusterRXZ AMT 110 PS,2016,Bangalore,Diesel,83418,Automatic,1,730399,1000247
+256,2,54,Mahindra,XUV500W11 (O) AT,2018,Bangalore,Diesel,38198,Manual,1,1657399,1000054
+256,3,217,Renault,Duster85 PS RXL,2014,Bangalore,Diesel,73678,Manual,1,671899,1000217
+256,4,105,Honda,Amaze1.5 EMT I DTEC,2014,Bangalore,Diesel,86153,Manual,1,456299,1000105
+256,5,101,Volkswagen,,2015,Mumbai,Petrol,73924,,2,449499,1000101
+512,1,247,Renault,DusterRXZ AMT 110 PS,2016,Bangalore,Diesel,83418,Automatic,1,730399,1000247
+512,2,501,Volkswagen,AmeoHIGHLINE 1.5,2017,Mumbai,Diesel,59571,Manual,1,567499,1000501
+512,3,354,Volkswagen,VentoHIGHLINE DIESEL,2012,Chennai,Diesel,52977,Manual,2,362399,1000354
+512,4,217,Renault,Duster85 PS RXL,2014,Bangalore,Diesel,73678,Manual,1,671899,1000217
+512,5,301,Volkswagen,PoloGT TSI 1.2 PETROL AT,2016,Bangalore,Petrol,25964,Automatic,2,771999,1000301
+1024,1,902,Volkswagen,VentoHIGHLINE TDI AT,2015,Delhi,Diesel,48299,Automatic,2,550000,1000902
+1024,2,688,Volkswagen,VentoHIGHLINE TDI AT,2016,Mumbai,Diesel,123078,Automatic,1,618799,1000688
+1024,3,603,Volkswagen,PoloTRENDLINE 1.5L DIESEL,2014,Chennai,Diesel,87035,Manual,2,407999,1000603
+1024,4,930,Maruti,BalenoDELTA DDIS 190,2016,Chennai,Diesel,83205,Manual,2,571399,1000930
+1024,5,301,Volkswagen,PoloGT TSI 1.2 PETROL AT,2016,Bangalore,Petrol,25964,Automatic,2,771999,1000301
+2048,1,1569,Volkswagen,VentoHIGHLINE TDI AT,2015,Bangalore,Diesel,112010,Automatic,1,640899,1001569
+2048,2,902,Volkswagen,VentoHIGHLINE TDI AT,2015,Delhi,Diesel,48299,Automatic,2,550000,1000902
+2048,3,1453,Volkswagen,VentoHIGHLINE TDI AT,2015,Mumbai,Diesel,103483,Automatic,1,547499,1001453
+2048,4,688,Volkswagen,VentoHIGHLINE TDI AT,2016,Mumbai,Diesel,123078,Automatic,1,618799,1000688
+2048,5,722,Volkswagen,PoloHIGHLINE1.5L DIESEL,2014,Chennai,Diesel,170685,Manual,2,363599,1000722

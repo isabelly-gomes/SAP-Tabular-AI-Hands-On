@@ -1,0 +1,41 @@
+context_size,column,attention_score
+128,Car Brand,0.132
+128,Driven (Kms),0.116
+128,Fuel,0.104
+128,Gear,0.175
+128,Location,0.103
+128,Model,0.182
+128,Model Year,0.143
+128,Ownership,0.046
+256,Car Brand,0.121
+256,Driven (Kms),0.102
+256,Fuel,0.116
+256,Gear,0.096
+256,Location,0.134
+256,Model,0.208
+256,Model Year,0.171
+256,Ownership,0.052
+512,Car Brand,0.119
+512,Driven (Kms),0.1
+512,Fuel,0.1
+512,Gear,0.106
+512,Location,0.135
+512,Model,0.225
+512,Model Year,0.161
+512,Ownership,0.053
+1024,Car Brand,0.119
+1024,Driven (Kms),0.109
+1024,Fuel,0.085
+1024,Gear,0.088
+1024,Location,0.183
+1024,Model,0.201
+1024,Model Year,0.153
+1024,Ownership,0.062
+2048,Car Brand,0.121
+2048,Driven (Kms),0.109
+2048,Fuel,0.078
+2048,Gear,0.075
+2048,Location,0.2
+2048,Model,0.197
+2048,Model Year,0.156
+2048,Ownership,0.064

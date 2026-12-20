@@ -1,0 +1,27 @@
+{
+  "model": "sap-rpt-1.6",
+  "target": "Price",
+  "source_row": 5793,
+  "ground_truth": 644199.0,
+  "query_id": "2000004",
+  "context_sizes": [
+    128,
+    256,
+    512,
+    1024,
+    2048
+  ],
+  "query": {
+    "Car Brand": "Volkswagen",
+    "Model": "VentoHIGHLINE TDI AT",
+    "Model Year": 2015,
+    "Location": "Chennai",
+    "Fuel": "Diesel",
+    "Driven (Kms)": 90897,
+    "Gear": "Automatic",
+    "Ownership": 2,
+    "Price": "[PREDICT]",
+    "__row_idx__": "2000004"
+  },
+  "selection": "Nested prefixes of original saved context in request order"
+}
