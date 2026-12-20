@@ -1,0 +1,2434 @@
+[
+  {
+    "Ownership": [
+      {
+        "confidence": 0.8,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          309371.0,
+          459984.9375
+        ],
+        "prediction": 370109.59375
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.79,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          459984.9375,
+          1560011.0
+        ],
+        "prediction": 737733.4375
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.83,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          309371.0,
+          471580.9688
+        ],
+        "prediction": 383628.1875
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.7,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          526266.0,
+          772020.0
+        ],
+        "prediction": 633805.8125
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.66,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          512783.7188,
+          689318.0
+        ],
+        "prediction": 600772.4375
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.67,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          318147.0,
+          459984.9375
+        ],
+        "prediction": 383340.40625
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.81,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          91000.0,
+          485139.0
+        ],
+        "prediction": 288904.28125
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.9,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          293004.0,
+          723868.125
+        ],
+        "prediction": 451677.1875
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.51,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          596599.0,
+          3256597.0
+        ],
+        "prediction": 1558227.5
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.84,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          577397.0,
+          689318.0
+        ],
+        "prediction": 627928.25
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.58,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          300597.0,
+          414646.6562
+        ],
+        "prediction": 354858.46875
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.75,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          485139.0,
+          801713.0
+        ],
+        "prediction": 615767.875
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.78,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          229934.3438,
+          396799.0
+        ],
+        "prediction": 311313.21875
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.78,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          271316.0,
+          406626.0
+        ],
+        "prediction": 325366.8125
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.79,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          293004.0,
+          801713.0
+        ],
+        "prediction": 451338.6875
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.87,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          243631.0,
+          363056.0
+        ],
+        "prediction": 304659.75
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.65,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          202437.0,
+          620395.0
+        ],
+        "prediction": 361391.3125
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.96,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          689318.0,
+          909367.0
+        ],
+        "prediction": 795748.5
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.61,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          271316.0,
+          558909.0
+        ],
+        "prediction": 381518.40625
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.9,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          471580.9688,
+          1316704.0
+        ],
+        "prediction": 704844.0625
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.74,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          258613.9844,
+          377144.0
+        ],
+        "prediction": 314331.78125
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.81,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          433807.9688,
+          689318.0
+        ],
+        "prediction": 543050.375
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.77,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          318147.0,
+          3256597.0
+        ],
+        "prediction": 575085.375
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.98,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          844999.9375,
+          1316704.0
+        ],
+        "prediction": 1023693.8125
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.66,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          387611.0,
+          3256597.0
+        ],
+        "prediction": 746857.5625
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.77,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          909367.0,
+          1316704.0
+        ],
+        "prediction": 1116706.375
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.79,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          282954.0,
+          414646.6562
+        ],
+        "prediction": 345435.375
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.64,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          369754.0,
+          689318.0
+        ],
+        "prediction": 485871.8125
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.84,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          485139.0,
+          638561.0
+        ],
+        "prediction": 549365.0625
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.95,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          665449.75,
+          970965.0
+        ],
+        "prediction": 794157.625
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.75,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          271316.0,
+          3256597.0
+        ],
+        "prediction": 536956.375
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.82,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          91000.0,
+          723868.125
+        ],
+        "prediction": 338930.1875
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.75,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          638561.0,
+          970965.0
+        ],
+        "prediction": 764645.375
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.93,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          1053542.0,
+          1316704.0
+        ],
+        "prediction": 1131870.0
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.7,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          91000.0,
+          202437.0
+        ],
+        "prediction": 147192.171875
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.98,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          638561.0,
+          801713.0
+        ],
+        "prediction": 701727.0625
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.87,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          485139.0,
+          723868.125
+        ],
+        "prediction": 601850.625
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.46,
+        "confidence_interval": null,
+        "prediction": "2"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          271316.0,
+          498999.75
+        ],
+        "prediction": 380749.96875
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.84,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          377144.0,
+          542904.0
+        ],
+        "prediction": 455632.96875
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.75,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          243631.0,
+          369754.0
+        ],
+        "prediction": 302991.9375
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.77,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          336899.0,
+          542904.0
+        ],
+        "prediction": 426170.90625
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.68,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          167204.0,
+          723868.125
+        ],
+        "prediction": 354344.21875
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.79,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          970965.0,
+          1560011.0
+        ],
+        "prediction": 1170611.25
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.73,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          229934.3438,
+          638561.0
+        ],
+        "prediction": 371072.09375
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.74,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          91000.0,
+          638561.0
+        ],
+        "prediction": 347475.375
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.75,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          485139.0,
+          801713.0
+        ],
+        "prediction": 616728.0
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.89,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          396799.0,
+          3256597.0
+        ],
+        "prediction": 645910.6875
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.89,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          638561.0,
+          1855573.0
+        ],
+        "prediction": 1060325.625
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.91,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          723868.125,
+          1053542.0
+        ],
+        "prediction": 852145.1875
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.84,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          271316.0,
+          425159.0
+        ],
+        "prediction": 345710.625
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.76,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          91000.0,
+          689318.0
+        ],
+        "prediction": 314079.96875
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.51,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          243631.0,
+          369754.0
+        ],
+        "prediction": 306694.90625
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.82,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          638561.0,
+          844999.9375
+        ],
+        "prediction": 747289.125
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.75,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          91000.0,
+          243631.0
+        ],
+        "prediction": 195501.40625
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.88,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          471580.9688,
+          3256597.0
+        ],
+        "prediction": 789265.0625
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.68,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          167204.0,
+          258613.9844
+        ],
+        "prediction": 206522.640625
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.54,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          229934.3438,
+          471580.9688
+        ],
+        "prediction": 340337.28125
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.67,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          167204.0,
+          577397.0
+        ],
+        "prediction": 362987.0
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.83,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          414646.6562,
+          620395.0
+        ],
+        "prediction": 504869.53125
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.84,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          167204.0,
+          970965.0
+        ],
+        "prediction": 431437.6875
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.73,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          377144.0,
+          558909.0
+        ],
+        "prediction": 456403.875
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.98,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          354762.0,
+          689318.0
+        ],
+        "prediction": 468218.8125
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.79,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          318147.0,
+          844999.9375
+        ],
+        "prediction": 502510.71875
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.94,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          512783.7188,
+          1855573.0
+        ],
+        "prediction": 951240.3125
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.57,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          406626.0,
+          1316704.0
+        ],
+        "prediction": 652713.625
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.75,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          293004.0,
+          396799.0
+        ],
+        "prediction": 335940.21875
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.75,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          377144.0,
+          526266.0
+        ],
+        "prediction": 444371.6875
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.97,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          318147.0,
+          558909.0
+        ],
+        "prediction": 420713.78125
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.88,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          498999.75,
+          3256597.0
+        ],
+        "prediction": 812335.3125
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.96,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          377144.0,
+          909367.0
+        ],
+        "prediction": 537851.875
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.92,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          449705.0,
+          558909.0
+        ],
+        "prediction": 502834.84375
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.74,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          282954.0,
+          909367.0
+        ],
+        "prediction": 474064.15625
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.7,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          271316.0,
+          354762.0
+        ],
+        "prediction": 309938.125
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.68,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          167204.0,
+          309371.0
+        ],
+        "prediction": 243362.578125
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.84,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          229934.3438,
+          844999.9375
+        ],
+        "prediction": 409108.53125
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.83,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          271316.0,
+          425159.0
+        ],
+        "prediction": 340969.09375
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.76,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          620395.0,
+          801713.0
+        ],
+        "prediction": 713499.375
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.54,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          91000.0,
+          498999.75
+        ],
+        "prediction": 290455.90625
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.84,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          498999.75,
+          665449.75
+        ],
+        "prediction": 571678.375
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.77,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          202437.0,
+          328061.0
+        ],
+        "prediction": 276983.84375
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.72,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          596599.0,
+          909367.0
+        ],
+        "prediction": 750132.75
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.55,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          229934.3438,
+          328061.0
+        ],
+        "prediction": 274999.25
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.51,
+        "confidence_interval": null,
+        "prediction": "2"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          1141354.25,
+          1855573.0
+        ],
+        "prediction": 1416180.5
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.77,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          526266.0,
+          772020.0
+        ],
+        "prediction": 625479.9375
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.93,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          449705.0,
+          558909.0
+        ],
+        "prediction": 499707.0625
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.76,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          300597.0,
+          414646.6562
+        ],
+        "prediction": 354317.9375
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.8,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          369754.0,
+          542904.0
+        ],
+        "prediction": 445307.09375
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.81,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          167204.0,
+          909367.0
+        ],
+        "prediction": 403137.75
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.71,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          387611.0,
+          3256597.0
+        ],
+        "prediction": 691664.5
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.6,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          243631.0,
+          369754.0
+        ],
+        "prediction": 307253.90625
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.51,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          243631.0,
+          377144.0
+        ],
+        "prediction": 310801.8125
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.75,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          282954.0,
+          844999.9375
+        ],
+        "prediction": 439595.5625
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.57,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          229934.3438,
+          354762.0
+        ],
+        "prediction": 290927.71875
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.89,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          801713.0,
+          1141354.25
+        ],
+        "prediction": 965435.125
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.74,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          596599.0,
+          772020.0
+        ],
+        "prediction": 680609.4375
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.64,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          258613.9844,
+          354762.0
+        ],
+        "prediction": 306731.875
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.72,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          167204.0,
+          293004.0
+        ],
+        "prediction": 239563.09375
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.7,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          91000.0,
+          3256597.0
+        ],
+        "prediction": 611411.1875
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.8,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          282954.0,
+          425159.0
+        ],
+        "prediction": 340156.1875
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.49,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          91000.0,
+          1855573.0
+        ],
+        "prediction": 578199.8125
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.76,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          620395.0,
+          909367.0
+        ],
+        "prediction": 740026.375
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.69,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          558909.0,
+          772020.0
+        ],
+        "prediction": 650912.5
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.95,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          202437.0,
+          3256597.0
+        ],
+        "prediction": 691543.625
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.88,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          309371.0,
+          909367.0
+        ],
+        "prediction": 481600.75
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.7,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          300597.0,
+          3256597.0
+        ],
+        "prediction": 546490.25
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.93,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          844999.9375,
+          1053542.0
+        ],
+        "prediction": 924129.5
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.5,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          620395.0,
+          1141354.25
+        ],
+        "prediction": 848240.375
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.69,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          354762.0,
+          471580.9688
+        ],
+        "prediction": 406594.84375
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.65,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          229934.3438,
+          471580.9688
+        ],
+        "prediction": 345313.375
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.79,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          258613.9844,
+          396799.0
+        ],
+        "prediction": 318225.6875
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.48,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          167204.0,
+          271316.0
+        ],
+        "prediction": 218850.296875
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.82,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          167204.0,
+          1855573.0
+        ],
+        "prediction": 425538.3125
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.51,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          91000.0,
+          512783.7188
+        ],
+        "prediction": 294025.90625
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.7,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          167204.0,
+          293004.0
+        ],
+        "prediction": 238977.5625
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.75,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          387611.0,
+          638561.0
+        ],
+        "prediction": 491735.25
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.79,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          318147.0,
+          485139.0
+        ],
+        "prediction": 397522.59375
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.52,
+        "confidence_interval": null,
+        "prediction": "2"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          167204.0,
+          293004.0
+        ],
+        "prediction": 243840.4375
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.77,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          328061.0,
+          512783.7188
+        ],
+        "prediction": 405279.625
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.92,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          363056.0,
+          970965.0
+        ],
+        "prediction": 552057.75
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.83,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          909367.0,
+          1141354.25
+        ],
+        "prediction": 1046416.9375
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.55,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          91000.0,
+          1855573.0
+        ],
+        "prediction": 373391.8125
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.84,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          91000.0,
+          3256597.0
+        ],
+        "prediction": 541809.4375
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.76,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          542904.0,
+          1560011.0
+        ],
+        "prediction": 898601.375
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.69,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          202437.0,
+          638561.0
+        ],
+        "prediction": 413840.4375
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.62,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          344706.0,
+          1855573.0
+        ],
+        "prediction": 649091.25
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.64,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          229934.3438,
+          318147.0
+        ],
+        "prediction": 277156.6875
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.96,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          498999.75,
+          1053542.0
+        ],
+        "prediction": 708492.1875
+      }
+    ]
+  },
+  {
+    "Ownership": [
+      {
+        "confidence": 0.86,
+        "confidence_interval": null,
+        "prediction": "1"
+      }
+    ],
+    "Price": [
+      {
+        "confidence": null,
+        "confidence_interval": [
+          282954.0,
+          433807.9688
+        ],
+        "prediction": 352828.0
+      }
+    ]
+  }
+]
